@@ -1,10 +1,10 @@
-# Hướng dẫn viết báo cáo đồ án VishGuard
+# Viết báo cáo đồ án VishGuard
 
 Khung gợi ý cho báo cáo khoảng 40–60 trang. Mỗi chương ghi rõ **nên viết gì**, **lấy số liệu/hình từ đâu** và **những điều phải nói thẳng**.
 
 ---
 
-## Chương 1. Mở đầu (3–5 trang)
+## Chương 1. Mở đầu 
 
 - **Bối cảnh**: lừa đảo qua điện thoại tại Việt Nam, các kiểu phổ biến (mạo danh công an/ngân hàng, đòi OTP, cài ứng dụng điều khiển từ xa, deepfake giọng nói).
   - Trích số liệu từ nguồn chính thống: Bộ Công an, NHNN, báo chí. Ghi nguồn đầy đủ.
@@ -17,7 +17,7 @@ Khung gợi ý cho báo cáo khoảng 40–60 trang. Mỗi chương ghi rõ **n�
   - Không tự động chặn cuộc gọi.
 - **Đóng góp**: kiến trúc nhiều tầng có dự phòng, luật dùng chung JS/Python, fusion ưu tiên giảm báo nhầm, module C++ có fallback.
 
-## Chương 2. Cơ sở lý thuyết (8–12 trang)
+## Chương 2. Cơ sở lý thuyết 
 
 1. **Kỹ thuật xã hội và vishing**: các nguyên lý thao túng (quyền lực, khẩn cấp, khan hiếm, cô lập).
    - Ánh xạ sang các nhóm dấu hiệu trong `scam_patterns.json`: impersonation, urgency, credential, money_transfer, remote_access, threat, lure.
@@ -34,7 +34,7 @@ Khung gợi ý cho báo cáo khoảng 40–60 trang. Mỗi chương ghi rõ **n�
    - Nói rõ: cách làm trong đồ án chỉ là **heuristic** (độ biến thiên cao độ, khoảng lặng số, độ mượt phổ), không phải mô hình chống giả mạo.
 6. **Bảo mật web**: OWASP Top 10 liên quan (Injection, XSS, CSRF, Broken Auth); JWT HS256.
 
-## Chương 3. Phân tích và thiết kế (8–10 trang)
+## Chương 3. Phân tích và thiết kế 
 
 - **Yêu cầu chức năng / phi chức năng**: độ trễ, giảm báo nhầm, quyền riêng tư, chạy trên CPU.
 - **Kiến trúc**: lấy sơ đồ trong `README.md`, vẽ lại bằng draw.io.
@@ -47,7 +47,7 @@ Khung gợi ý cho báo cáo khoảng 40–60 trang. Mỗi chương ghi rõ **n�
 - **Thuật toán fusion** (`ai_service/fusion.py`): viết dạng giả mã.
   - Nêu lý do bỏ trung bình có trọng số: điểm văn bản 90 với giọng bình thường sẽ tụt còn 63 → bỏ sót.
 
-## Chương 4. Cài đặt (8–10 trang)
+## Chương 4. Cài đặt 
 
 Mỗi giai đoạn chụp màn hình và trích **đoạn code ngắn, tiêu biểu** (không dán cả file):
 
@@ -59,7 +59,7 @@ Mỗi giai đoạn chụp màn hình và trích **đoạn code ngắn, tiêu bi�
 | GĐ4 | `mfcc.cpp` (mel Slaney + DCT); `bindings.cpp` (nhả GIL); `audio_features.py` (fallback 3 tầng) |
 | GĐ5 | `external_api.py` (điều kiện bật, chỉ gửi văn bản đã che); `evaluate.py` |
 
-## Chương 5. Thực nghiệm và đánh giá (8–12 trang) – QUAN TRỌNG NHẤT
+## Chương 5. Thực nghiệm và đánh giá – QUAN TRỌNG NHẤT
 
 ### 5.1 Dữ liệu – phải nói thẳng
 
@@ -110,7 +110,7 @@ Nếu bất kỳ con số nào ≥ 97%, hãy viết rõ lý do nghi ngờ (học
   - Không chấm điểm "con người", chỉ chấm nội dung cuộc gọi.
   - Báo nhầm có thể làm phiền khách hàng thật → quyết định cuối cùng thuộc về nhân viên.
 
-## Chương 7. Kết luận và hướng phát triển (2–3 trang)
+## Chương 7. Kết luận và hướng phát triển 
 
 - **Đạt được** gì, **chưa đạt** gì (trung thực).
 - **Hướng phát triển**:
