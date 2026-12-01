@@ -1,6 +1,6 @@
-# Kịch bản demo trước hội đồng (~10 phút)
+# Kịch bản demo trước hội đồng 
 
-## Chuẩn bị (trước giờ demo 30 phút)
+## Chuẩn bị 
 
 1. **Bật** Apache + MySQL trong XAMPP. Chạy `tools\run_ai.ps1` và đợi log báo "Sẵn sàng".
 2. **Mở Chrome** tới `http://localhost/vishing/`, đăng nhập `nv01`. Mở thêm một tab đăng nhập `admin` (dùng cửa sổ ẩn danh).
@@ -10,11 +10,11 @@
    - (b) cuộc gọi lừa đảo leo thang: mạo danh → đe dọa → đòi OTP.
 5. **Tắt thông báo** trên máy, chỉnh micro ở mức vừa.
 
-## Phần 1 – Giới thiệu (1 phút)
+## Phần 1 – Giới thiệu 
 
 "VishGuard hỗ trợ nhân viên tổng đài nhận diện lừa đảo qua điện thoại. Hệ thống **không thay** nhân viên: nó chấm điểm, giải thích lý do, gợi ý xử lý. Quyết định cuối cùng vẫn là của con người."
 
-## Phần 2 – Cuộc gọi bình thường (1,5 phút)
+## Phần 2 – Cuộc gọi bình thường 
 
 1. Vào trang **Giám sát cuộc gọi**, tick ô *đã thông báo ghi âm*. Nhấn mạnh: không tick thì không bắt đầu được (Nghị định 13).
 2. Chọn **File audio** (a) và bấm *Bắt đầu*.
@@ -24,7 +24,7 @@
    - đèn **xanh**.
 4. Kết thúc → chọn *Bình thường*.
 
-## Phần 3 – Cuộc gọi lừa đảo leo thang (2,5 phút)
+## Phần 3 – Cuộc gọi lừa đảo leo thang 
 
 1. Chọn **Micro**, bật Web Speech (nói rõ: chỉ demo, âm thanh đi qua Google), rồi nói lần lượt:
    - "Alo, tôi là cán bộ công an quận, anh đang liên quan đến một vụ án." → **vàng**: mạo danh + đe dọa.
@@ -36,26 +36,26 @@
    - từ khóa được tô đỏ.
 3. Kết thúc → *Lừa đảo*.
 
-## Phần 4 – Chống báo nhầm (1 phút)
+## Phần 4 – Chống báo nhầm 
 
 Ở ô **Thử nhanh**, nhập: *"Ngân hàng không bao giờ yêu cầu chị cung cấp mã OTP qua điện thoại."* → **Thấp**.
 
 Giải thích: có từ "OTP" nhưng đây là câu nhắc an toàn, nên nhóm *SAFE_ADVICE* trừ điểm. Muốn lên mức cao phải có ≥ 2 nhóm dấu hiệu hoặc 2 đoạn liên tiếp.
 
-## Phần 5 – Khả năng chịu lỗi (1,5 phút)
+## Phần 5 – Khả năng chịu lỗi 
 
 1. Đang gọi bằng micro thì **tắt cửa sổ AI service**. Huy hiệu chuyển sang "luật từ khóa (dự phòng)" và trang vẫn chấm điểm.
 2. **Bật lại** AI service. Sau ≤ 15 giây trang tự về "AI Python".
 3. *(Nếu đã build C++)* Đổi tên file `audio_core*.pyd` rồi khởi động lại AI. `/health` báo `audio: librosa`, hệ thống vẫn chạy.
 
-## Phần 6 – Dashboard và lịch sử (1,5 phút)
+## Phần 6 – Dashboard và lịch sử 
 
 1. Vào **Tổng quan** (tab admin): xu hướng theo ngày, bấm sang 12 tuần, xem phân bố mức và kịch bản hay gặp.
 2. Ở **Cảnh báo đang mở**, bấm *Báo nhầm* một cảnh báo. Tỉ lệ báo nhầm cập nhật: đây là phản hồi của con người để hiệu chỉnh hệ thống.
 3. Vào **Lịch sử** → chi tiết cuộc gọi vừa demo. Chỉ ra lời thoại đã che số (`[SĐT]`, `[SỐ]`).
 4. Chỉ nhanh **nhật ký kiểm toán** ở cuối trang Tổng quan.
 
-## Phần 7 – Kết quả và hạn chế (1 phút)
+## Phần 7 – Kết quả và hạn chế 
 
 Mở `data/eval_report.md` và nói thẳng:
 
