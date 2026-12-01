@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "_ghi_chu": "Nguồn DUY NHẤT của bộ luật từ khóa. rules.js (trình duyệt), ai_service/rules_engine.py và tools/gen_seed.py đều đọc file này. Sửa ở đây rồi chạy lại tools/gen_seed.py để đồng bộ bảng scam_patterns.",
+  "thresholds": { "medium": 40, "high": 70 },
+  "same_category_factor": 0.5,
+  "min_categories_for_high": 2,
+  "combos": [
+    { "code": "COMBO_IMPERSONATION_CREDENTIAL", "if_all": ["impersonation", "credential"], "bonus": 15, "detail": "Mạo danh kết hợp đòi thông tin xác thực" },
+    { "code": "COMBO_IMPERSONATION_MONEY", "if_all": ["impersonation", "money_transfer"], "bonus": 15, "detail": "Mạo danh kết hợp yêu cầu chuyển tiền" },
+    { "code": "COMBO_THREAT_MONEY", "if_all": ["threat", "money_transfer"], "bonus": 10, "detail": "Đe dọa kết hợp yêu cầu chuyển tiền" },
+    { "code": "COMBO_REMOTE_CREDENTIAL", "if_all": ["remote_access", "credential"], "bonus": 10, "detail": "Dụ cài ứng dụng/bấm link kết hợp đòi mã" }
+  ],
+  "patterns": [
+    {
+      "code": "IMPERSONATE_AUTHORITY",
+      "name": "Mạo danh cơ quan chức năng",
+      "category": "impersonation",
+      "weight": 20,
+      "keywords": ["công an", "cán bộ công an", "bộ công an", "viện kiểm sát", "tòa án", "cơ quan điều tra", "điều tra viên", "cảnh sát", "cục thuế", "chi cục thuế"],
+      "description": "Người gọi tự xưng công an, viện kiểm sát, tòa án, cơ quan thuế.",
+      "advice": "Cơ quan chức năng không làm việc qua điện thoại để yêu cầu chuyển tiền hay đọc mã. Đề nghị người gọi gửi giấy mời chính thức."
+    },
+    {
+      "code": "IMPERSONATE_BANK",
+      "name": "Mạo danh nhân viên/bộ phận ngân hàng",
+      "category": "impersonation",
+      "weight": 15,
+      "keywords": ["nhân viên ngân hàng", "tổng đài ngân hàng", "bộ phận chống gian lận", "phòng chống gian lận", "bộ phận bảo mật", "trung tâm thẻ", "ngân hàng nhà nước"],
+      "description": "Người gọi tự xưng là nhân viên hoặc bộ phận của ngân hàng.",
+      "advice": "Xác minh danh tính qua hệ thống nội bộ, không dựa vào lời tự giới thiệu."
+    },
+    {
+      "code": "IMPERSONATE_INTERNAL",
+      "name": "Mạo danh lãnh đạo/bộ phận nội bộ",
+      "category": "impersonation",
+      "weight": 15,
+      "keywords": ["giám đốc chi nhánh", "ban giám đốc", "cấp trên của em", "sếp của em", "phòng công nghệ thông tin", "bộ phận kỹ thuật", "hội sở yêu cầu", "trưởng phòng yêu cầu"],
+      "description": "Người gọi giả làm cấp trên hoặc bộ phận nội bộ để ép nhân viên làm sai quy trình.",
+      "advice": "Gọi lại cho người đó qua số nội bộ đã biết trước khi làm theo yêu cầu."
+    },
+    {
+      "code": "CREDENTIAL_OTP",
+      "name": "Yêu cầu mã OTP/mã xác thực",
+      "category": "credential",
+      "weight": 30,
+      "keywords": ["mã otp", "otp", "mã xác thực", "mã xác nhận", "smart otp", "đọc mã", "mã vừa gửi", "mã gồm 6 số", "mã 6 số", "tin nhắn chứa mã"],
+      "description": "Đòi đọc mã OTP hoặc mã xác thực giao dịch.",
+      "advice": "Tuyệt đối không đọc hoặc yêu cầu khách đọc OTP qua điện thoại."
+    },
+    {
+      "code": "CREDENTIAL_PASSWORD",
+      "name": "Yêu cầu mật khẩu/PIN/CVV",
+      "category": "credential",
+      "weight": 25,
+      "keywords": ["mật khẩu", "mã pin", "số pin", "tên đăng nhập", "cvv", "mã cvv", "ba số mặt sau", "3 số mặt sau", "số mặt sau thẻ"],
+      "description": "Đòi mật khẩu, mã PIN, CVV.",
+      "advice": "Ngân hàng không bao giờ hỏi mật khẩu, PIN hay CVV. Từ chối và ghi nhận cuộc gọi."
+    },
+    {
+      "code": "ACCOUNT_TAKEOVER",
+      "name": "Đòi đổi thông tin/bỏ qua xác minh",
+      "category": "credential",
+      "weight": 20,
+      "keywords": ["đổi số điện thoại", "thay đổi số điện thoại", "cập nhật số điện thoại", "đổi email", "cấp lại mật khẩu", "đặt lại mật khẩu", "reset mật khẩu", "mở khóa tài khoản", "bỏ qua xác minh", "không cần xác minh", "bỏ qua quy trình", "đổi sim", "nâng cấp sim"],
+      "description": "Yêu cầu đổi số điện thoại/email nhận OTP, cấp lại mật khẩu, bỏ qua bước xác minh.",
+      "advice": "Thực hiện đủ các bước xác minh danh tính theo quy trình, không có ngoại lệ qua điện thoại."
+    },
+    {
+      "code": "PERSONAL_INFO",
+      "name": "Hỏi thông tin định danh nhạy cảm",
+      "category": "credential",
+      "weight": 15,
+      "keywords": ["số căn cước", "căn cước công dân", "cccd", "chứng minh nhân dân", "số tài khoản", "số thẻ", "ngày hết hạn thẻ", "ảnh chân dung", "xác thực sinh trắc", "quay video khuôn mặt"],
+      "description": "Hỏi số CCCD, số thẻ, ảnh khuôn mặt…",
+      "advice": "Chỉ đối chiếu thông tin theo kịch bản xác minh chuẩn, không đọc thông tin của khách cho người gọi."
+    },
+    {
+      "code": "MONEY_TRANSFER",
+      "name": "Yêu cầu chuyển tiền/nộp phí",
+      "category": "money_transfer",
+      "weight": 20,
+      "keywords": ["chuyển tiền", "chuyển khoản", "tài khoản an toàn", "tài khoản tạm giữ", "tài khoản của cơ quan", "nộp tiền", "phí xử lý", "phí hồ sơ", "phí giải ngân", "đặt cọc", "chuyển gấp", "nộp phạt"],
+      "description": "Yêu cầu chuyển tiền vào 'tài khoản an toàn', nộp phí trước.",
+      "advice": "Không có 'tài khoản an toàn' nào. Tạm dừng giao dịch và báo giám sát viên."
+    },
+    {
+      "code": "REMOTE_ACCESS",
+      "name": "Dụ cài ứng dụng/điều khiển từ xa/bấm link",
+      "category": "remote_access",
+      "weight": 25,
+      "keywords": ["cài ứng dụng", "tải ứng dụng", "cài app", "tải app", "teamviewer", "ultraviewer", "anydesk", "bấm vào link", "nhấn vào đường link", "đường link", "file apk", "chia sẻ màn hình", "quét mã qr"],
+      "description": "Dụ cài app lạ, phần mềm điều khiển từ xa, bấm link hoặc quét QR.",
+      "advice": "Không cài ứng dụng hoặc mở link do người gọi gửi. Chỉ dùng ứng dụng chính thức."
+    },
+    {
+      "code": "URGENCY",
+      "name": "Tạo áp lực thời gian",
+      "category": "urgency",
+      "weight": 10,
+      "keywords": ["ngay lập tức", "khẩn cấp", "ngay bây giờ", "trong vòng 30 phút", "trong hôm nay", "hết hạn hôm nay", "cần gấp", "làm gấp", "nhanh lên", "không còn thời gian", "trước 5 giờ chiều"],
+      "description": "Thúc ép phải làm ngay, không cho thời gian suy nghĩ.",
+      "advice": "Áp lực thời gian là dấu hiệu kinh điển. Bình tĩnh, làm chậm lại và xác minh."
+    },
+    {
+      "code": "FAMILY_EMERGENCY",
+      "name": "Tin khẩn về người thân",
+      "category": "urgency",
+      "weight": 15,
+      "keywords": ["bị tai nạn", "đang cấp cứu", "phải mổ gấp", "đóng viện phí", "tạm ứng viện phí", "người nhà bị"],
+      "description": "Báo người thân gặp nạn để ép chuyển tiền.",
+      "advice": "Liên hệ trực tiếp người thân hoặc bệnh viện qua số chính thức trước khi làm gì."
+    },
+    {
+      "code": "THREAT",
+      "name": "Đe dọa pháp lý/khóa tài khoản",
+      "category": "threat",
+      "weight": 20,
+      "keywords": ["bị bắt", "khởi tố", "lệnh bắt", "bắt giam", "truy nã", "phong tỏa tài khoản", "khóa tài khoản", "đóng băng tài khoản", "đường dây rửa tiền", "rửa tiền", "ma túy", "liên quan đến vụ án", "bị kiện", "xử lý hình sự"],
+      "description": "Đe dọa bắt giữ, khởi tố, phong tỏa tài khoản.",
+      "advice": "Đe dọa qua điện thoại là chiêu gây hoảng loạn. Giữ bình tĩnh, không làm theo."
+    },
+    {
+      "code": "ISOLATION_SECRECY",
+      "name": "Yêu cầu giữ bí mật/cô lập",
+      "category": "threat",
+      "weight": 20,
+      "keywords": ["giữ bí mật", "bí mật điều tra", "không được nói với ai", "đừng nói với ai", "không được kể", "không được cúp máy", "không được tắt máy", "đừng cúp máy", "ra chỗ vắng", "vào phòng riêng"],
+      "description": "Bắt giữ bí mật, không cúp máy, ra chỗ vắng – cô lập nạn nhân.",
+      "advice": "Yêu cầu giữ bí mật là dấu hiệu lừa đảo. Hãy hỏi ý kiến đồng nghiệp/giám sát viên."
+    },
+    {
+      "code": "LURE_REWARD",
+      "name": "Dụ dỗ lợi ích",
+      "category": "lure",
+      "weight": 15,
+      "keywords": ["trúng thưởng", "quà tặng", "hoàn tiền", "nâng hạn mức", "vay nhanh", "giải ngân", "ưu đãi đặc biệt", "nhận thưởng", "hoàn thuế", "lãi suất cao", "việc nhẹ lương cao"],
+      "description": "Hứa trúng thưởng, hoàn tiền, nâng hạn mức, giải ngân nhanh.",
+      "advice": "Ưu đãi thật được thông báo qua kênh chính thức, không yêu cầu đóng phí hay đọc mã."
+    },
+    {
+      "code": "SAFE_ADVICE",
+      "name": "Lời khuyên an toàn (giảm điểm)",
+      "category": "benign",
+      "weight": -25,
+      "keywords": ["không bao giờ yêu cầu", "không cung cấp mã", "tuyệt đối không cung cấp", "không chia sẻ mã", "không cung cấp otp", "đừng cung cấp", "cảnh giác lừa đảo", "không đọc mã", "không bấm vào link lạ"],
+      "description": "Câu cảnh báo an toàn thường gặp trong cuộc gọi hợp lệ.",
+      "advice": ""
+    },
+    {
+      "code": "OFFICIAL_CHANNEL",
+      "name": "Hướng dẫn qua kênh chính thức (giảm điểm)",
+      "category": "benign",
+      "weight": -10,
+      "keywords": ["tổng đài chính thức", "số hotline in trên thẻ", "đến quầy giao dịch", "phòng giao dịch gần nhất", "ứng dụng chính thức của ngân hàng", "gọi lại số tổng đài"],
+      "description": "Hướng khách về kênh chính thức – dấu hiệu cuộc gọi hợp lệ.",
+      "advice": ""
+    }
+  ]
+}

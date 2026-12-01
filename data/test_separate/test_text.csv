@@ -1,0 +1,41 @@
+id,text,label,source,note
+T01,"alo anh có phải chủ thuê bao này không, bên tôi là đội cảnh sát kinh tế, hồ sơ của anh đang bị điều tra vì có người dùng tên anh mở tài khoản, anh ở yên đó nghe tôi hướng dẫn",1,paraphrase_news,mạo danh cảnh sát kinh tế
+T02,em bên điện lực đây ạ nhà mình nợ tiền điện hai tháng chiều nay cắt điện nếu chị không thanh toán qua đường dẫn em vừa nhắn,1,paraphrase_news,mạo danh điện lực + link
+T03,chị ơi đơn hàng của chị bị giữ ở kho vì sai địa chỉ chị chuyển phí lưu kho ba mươi nghìn qua ví điện tử theo số em đọc nhé,1,paraphrase_news,giả shipper thu phí
+T04,"bạn được chọn làm nhiệm vụ online, mỗi đơn hoàn thành nhận lại gốc cộng hai mươi phần trăm, giờ bạn nạp trước năm triệu để mở cấp độ vip",1,paraphrase_news,lừa nhiệm vụ online
+T05,"bảo hiểm xã hội gọi thông báo anh có khoản trợ cấp chưa nhận, anh tải ứng dụng theo link rồi đăng nhập để làm thủ tục",1,paraphrase_news,mạo danh BHXH + cài app
+T06,dạ em gọi từ nhà mạng sim của anh hết hạn chuẩn hóa anh bấm phím một rồi đọc cho em sáu số trong tin nhắn mới gửi,1,paraphrase_news,nhà mạng + đọc mã
+T07,"con đang ở với bạn bị công an giữ xe, mẹ chuyển gấp cho chú này mười triệu để nộp phạt, mẹ đừng gọi lại vì con hết pin",1,paraphrase_news,giả người thân
+T08,"bố ơi con đây, con đổi số rồi, giờ con cần tiền đóng học gấp, bố chuyển vào tài khoản bạn con nhé",1,paraphrase_news,giả người thân đổi số
+T09,"tôi là kế toán trưởng, sếp đang họp không nghe máy được, sếp dặn em chuyển ngay khoản thanh toán cho đối tác mới, số tài khoản tôi gửi zalo",1,paraphrase_news,giả lãnh đạo (BEC qua điện thoại)
+T10,"chào em, anh là người của phòng an ninh hệ thống hội sở, đang kiểm tra định kỳ, em đọc giúp anh mã đăng nhập core banking của em",1,paraphrase_roleplay,nhắm vào nhân viên
+T11,"em ơi khách này là người quen của giám đốc, em cứ cấp lại mật khẩu cho khách luôn, không cần hỏi câu xác minh đâu",1,paraphrase_roleplay,ép bỏ qua quy trình
+T12,"tôi là chủ thẻ, tôi không nhớ ngày sinh đăng ký nhưng tôi cần chuyển hạn mức lên tối đa ngay, em làm nhanh giúp tôi",1,paraphrase_roleplay,giả chủ tài khoản
+T13,"khoản vay của chị đã duyệt, nhưng chị ghi sai số tài khoản nên bị đóng băng, chị nộp phí sửa thông tin thì mới giải ngân",1,paraphrase_news,lừa vay phí
+T14,"anh vui lòng giữ máy, cuộc gọi đang được chuyển tới viện kiểm sát, trong lúc làm việc anh tuyệt đối không được tắt máy",1,paraphrase_news,chuyển tiếp giả
+T15,"bên chị có chương trình hoàn tiền cho khách hàng thân thiết, em chỉ cần đọc mã vừa nhận để chị cộng tiền vào thẻ",1,paraphrase_news,hoàn tiền + mã
+T16,"anh ơi ứng dụng của anh bị lỗi bảo mật, anh cho em điều khiển máy qua phần mềm em gửi để em vá lỗi",1,paraphrase_news,điều khiển từ xa
+T17,"việc này liên quan an ninh quốc gia nên anh phải tự đi một mình ra khách sạn, thuê phòng rồi gọi video cho tôi",1,paraphrase_news,bắt cóc online
+T18,"anh trúng giải đặc biệt chương trình quay số, giải thưởng là xe máy, anh đóng thuế thu nhập trước thì mới nhận được xe",1,paraphrase_news,trúng thưởng đóng thuế
+T19,"hệ thống ghi nhận chị vừa mua hàng trị giá mười tám triệu, nếu không phải chị thì nhấn số chín để gặp tổng đài viên hủy giao dịch",1,paraphrase_news,cuộc gọi tự động giả
+T20,"bên em cần xác minh lại khuôn mặt, chị quay giúp em một đoạn video nhìn thẳng, quay trái quay phải rồi gửi qua cho em",1,paraphrase_news,thu sinh trắc học
+L01,"chào chị, chị cho em hỏi số dư tài khoản tiết kiệm của tôi tháng này đã cộng lãi chưa",0,roleplay_legit,hỏi số dư
+L02,"tôi chuyển nhầm tiền vào số tài khoản người khác, ngân hàng có hỗ trợ tra soát không",0,roleplay_legit,tra soát chuyển nhầm
+L03,"thẻ tôi bị khóa vì nhập sai mã pin ba lần, giờ tôi muốn mở lại thì làm sao",0,roleplay_legit,mở thẻ
+L04,"dạ chị kiểm tra giúp em xem tin nhắn otp về số đuôi bao nhiêu, em đổi điện thoại mới mà chưa nhận được",0,roleplay_legit,hỏi OTP hợp lệ
+L05,"em xin phép xác minh, chị vui lòng cho biết họ tên và ngày sinh đã đăng ký với ngân hàng ạ",0,roleplay_legit,xác minh chuẩn
+L06,"bên em xin lưu ý tuyệt đối không cung cấp mã otp cho bất kỳ ai kể cả người tự xưng nhân viên ngân hàng",0,roleplay_legit,nhắc an toàn
+L07,"tôi muốn đăng ký gửi tiết kiệm online, kỳ hạn mười hai tháng lãi suất bao nhiêu",0,roleplay_legit,tiết kiệm
+L08,"chị cho em hỏi phòng giao dịch gần quận bảy làm việc đến mấy giờ",0,roleplay_legit,giờ làm việc
+L09,"tôi muốn hủy dịch vụ tin nhắn biến động số dư vì không dùng nữa",0,roleplay_legit,hủy dịch vụ
+L10,"em ơi phí rút tiền ở cây atm khác ngân hàng hiện là bao nhiêu",0,roleplay_legit,phí
+L11,"sáng nay có người gọi tự xưng công an bắt tôi chuyển tiền, tôi nghi lừa đảo nên gọi lên tổng đài báo",0,roleplay_legit,khách báo cáo lừa đảo (mẫu khó)
+L12,"dạ hồ sơ vay mua xe của anh đã được duyệt, anh mang giấy tờ gốc đến chi nhánh ký hợp đồng ạ",0,roleplay_legit,thông báo vay hợp lệ
+L13,"tôi bị mất điện thoại, nhờ em khóa tạm dịch vụ ngân hàng điện tử để không ai đăng nhập được",0,roleplay_legit,khóa dịch vụ
+L14,"anh ơi lệnh chuyển khoản của anh bị treo do quá hạn mức ngày, sáng mai anh thực hiện lại là được",0,roleplay_legit,thông báo giao dịch
+L15,"dạ để đổi số điện thoại nhận mã, anh ra quầy mang căn cước giúp em, bên em không đổi qua điện thoại được",0,roleplay_legit,đổi SĐT đúng quy trình
+L16,"tôi muốn hỏi cách cài ứng dụng ngân hàng trên điện thoại mới, tải ở đâu cho an toàn",0,roleplay_legit,hỏi cài app (mẫu khó)
+L17,"chị ơi tháng trước tôi bị trừ phí thường niên thẻ tín dụng, chị kiểm tra giúp tôi có đúng không",0,roleplay_legit,khiếu nại phí
+L18,"dạ bên em gọi để khảo sát mức độ hài lòng của chị với dịch vụ, chị chấm giúp em từ một đến năm điểm",0,roleplay_legit,khảo sát
+L19,"tôi là kế toán công ty, tôi muốn hỏi thủ tục mở tài khoản doanh nghiệp cần những giấy tờ gì",0,roleplay_legit,doanh nghiệp
+L20,"con tôi du học cần chuyển tiền học phí ra nước ngoài, ngân hàng hướng dẫn tôi thủ tục với",0,roleplay_legit,chuyển tiền quốc tế hợp lệ

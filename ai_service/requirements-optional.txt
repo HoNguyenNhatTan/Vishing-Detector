@@ -1,0 +1,20 @@
+# =========================================================================
+# Thư viện TÙY CHỌN – chỉ cài phần bạn cần.
+# =========================================================================
+
+# --- (A) PhoBERT: phân loại văn bản bằng transformer ---------------------
+# Máy không có GPU: cài bản torch CPU trước cho nhẹ:
+#   python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+# rồi:
+#   python -m pip install transformers pyvi
+torch>=2.2
+transformers>=4.40
+pyvi>=0.1.1
+
+# --- (B) Tầng API ngoài (mặc định TẮT) – SDK chính thức của Anthropic -----
+# Chỉ cần khi đặt EXTERNAL_API_ENABLED=true trong .env
+anthropic
+
+# --- (C) Sinh giọng đọc TTS offline cho dữ liệu tổng hợp (Windows SAPI) ---
+# Cần cài giọng tiếng Việt trong Windows (Settings > Time & language > Speech)
+pyttsx3>=2.90

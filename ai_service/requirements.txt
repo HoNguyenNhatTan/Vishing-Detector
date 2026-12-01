@@ -1,0 +1,27 @@
+# =========================================================================
+# Thư viện LÕI của dịch vụ AI (Python 3.10 – 3.13, Windows, CPU)
+# Cài:  .venv\Scripts\python.exe -m pip install -r requirements.txt
+# Tùy chọn (PhoBERT, API ngoài): xem requirements-optional.txt
+# =========================================================================
+
+# Web API + WebSocket
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+
+# Tính toán, âm thanh
+numpy>=1.24
+librosa>=0.10.2
+soundfile>=0.12
+
+# Nhận dạng giọng nói chạy cục bộ (CTranslate2, chạy tốt trên CPU int8)
+faster-whisper>=1.0
+
+# Mô hình văn bản baseline (TF-IDF + Logistic Regression)
+scikit-learn>=1.3
+joblib>=1.3
+
+# Build module C++ audio_core (GĐ4) – cmake/ninja cài qua pip, không cần cài riêng
+pybind11>=2.12
+cmake>=3.24
+ninja>=1.11

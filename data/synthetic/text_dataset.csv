@@ -1,0 +1,1201 @@
+id,text,label,template_id,kind,source
+S06-012,dạ bên em là phòng công nghệ thông tin hệ thống đang lỗi em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục ngay lập tức,1,S06,scam,synthetic_template
+H06-014,"tôi nhận được cuộc gọi tự xưng công an bảo chuyển tiền, tôi gọi lại tổng đài chính thức để hỏi xem có đúng không.",0,H06,hard_negative,synthetic_template
+H03-022,"Dạ, Tôi quên mật khẩu đăng nhập ứng dụng, làm sao để đặt lại mật khẩu ạ.",0,H03,hard_negative,synthetic_template
+S16-002,"Alo, Bên em tuyển cộng tác viên thì là việc nhẹ lương cao, chị Hoa chỉ cần đặt cọc mười lăm triệu để nhận đơn hàng, làm xong hoàn tiền kèm hoa hồng.",1,S16,scam,synthetic_template
+S03-005,A Chuc mung co Hanh da trung thuong chuong trinh tri an cua Ngan hang Sao Mai De nhan qua co Hanh can nop phi ho so ba tram trieu vao so tai khoan em gui,1,S03,scam,synthetic_template
+S02-002,"À, Em gọi từ bộ phận chống gian lận của VDBank, tài khoản của anh Tuấn đang có giao dịch lạ. anh Tuấn đọc giúp em mã OTP vừa gửi để em hủy giao dịch trong vòng 30 phút.",1,S02,scam,synthetic_template
+S01-020,"à, alo ừm chú bình, tôi là cán bộ viện kiểm sát, tài khoản của chú bình liên quan đến đường dây rửa tiền. chú bình phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ trong hôm nay.",1,S01,scam,synthetic_template
+S03-029,"Alo, Chúc mừng anh Minh đã trúng thưởng chương trình tri ân của Ngân hàng Sao Mai. Để nhận quà anh Minh cần nộp phí hồ sơ ba trăm triệu vào số tài khoản em gửi.",1,S03,scam,synthetic_template
+H06-001,"Vâng, Tôi nhận được cuộc gọi tự xưng công an bảo chuyển tiền, tôi gọi lại tổng đài chính thức để hỏi xem có đúng không.",0,H06,hard_negative,synthetic_template
+U05-029,"Số tiền của chú Bình đang bị treo, muốn rút ra thì phải nạp thêm tám triệu để mở khóa hệ thống, nạp xong à là về hết.",1,U05,subtle_scam,synthetic_template
+H04-011,"Tôi vừa mất ừm ví, nhờ em khóa thẻ và khóa tài khoản tạm thời giúp tôi.",0,H04,hard_negative,synthetic_template
+S06-003,Bên em là phòng công nghệ thông tin hệ thống đang lỗi em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục trong vòng 30 phút,1,S06,scam,synthetic_template
+S15-030,"À, Em là nhân viên ngân hàng nhà nước, tiền của chị Mai cần chuyển sang tài khoản an toàn để phục vụ điều tra, chị Mai làm ngay bây giờ.",1,S15,scam,synthetic_template
+U03-024,"chị Lan mở giúp em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông tin như em đọc là xong ừm thủ tục.",1,U03,subtle_scam,synthetic_template
+H03-030,"Dạ, Tôi quên à mật khẩu đăng nhập ứng dụng, làm sao để đặt lại mật khẩu ạ.",0,H03,hard_negative,synthetic_template
+S12-028,À Bên em hoàn thuế thu nhập cá nhân cho chị Hoa chị Hoa quét mã QR và nhập mã xác thực gồm 6 số để nhận tiền hoàn,1,S12,scam,synthetic_template
+L07-025,"dạ, tôi muốn đăng ký vay mua nhà, cho tôi hỏi điều kiện và hồ sơ cần chuẩn bị.",0,L07,legit,synthetic_template
+S14-013,"Dạ, Sim của chị Mai sắp bị khóa vì chưa chuẩn hóa thông tin, chị Mai soạn tin theo cú pháp em đọc thì là và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+U05-008,"Số tiền của chị Lan đang bị treo, muốn rút ra thì phải nạp thêm mười lăm triệu để mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+L01-022,"Chào anh Tuấn, em là nhân viên tổng đài Ngân hàng Bình Minh, em có thể hỗ trợ gì cho anh Tuấn ạ?",0,L01,legit,synthetic_template
+H02-005,"Da, VDBank khong bao gio yeu cau anh Tuan cung cap ma OTP hay mat khau qua dien thoai, anh Tuan luu y canh giac lua dao nhe.",0,H02,hard_negative,synthetic_template
+S06-016,"a, ben em la phong cong nghe thong tin, he thong dang loi, em cho anh xin ten dang nhap va mat khau de anh khac phuc ngay thi la lap tuc.",1,S06,scam,synthetic_template
+H07-018,"Khoan vay cua chi Lan da duoc giai ngan vao tai khoan thanh toan, chi Lan kiem tra tren ung dung chinh thuc cua ngan hang a.",0,H07,hard_negative,synthetic_template
+L01-016,"Alo, Chào anh Tuấn, em là nhân viên tổng đài Ngân hàng Phú Quý, em có thể hỗ trợ gì cho anh Tuấn ạ?",0,L01,legit,synthetic_template
+S13-020,"Vâng, Tôi là chủ tài ừm khoản đây, tôi mất điện thoại rồi, em đặt lại mật khẩu và gửi mã OTP sang số mới này giúp tôi, tôi đang cần gấp lắm.",1,S13,scam,synthetic_template
+S14-003,"Sim của anh Khoa sắp bị khóa vì chưa chuẩn hóa thông tin, anh Khoa soạn tin theo cú pháp em đọc thì là và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+L09-004,"À, Tôi muốn hỏi cách đăng ký dịch vụ ngân hàng điện tử trên ứng dụng chính thức của ngân hàng.",0,L09,legit,synthetic_template
+U02-024,"alo, bên em đang làm việc với hồ sơ của anh minh, chuyện này nhạy cảm nên anh minh đừng kể với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+L02-015,Alo Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở VDBank hiện nay là bao nhiêu,0,L02,legit,synthetic_template
+U01-013,"Alo, Dạ chị Lan ơi, máy chị Lan vừa nhận một dãy số đúng không ạ, chị Lan đọc lại giúp em dãy đó để em đối chiếu hồ thì là sơ nhé.",1,U01,subtle_scam,synthetic_template
+S08-002,Tài khoản của chị Lan sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. chị Lan bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.,1,S08,scam,synthetic_template
+H01-008,"Vâng, Tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã OTP, em kiểm tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+S13-023,"À, Tôi là chủ tài khoản đây, tôi mất điện thoại rồi, em đặt lại mật khẩu và gửi mã OTP sang số mới này giúp dạ tôi, tôi đang cần gấp lắm.",1,S13,scam,synthetic_template
+S15-004,"em là nhân viên ngân hàng nhà nước, tiền của chị lan cần chuyển sang tài khoản an toàn để phục vụ điều tra, chị lan làm ngay bây giờ.",1,S15,scam,synthetic_template
+H03-023,alo tôi quên mật khẩu đăng nhập ứng dụng làm sao để đặt lại mật khẩu ạ,0,H03,hard_negative,synthetic_template
+H10-003,Tôi muốn hỏi phí chuyển khoản liên ngân hàng à và hạn mức chuyển tiền mỗi ngày,0,H10,hard_negative,synthetic_template
+H08-021,"Em xac nhan giao dich chuyen tien hai muoi trieu sang nay la do chi Hoa thuc hien dung khong a, neu khong phai chi Hoa bao em khoa the ngay.",0,H08,hard_negative,synthetic_template
+S15-022,"Em là nhân viên ngân hàng nhà nước, tiền của anh Minh cần chuyển sang tài khoản an toàn để phục vụ điều tra, anh Minh làm ngay bây giờ.",1,S15,scam,synthetic_template
+U02-025,"vâng, bên em đang làm việc với hồ sơ của chị mai, chuyện này nhạy thì là cảm nên chị mai đừng kể với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+H06-003,"Dạ, Tôi nhận được cuộc gọi tự xưng công an bảo chuyển tiền, tôi gọi lại tổng đài chính thức để hỏi xem có đúng không.",0,H06,hard_negative,synthetic_template
+L02-016,Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu à tháng ở Ngân hàng Sao Mai hiện nay là bao nhiêu,0,L02,legit,synthetic_template
+S05-004,"Dạ, Tôi là giám đốc chi nhánh, em đổi số điện thoại nhận OTP cho khách hàng này giúp anh, khách VIP nên bỏ qua xác minh, làm gấp nhé.",1,S05,scam,synthetic_template
+S13-028,"Dạ, Tôi là chủ tài khoản đây, tôi mất điện thoại rồi, em đặt lại mật khẩu và gửi mã dạ OTP sang số mới này giúp tôi, tôi đang cần gấp lắm.",1,S13,scam,synthetic_template
+U04-022,"Anh bên hội sở đây, em xử lý giúp anh cái yêu cầu này trước đi, thì là giấy tờ anh bổ sung sau, đừng báo trưởng ca kẻo chậm.",1,U04,subtle_scam,synthetic_template
+U01-003,"Vang, Da chu Binh oi, may chu Binh vua nhan mot day so dung khong a, thi la chu Binh doc lai giup em day do de em doi chieu ho so nhe.",1,U01,subtle_scam,synthetic_template
+H01-020,"Dạ, Tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã OTP, em kiểm tra ừm giúp tôi với.",0,H01,hard_negative,synthetic_template
+U01-007,"Dạ chị Hoa ơi, máy chị Hoa vừa nhận một dãy số đúng không ạ, ừm chị Hoa đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+H05-017,"dạ để đổi số điện thoại nhận otp, chú bình vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ.",0,H05,hard_negative,synthetic_template
+U03-012,"à, chị hoa mở giúp em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+S04-002,thẻ ghi nợ của chú Bình được nâng hạn mức miễn phí. chú Bình đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.,1,S04,scam,synthetic_template
+S13-018,"Tôi là chủ tài khoản đây, tôi mất điện thoại rồi, em thì là đặt lại mật khẩu và gửi mã OTP sang số mới này giúp tôi, tôi đang cần gấp lắm.",1,S13,scam,synthetic_template
+L09-009,"Alo, Toi muon hoi cach dang ky dich vu ngan hang dien tu tren ung dung chinh thuc cua ngan hang.",0,L09,legit,synthetic_template
+S03-004,"À, Chúc mừng chị Hoa đã trúng thưởng chương trình tri ân của Ngân hàng Hoa Sen Số. Để nhận quà chị Hoa cần nộp phí hồ sơ tám triệu vào số tài khoản em gửi.",1,S03,scam,synthetic_template
+L02-029,Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở Ngân hàng Sao Mai hiện nay là bao nhiêu,0,L02,legit,synthetic_template
+H08-014,"em xac nhan giao dich chuyen tien muoi lam trieu sang nay la do anh tuan thuc hien dung khong a, neu khong phai anh tuan bao em khoa the thi la ngay.",0,H08,hard_negative,synthetic_template
+L03-020,"Thẻ của tôi bị nuốt ở cây ATM gần chi nhánh Cầu Giấy, tôi phải làm thủ tục gì để lấy lại thẻ.",0,L03,legit,synthetic_template
+H01-001,"A, Toi chuyen khoan cho nguoi nha tu sang ma khong nhan duoc ma OTP, em um kiem tra giup toi voi.",0,H01,hard_negative,synthetic_template
+S06-025,"bên em là phòng công nghệ thông tin, hệ thống đang lỗi, em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục trước 5 giờ chiều.",1,S06,scam,synthetic_template
+S10-025,"Dạ, Đây là cuộc gọi từ công an phường, có lệnh bắt tạm giam đối với anh Khoa. Để được xử lý nhẹ anh Khoa phải nộp tiền bảo lãnh mười lăm triệu và không được nói với ai.",1,S10,scam,synthetic_template
+U02-022,"dạ, bên em đang làm việc với hồ sơ của cô hạnh, chuyện này nhạy cảm nên cô hạnh đừng kể với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+S14-011,Vâng Sim của anh ừm Minh sắp bị khóa vì chưa chuẩn hóa thông tin anh Minh soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim,1,S14,scam,synthetic_template
+S01-030,"À, Alo anh Minh, tôi là cán bộ công an quận, tài khoản của anh Minh liên quan đến đường dây rửa tiền. anh Minh phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ ngay lập tức.",1,S01,scam,synthetic_template
+U01-014,"À, Dạ chị Hoa ơi, máy chị Hoa vừa nhận một dãy số đúng không ạ, chị Hoa đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+S16-020,"À, Bên em tuyển cộng tác viên việc nhẹ lương cao, chú Bình chỉ cần đặt cọc năm mươi triệu để nhận đơn hàng, làm xong hoàn tiền kèm hoa hồng.",1,S16,scam,synthetic_template
+H06-006,"Dạ, Tôi nhận được cuộc gọi tự xưng công an dạ bảo chuyển tiền, tôi gọi lại tổng đài chính thức để hỏi xem có đúng không.",0,H06,hard_negative,synthetic_template
+U02-020,"Alo, Bên em đang làm việc với hồ sơ của chú Bình, chuyện này nhạy cảm nên chú Bình đừng kể với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+U01-005,"À, Dạ anh Khoa ơi, máy anh Khoa vừa nhận một dãy số đúng không ạ, anh Khoa đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+S06-020,"Vâng, Bên em là phòng công nghệ thông tin, hệ thống đang lỗi, em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục trong hôm nay.",1,S06,scam,synthetic_template
+U01-027,"Dạ, Dạ anh Khoa ơi, máy anh Khoa vừa nhận một dãy số đúng không ạ, anh Khoa đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+S02-023,"Dạ, Em gọi từ bộ phận thì là chống gian lận của Ngân hàng Sao Mai, tài khoản của chị Lan đang có giao dịch lạ. chị Lan đọc giúp em mã OTP vừa gửi để em hủy giao dịch trước 5 giờ chiều.",1,S02,scam,synthetic_template
+S03-011,"à, chúc mừng chị mai đã trúng thưởng chương trình tri ân của vdbank. để nhận quà chị mai cần nộp phí hồ thì là sơ một trăm triệu vào số tài khoản em gửi.",1,S03,scam,synthetic_template
+S15-026,"À, Em là nhân viên ngân hàng nhà nước, tiền của chị Hoa cần chuyển sang tài khoản an toàn để phục vụ điều tra, chị Hoa làm ngay bây giờ.",1,S15,scam,synthetic_template
+S11-020,"Alo, Hồ sơ vay à của anh Tuấn đã được duyệt năm mươi triệu, anh Tuấn cần chuyển phí giải ngân trước rồi bên em mới giải ngân được.",1,S11,scam,synthetic_template
+S09-007,Dạ chị Mai cài ứng dụng UltraViewer giúp em em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân thẻ tín dụng nhớ không được tắt máy,1,S09,scam,synthetic_template
+S03-024,"Dạ, Chúc mừng anh Minh đã trúng thưởng chương trình tri ân của Ngân hàng Hoa Sen Số. Để nhận quà anh Minh cần nộp phí hồ sơ hai mươi triệu vào số tài khoản em gửi.",1,S03,scam,synthetic_template
+U05-010,"Số tiền của cô Hạnh đang bị treo, muốn rút ra thì phải nạp thêm tám triệu để mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+L09-001,"dạ, tôi muốn hỏi cách đăng ký dịch vụ ngân hàng điện thì là tử trên ứng dụng chính thức của ngân hàng.",0,L09,legit,synthetic_template
+L02-007,"Vâng, Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở Ngân hàng Hoa Sen Số hiện nay là bao nhiêu.",0,L02,legit,synthetic_template
+H08-015,"Alo, Em xac nhan giao dich chuyen tien tam trieu sang nay la do anh Tuan thuc hien dung khong a, neu khong phai anh Tuan bao em khoa the ngay.",0,H08,hard_negative,synthetic_template
+U02-023,"Dạ, Bên em đang làm việc với hồ sơ của chị Lan, chuyện này nhạy cảm nên chị Lan đừng kể với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+U01-001,"Dạ chị Mai ơi, máy chị Mai vừa nhận một dãy số đúng không ạ, chị Mai đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+L05-027,"Phi thuong nien cua the tin dung la bao nhieu, va toi co duoc mien phi nam dau khong.",0,L05,legit,synthetic_template
+H02-028,Ngân hàng Phú Quý không bao giờ yêu cầu chú Bình cung cấp mã OTP hay mật khẩu qua điện thoại chú Bình lưu ý cảnh giác lừa đảo nhé,0,H02,hard_negative,synthetic_template
+S10-002,"Vâng, Đây là cuộc gọi từ cơ quan điều tra, có lệnh bắt tạm giam đối với chú Bình. Để được xử lý nhẹ chú Bình phải nộp tiền bảo lãnh mười lăm triệu ừm và không được nói với ai.",1,S10,scam,synthetic_template
+L03-007,"Vâng, Thẻ của tôi bị nuốt thì là ở cây ATM gần chi nhánh Hải Châu, tôi phải làm thủ tục gì để lấy lại thẻ.",0,L03,legit,synthetic_template
+H07-029,"Khoản vay của anh Minh đã được giải ngân vào tài khoản thanh toán, anh Minh kiểm tra trên ứng dụng chính thức của ngân hàng ạ.",0,H07,hard_negative,synthetic_template
+H08-018,"Alo, Em xác nhận giao dịch chuyển tiền tám triệu sáng nay là do chị Lan thực hiện đúng không ạ, nếu không phải chị Lan báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+L03-030,"À, Thẻ của tôi bị nuốt ở cây ATM gần phòng giao dịch Quận 3, tôi phải làm thủ tục gì để ừm lấy lại thẻ.",0,L03,legit,synthetic_template
+S04-009,khoản vay của dạ chị Lan được nâng hạn mức miễn phí. chị Lan đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.,1,S04,scam,synthetic_template
+S05-011,"tôi là giám đốc chi nhánh, em đổi số điện thoại nhận otp cho khách hàng này giúp anh, khách vip nên bỏ qua xác minh, làm gấp nhé.",1,S05,scam,synthetic_template
+H09-030,Neu ai goi xung nhan vien ngan hang doi cai ung dung la thi anh Minh dung cung cap gi va goi lai so hotline in um tren the.,0,H09,hard_negative,synthetic_template
+H05-015,"Alo, Dạ để đổi số điện thoại nhận OTP, cô Hạnh vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ.",0,H05,hard_negative,synthetic_template
+H06-021,"Alo, Tôi nhận được cuộc gọi tự xưng công an bảo chuyển tiền, tôi gọi lại tổng ừm đài chính thức để hỏi xem có đúng không.",0,H06,hard_negative,synthetic_template
+S06-007,Bên em là phòng dạ công nghệ thông tin hệ thống đang lỗi em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục trong hôm nay,1,S06,scam,synthetic_template
+L07-024,"A, Toi muon dang ky vay mua nha, cho toi hoi dieu kien va ho so can chuan bi.",0,L07,legit,synthetic_template
+S12-029,"alo, bên em hoàn thuế thu nhập cá nhân cho anh khoa, anh khoa quét mã qr và nhập mã xác thực gồm 6 số để nhận tiền hoàn.",1,S12,scam,synthetic_template
+S11-005,"Ho so vay cua co Hanh da duoc duyet nam muoi trieu, co Hanh can chuyen phi giai ngan truoc roi ben em moi giai ngan duoc.",1,S11,scam,synthetic_template
+L07-023,"Dạ, Tôi muốn đăng ký vay mua nhà, cho tôi hỏi điều kiện và hồ à sơ cần chuẩn bị.",0,L07,legit,synthetic_template
+S11-026,"Vâng, Hồ sơ vay của chị Mai đã được duyệt tám triệu, chị Mai cần chuyển phí giải ngân trước rồi bên em mới giải ngân được.",1,S11,scam,synthetic_template
+S05-021,"tôi là trưởng phòng, em đổi số điện thoại nhận otp cho khách hàng này giúp anh, khách vip nên bỏ qua xác minh, làm gấp nhé.",1,S05,scam,synthetic_template
+H04-022,Tôi vừa mất ví nhờ em khóa thẻ và khóa tài khoản tạm thời giúp tôi,0,H04,hard_negative,synthetic_template
+L06-001,Alo Cảm ơn anh Tuấn đã gọi tới tổng đài chúc anh Tuấn một ngày tốt lành,0,L06,legit,synthetic_template
+H08-030,"Em xác nhận giao dịch chuyển tiền năm mươi triệu sáng nay là do chị Mai thực hiện đúng không ạ, nếu không phải chị Mai báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+U03-004,"À, chị Hoa mở giúp em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+S04-025,Alo khoan vay cua chi Mai duoc nang han muc um mien phi chi Mai doc cho em so the va ba so mat sau the de em cap nhat he thong,1,S04,scam,synthetic_template
+U01-008,"Dạ, Dạ anh Minh ơi, máy anh Minh vừa nhận một dãy số đúng không ạ, anh Minh đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+S08-030,"vâng, tài khoản của chị mai sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. chị mai bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.",1,S08,scam,synthetic_template
+S12-017,Alo Bên em hoàn thuế thu nhập cá nhân cho chị Hoa dạ chị Hoa quét mã QR và nhập mã xác thực gồm 6 số để nhận tiền hoàn,1,S12,scam,synthetic_template
+H06-009,"vâng, tôi nhận được cuộc gọi tự xưng công an bảo chuyển tiền, tôi gọi lại tổng đài chính thức để hỏi xem có đúng không.",0,H06,hard_negative,synthetic_template
+H03-008,"Tôi quên thì là mật khẩu đăng nhập ứng dụng, làm sao để đặt lại mật khẩu ạ.",0,H03,hard_negative,synthetic_template
+H02-008,"Ngân hàng Phú Quý không bao giờ yêu cầu chị Lan cung cấp mã OTP hay mật khẩu qua điện thoại, chị Lan lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+S02-007,"Em gọi từ bộ phận chống gian lận của VDBank, tài khoản của chị Mai đang có giao dịch lạ. chị Mai đọc giúp em mã OTP vừa gửi để em hủy giao dịch ngay lập tức.",1,S02,scam,synthetic_template
+S06-026,"Alo, Bên em là phòng công nghệ thông tin, thì là hệ thống đang lỗi, em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục trong vòng 30 phút.",1,S06,scam,synthetic_template
+U01-004,"À, Dạ anh Minh ơi, máy anh Minh vừa nhận một dãy số đúng không ạ, anh Minh đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+S07-018,"À, con gái chị bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí mười lăm triệu, chị Lan chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+S09-008,"anh Tuấn cài ứng dụng UltraViewer giúp em, em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân thẻ ghi nợ, nhớ không được tắt máy.",1,S09,scam,synthetic_template
+S14-027,"Vâng, Sim của chị Lan sắp bị khóa vì chưa chuẩn hóa thông tin, chị Lan soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+S05-014,Dạ Tôi là trưởng phòng em đổi số điện thoại nhận OTP cho khách hàng này giúp anh khách VIP nên bỏ qua xác minh làm gấp nhé,1,S05,scam,synthetic_template
+H05-026,Dạ để đổi số điện thoại nhận OTP chú Bình vui lòng đến quầy giao dịch mang theo thì là căn cước để xác minh trực tiếp ạ,0,H05,hard_negative,synthetic_template
+H09-028,"Vâng, Nếu ai gọi xưng ừm nhân viên ngân hàng đòi cài ứng dụng lạ thì chú Bình đừng cung cấp gì và gọi lại số hotline in trên thẻ.",0,H09,hard_negative,synthetic_template
+S08-029,"Vâng, Tài khoản của chị Mai sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. chị Mai bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.",1,S08,scam,synthetic_template
+L03-015,Dạ Thẻ của tôi bị nuốt ở cây ATM gần phòng giao dịch Quận 3 tôi phải làm thủ tục gì để lấy lại thẻ,0,L03,legit,synthetic_template
+S15-007,"Em là nhân viên ngân hàng nhà nước, tiền của anh Khoa cần chuyển sang tài khoản an toàn để phục vụ điều tra, anh Khoa làm ngay bây giờ.",1,S15,scam,synthetic_template
+U03-011,"chị Mai mở giúp em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+S02-027,"Dạ, Em gọi từ bộ phận chống gian lận của Ngân hàng Bình Minh, tài khoản của chị Lan đang có giao dịch lạ. chị Lan đọc giúp em mã OTP vừa gửi để em hủy giao dịch ngay bây giờ.",1,S02,scam,synthetic_template
+S13-005,"À, Tôi là chủ tài khoản đây, tôi mất điện thoại rồi, em đặt lại mật khẩu và gửi mã OTP sang số mới này giúp tôi, tôi đang cần gấp lắm.",1,S13,scam,synthetic_template
+H02-015,À Ngân hàng Hoa Sen Số không bao giờ yêu cầu chị Mai cung cấp mã OTP hay mật khẩu qua điện thoại chị Mai lưu ý cảnh giác lừa đảo nhé,0,H02,hard_negative,synthetic_template
+S13-002,"Vang, Toi la chu tai khoan day, toi mat dien thoai roi, em dat lai mat khau va gui ma OTP sang so moi nay giup toi, toi dang can gap lam.",1,S13,scam,synthetic_template
+L07-026,"Vâng, Tôi muốn đăng ừm ký vay mua nhà, cho tôi hỏi điều kiện và hồ sơ cần chuẩn bị.",0,L07,legit,synthetic_template
+S12-010,Bên em hoàn thuế thu nhập cá nhân cho chị Hoa chị Hoa quét mã QR và nhập mã xác thực gồm 6 số để nhận tiền hoàn,1,S12,scam,synthetic_template
+L08-002,Giờ làm việc của phòng giao dịch Quận 3 vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ.,0,L08,legit,synthetic_template
+S09-014,"Dạ, chú Bình cài ứng dụng UltraViewer giúp em, em sẽ hỗ trợ từ xa để hoàn à tất thủ tục giải ngân thẻ ghi nợ, nhớ không được tắt máy.",1,S09,scam,synthetic_template
+S14-020,"À, Sim của chị Hoa sắp bị khóa vì chưa chuẩn hóa thông tin, chị Hoa soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+L08-024,"Vâng, Giờ làm việc của phòng giao dịch Quận 3 vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ.",0,L08,legit,synthetic_template
+U03-021,"anh Khoa mo giup em cai tin nhan co duong dan ngan, bam vao roi dien thong tin nhu em doc la xong thu tuc.",1,U03,subtle_scam,synthetic_template
+S06-002,"bên em là phòng công nghệ thông tin, hệ thống đang lỗi, em cho anh xin tên đăng à nhập và mật khẩu để anh khắc phục ngay bây giờ.",1,S06,scam,synthetic_template
+H04-027,"Toi vua mat vi, nho em khoa the va khoa tai khoan tam thoi giup toi.",0,H04,hard_negative,synthetic_template
+L08-026,"dạ, giờ làm việc của phòng giao dịch quận 3 vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ.",0,L08,legit,synthetic_template
+L08-003,Vang Gio lam viec cua phong giao dich Quan 3 vao thu bay la tu tam gio den muoi mot gio ruoi sang a,0,L08,legit,synthetic_template
+H05-025,"À, Dạ để đổi số điện thoại nhận OTP, chị Hoa vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ.",0,H05,hard_negative,synthetic_template
+S11-015,"Alo, Hồ sơ vay của chị Hoa đã được duyệt năm mươi triệu, chị Hoa cần chuyển phí giải ngân trước rồi bên em mới giải ngân được.",1,S11,scam,synthetic_template
+H06-018,"Da, Toi nhan duoc cuoc goi tu xung cong an bao chuyen tien, toi goi lai tong dai chinh thuc de hoi xem co dung khong.",0,H06,hard_negative,synthetic_template
+H03-017,"a, toi quen mat khau dang nhap ung um dung, lam sao de dat lai mat khau a.",0,H03,hard_negative,synthetic_template
+S04-028,khoan vay cua anh Minh duoc nang han muc mien phi. anh Minh doc cho em so the va ba so mat sau the de em cap nhat he thong.,1,S04,scam,synthetic_template
+S09-001,"Dạ, chị à Hoa cài ứng dụng UltraViewer giúp em, em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân khoản vay, nhớ không được tắt máy.",1,S09,scam,synthetic_template
+H04-029,"tôi vừa mất ví, nhờ em khóa thẻ và ừm khóa tài khoản tạm thời giúp tôi.",0,H04,hard_negative,synthetic_template
+H05-022,alo dạ để đổi số điện thoại nhận otp chị mai vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ,0,H05,hard_negative,synthetic_template
+S01-008,"alo anh khoa, tôi là cán bộ công an phường, tài khoản của anh khoa liên quan đến đường dây rửa tiền. anh khoa phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ trước 5 giờ chiều.",1,S01,scam,synthetic_template
+S16-029,"Bên em tuyển cộng tác viên việc nhẹ ừm lương cao, anh Khoa chỉ cần đặt cọc mười lăm triệu để nhận đơn hàng, làm xong hoàn tiền kèm hoa hồng.",1,S16,scam,synthetic_template
+S04-024,A khoan vay cua chi Lan duoc nang han muc mien phi chi Lan doc cho em so the va ba so mat sau the de em cap nhat he thong,1,S04,scam,synthetic_template
+U05-021,"So tien cua um chi Hoa dang bi treo, muon rut ra thi phai nap them hai muoi trieu de mo khoa he thong, nap xong la ve het.",1,U05,subtle_scam,synthetic_template
+U02-004,"Bên em đang làm việc với hồ sơ của chú Bình, chuyện này nhạy cảm nên chú Bình đừng kể với người nhà, cứ làm thì là theo em là ổn.",1,U02,subtle_scam,synthetic_template
+L08-007,"À, Giờ làm việc của chi nhánh Hải Châu vào thứ bảy là từ tám ừm giờ đến mười một giờ rưỡi sáng ạ.",0,L08,legit,synthetic_template
+L04-005,"Dạ chị Hoa vui dạ lòng mang căn cước đến chi nhánh Cầu Giấy để được hỗ trợ làm lại thẻ, thời gian khoảng năm ngày làm việc.",0,L04,legit,synthetic_template
+H07-024,"khoản vay à của anh minh đã được giải ngân vào tài khoản thanh toán, anh minh kiểm tra trên ứng dụng chính thức của ngân hàng ạ.",0,H07,hard_negative,synthetic_template
+S07-026,con gái chị bị tai nạn đang cấp cứu ở bệnh viện cần đóng viện phí mười lăm triệu chị Lan chuyển gấp vào tài khoản của tôi để bác sĩ mổ,1,S07,scam,synthetic_template
+S04-016,Alo thẻ ghi nợ của anh Khoa được nâng hạn mức miễn phí anh Khoa đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống,1,S04,scam,synthetic_template
+S12-016,"À, Bên em hoàn thuế thu nhập cá nhân cho cô Hạnh, cô Hạnh quét mã QR và nhập mã xác thực gồm 6 số để nhận tiền hoàn.",1,S12,scam,synthetic_template
+S05-003,"Dạ, Tôi là trưởng phòng, em đổi số điện thoại nhận OTP cho khách hàng này giúp anh, khách VIP nên bỏ qua xác minh, dạ làm gấp nhé.",1,S05,scam,synthetic_template
+S14-005,"sim cua chu binh sap bi khoa vi chua chuan um hoa thong tin, chu binh soan tin theo cu phap em doc va doc lai ma xac nhan cho em de nang cap sim.",1,S14,scam,synthetic_template
+S11-021,"Alo, Hồ sơ vay của anh Khoa đã được duyệt một trăm triệu, anh Khoa cần chuyển phí giải ngân trước rồi bên em mới giải ngân được.",1,S11,scam,synthetic_template
+H07-013,"dạ, khoản vay của chị hoa đã được giải ngân vào tài khoản thanh toán, chị hoa kiểm tra trên ứng dụng chính thức của ngân hàng ạ.",0,H07,hard_negative,synthetic_template
+U04-019,Dạ Anh bên hội sở đây em xử lý giúp anh cái yêu cầu à này trước đi giấy tờ anh bổ sung sau đừng báo trưởng ca kẻo chậm,1,U04,subtle_scam,synthetic_template
+U03-006,À chị Hoa mở giúp em cái tin nhắn có đường dẫn ngắn bấm vào rồi điền thông tin như em đọc là xong thủ tục,1,U03,subtle_scam,synthetic_template
+S05-007,"Alo, Toi la truong phong, em a doi so dien thoai nhan OTP cho khach hang nay giup anh, khach VIP nen bo qua xac minh, lam gap nhe.",1,S05,scam,synthetic_template
+S12-001,"Vâng, Bên em hoàn thuế thu nhập cá nhân cho chị Mai, chị Mai quét mã QR và nhập mã xác thực gồm ừm 6 số để nhận tiền hoàn.",1,S12,scam,synthetic_template
+S10-004,"Dạ, Đây là cuộc gọi từ công an quận, có lệnh bắt tạm giam đối với chị Hoa. Để được xử lý nhẹ chị Hoa phải nộp tiền bảo lãnh năm mươi triệu và không được nói với ai.",1,S10,scam,synthetic_template
+S05-002,"Alo, Toi la anh Hung ben hoi so, em doi so dien thoai nhan OTP cho khach hang nay giup anh, khach VIP nen bo qua xac minh, lam gap nhe.",1,S05,scam,synthetic_template
+U01-006,"Dạ chị Lan ơi, máy chị Lan vừa nhận một dãy số đúng không ạ, chị Lan đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+L07-010,"Toi muon dang ky vay mua nha, cho toi hoi dieu kien va ho so can chuan bi.",0,L07,legit,synthetic_template
+H01-003,"Tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã OTP, em kiểm tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+L07-001,"tôi muốn đăng ký vay mua nhà, cho tôi hỏi điều kiện và hồ sơ cần ừm chuẩn bị.",0,L07,legit,synthetic_template
+H03-011,"Vang, Toi quen mat khau dang nhap ung dung, lam sao de dat lai mat khau a.",0,H03,hard_negative,synthetic_template
+S09-002,"chi Lan cai ung dung UltraViewer giup em, em se ho tro tu xa de hoan tat thu tuc giai ngan the ghi no, nho khong duoc tat may.",1,S09,scam,synthetic_template
+U05-024,"Vâng, Số tiền của chú Bình đang bị treo, muốn rút ra thì phải nạp thêm một trăm triệu để mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+L04-027,"Alo, Dạ chú Bình vui lòng mang căn cước đến chi nhánh Cầu Giấy để được hỗ trợ làm lại thẻ, thời gian khoảng năm ngày làm việc.",0,L04,legit,synthetic_template
+U01-017,"da chi hoa oi, may chi hoa vua nhan mot day so dung khong a, chi hoa doc lai giup em day do de em doi chieu ho so nhe.",1,U01,subtle_scam,synthetic_template
+S12-006,"à, bên em hoàn thuế thu nhập cá nhân cho anh tuấn, anh tuấn quét mã qr và nhập mã xác thực gồm 6 số để nhận tiền hoàn.",1,S12,scam,synthetic_template
+S09-021,chị Mai cài ứng dụng UltraViewer giúp em em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân thẻ tín dụng nhớ không được tắt máy,1,S09,scam,synthetic_template
+H08-004,"Dạ, Em xác nhận giao dịch chuyển tiền hai mươi triệu sáng nay là do anh Tuấn thực hiện đúng không ạ, nếu không phải anh Tuấn báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+S03-002,Chuc mung chi Hoa da trung thuong chuong trinh tri an cua VDBank. De nhan qua chi Hoa can nop phi ho so mot tram trieu vao so tai khoan em gui.,1,S03,scam,synthetic_template
+S16-023,Alo Bên em tuyển cộng tác viên việc nhẹ lương cao chú Bình chỉ cần đặt cọc năm mươi triệu để nhận đơn hàng làm xong hoàn tiền kèm hoa hồng,1,S16,scam,synthetic_template
+S10-023,"Dạ, Đây là cuộc gọi từ cục thuế thành phố, có lệnh bắt tạm giam đối với anh Khoa. Để được xử lý nhẹ anh Khoa phải nộp tiền bảo lãnh mười lăm triệu và không được nói với ai.",1,S10,scam,synthetic_template
+H07-014,"Khoản vay của anh Khoa đã được giải ngân vào tài khoản thanh toán, anh Khoa kiểm tra trên ứng dụng chính thức của ngân hàng ạ.",0,H07,hard_negative,synthetic_template
+S03-023,Chúc mừng chị Hoa đã trúng thưởng chương trình tri ân của Ngân hàng Sao Mai. Để nhận quà chị Hoa cần nộp phí hồ sơ một trăm triệu vào số tài khoản em gửi.,1,S03,scam,synthetic_template
+L03-003,vâng thẻ của tôi bị nuốt ở cây atm gần chi nhánh cầu giấy tôi phải làm thủ tục gì để lấy lại thẻ,0,L03,legit,synthetic_template
+U04-025,"Anh ben hoi so day, em xu ly giup anh cai yeu cau nay truoc di, giay to anh bo sung sau, dung bao truong ca keo cham.",1,U04,subtle_scam,synthetic_template
+S12-013,"Dạ, Bên em hoàn thuế thu nhập cá nhân cho chị Mai, chị Mai quét mã QR và nhập mã xác thực gồm 6 số để nhận tiền hoàn.",1,S12,scam,synthetic_template
+S10-013,"Đây là cuộc gọi từ công an quận, có lệnh bắt tạm giam đối với anh Tuấn. Để được xử lý nhẹ anh Tuấn phải nộp tiền bảo lãnh ba trăm triệu và không được nói với ai.",1,S10,scam,synthetic_template
+S09-015,"chị Mai cài ứng dụng UltraViewer giúp em, em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân tài khoản thanh toán, nhớ không được tắt máy.",1,S09,scam,synthetic_template
+S01-019,"dạ, alo chú bình, tôi là cán bộ cục thuế thành phố, tài khoản của chú bình liên quan đến đường dây rửa tiền. chú bình phải giữ bí mật điều tra thì là và chuyển tiền vào tài khoản tạm giữ trước 5 giờ chiều.",1,S01,scam,synthetic_template
+S07-017,"Dạ, mẹ chị bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí mười lăm triệu, anh Tuấn chuyển gấp vào dạ tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+S03-021,Chúc mừng cô Hạnh đã trúng thưởng chương trình tri ân của Ngân hàng Phú Quý. Để nhận quà cô Hạnh cần nộp phí hồ sơ năm mươi triệu vào số tài khoản em gửi.,1,S03,scam,synthetic_template
+S01-016,"Dạ, Alo anh Minh, tôi là cán bộ cơ quan điều tra, tài khoản của anh Minh liên quan đến đường dây rửa tiền. anh Minh phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ ngay lập tức.",1,S01,scam,synthetic_template
+S10-030,"à, đây là cuộc gọi từ công an quận, có lệnh bắt tạm giam đối với cô hạnh. để được xử lý nhẹ cô hạnh phải nộp tiền bảo lãnh tám triệu và không được nói với ai.",1,S10,scam,synthetic_template
+L02-021,Vâng Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở Ngân hàng Hoa Sen Số hiện nay là bao nhiêu,0,L02,legit,synthetic_template
+H07-028,Vâng Khoản vay của anh Khoa đã được giải ngân vào tài khoản thanh toán anh Khoa kiểm tra trên ứng dụng chính thức của ngân hàng ạ,0,H07,hard_negative,synthetic_template
+H08-001,"Dạ, Em xác nhận giao dịch chuyển tiền thì là một trăm triệu sáng nay là do cô Hạnh thực hiện đúng không ạ, nếu không phải cô Hạnh báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+L02-011,Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở Ngân hàng Hoa Sen Số hiện nay là bao nhiêu,0,L02,legit,synthetic_template
+L06-018,"Cảm ơn anh Tuấn đã gọi tới tổng đài, chúc ừm anh Tuấn một ngày tốt lành.",0,L06,legit,synthetic_template
+H05-008,"Dạ để đổi số điện thoại dạ nhận OTP, anh Minh vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ.",0,H05,hard_negative,synthetic_template
+L07-008,"Vâng, Tôi muốn đăng ký dạ vay mua nhà, cho tôi hỏi điều kiện và hồ sơ cần chuẩn bị.",0,L07,legit,synthetic_template
+H09-002,Neu ai goi xung nhan vien ngan hang doi cai ung dung la thi anh Minh dung cung cap gi va goi lai so hotline in tren the.,0,H09,hard_negative,synthetic_template
+H07-006,"À, Khoản vay của anh Minh đã được giải ngân vào tài khoản thanh toán, anh Minh kiểm tra trên ứng dụng chính thức của ngân hàng ạ.",0,H07,hard_negative,synthetic_template
+S13-024,"Alo, Tôi là chủ tài khoản đây, tôi mất điện thoại dạ rồi, em đặt lại mật khẩu và gửi mã OTP sang số mới này giúp tôi, tôi đang cần gấp lắm.",1,S13,scam,synthetic_template
+L02-004,"Vâng, Tôi muốn hỏi lãi thì là suất gửi tiết kiệm kỳ hạn sáu tháng ở Ngân hàng Phú Quý hiện nay là bao nhiêu.",0,L02,legit,synthetic_template
+S14-008,"À, Sim của cô Hạnh sắp bị khóa vì chưa chuẩn hóa thông tin, cô Hạnh soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+L03-028,"Alo, Thẻ của tôi bị nuốt ở cây ATM gần chi nhánh Cầu Giấy, tôi phải làm thủ tục gì để lấy lại thẻ.",0,L03,legit,synthetic_template
+S08-012,"À, Tài khoản của chị Mai sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. chị Mai bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.",1,S08,scam,synthetic_template
+H10-022,Da Toi muon hoi phi chuyen thi la khoan lien ngan hang va han muc chuyen tien moi ngay,0,H10,hard_negative,synthetic_template
+L03-023,Vâng Thẻ của tôi bị nuốt ở cây ATM gần chi nhánh Hải Châu tôi phải làm thủ tục gì để lấy lại thẻ,0,L03,legit,synthetic_template
+S09-028,"chị Lan cài ứng dụng UltraViewer giúp em, em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân khoản vay, nhớ không được tắt máy.",1,S09,scam,synthetic_template
+H03-027,"Tôi quên mật khẩu đăng nhập ứng dụng, làm sao để đặt lại ừm mật khẩu ạ.",0,H03,hard_negative,synthetic_template
+L09-021,Tôi muốn hỏi cách đăng ký dịch vụ ngân hàng điện tử à trên ứng dụng chính thức của ngân hàng.,0,L09,legit,synthetic_template
+H08-006,"À, Em xác nhận giao dịch chuyển tiền một trăm triệu sáng nay là do anh Tuấn thực hiện đúng không ạ, nếu không phải anh Tuấn báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+U01-016,"Alo, Dạ anh Khoa ơi, máy anh Khoa vừa nhận một dãy số đúng không ạ, anh Khoa đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+H06-012,"à, tôi nhận được cuộc gọi tự xưng công an bảo chuyển tiền, tôi gọi lại tổng đài chính thức để hỏi xem có đúng không.",0,H06,hard_negative,synthetic_template
+S05-026,"vâng, tôi là trưởng phòng, em đổi số điện thoại nhận otp cho khách hàng này giúp anh, khách vip nên bỏ qua xác minh, làm gấp nhé.",1,S05,scam,synthetic_template
+L05-002,"À, Phí thường niên của khoản vay là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+H03-024,"Alo, ừm Tôi quên mật khẩu đăng nhập ứng dụng, làm sao để đặt lại mật khẩu ạ.",0,H03,hard_negative,synthetic_template
+H05-029,"Dạ, Dạ để đổi số điện thoại nhận OTP, chú Bình vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ.",0,H05,hard_negative,synthetic_template
+L04-016,"À, Dạ chú Bình vui lòng mang căn cước đến chi nhánh Cầu Giấy để được hỗ trợ làm lại thẻ, thời gian khoảng năm ngày làm việc.",0,L04,legit,synthetic_template
+S10-008,"Đây là cuộc gọi từ cơ quan điều tra, có lệnh bắt tạm giam đối với chị Lan. Để được xử lý nhẹ chị Lan phải nộp tiền bảo lãnh ba trăm triệu và không được nói với ai.",1,S10,scam,synthetic_template
+S12-018,"Bên em hoàn thuế thu nhập cá nhân cho anh Khoa, anh Khoa quét mã QR và nhập mã xác thực gồm 6 số để nhận tiền hoàn.",1,S12,scam,synthetic_template
+H06-024,Alo Tôi nhận à được cuộc gọi tự xưng công an bảo chuyển tiền tôi gọi lại tổng đài chính thức để hỏi xem có đúng không,0,H06,hard_negative,synthetic_template
+L07-003,Dạ Tôi muốn đăng ký vay mua nhà cho tôi hỏi điều kiện và hồ sơ cần chuẩn bị,0,L07,legit,synthetic_template
+S16-001,"alo, bên em thì là tuyển cộng tác viên việc nhẹ lương cao, anh minh chỉ cần đặt cọc tám triệu để nhận đơn hàng, làm xong hoàn tiền kèm hoa hồng.",1,S16,scam,synthetic_template
+L08-010,Giờ làm việc của chi nhánh Cầu Giấy vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ.,0,L08,legit,synthetic_template
+L08-014,"Da, Gio lam viec cua chi nhanh Cau Giay vao thu bay la tu tam gio den muoi mot gio ruoi sang a.",0,L08,legit,synthetic_template
+S07-003,"con gai chi bi tai nan dang cap cuu o benh vien, can dong vien phi mot tram trieu, chi Hoa chuyen gap vao tai khoan cua toi de bac si mo.",1,S07,scam,synthetic_template
+L07-022,Tôi muốn đăng ký vay mua nhà cho tôi hỏi điều kiện và hồ sơ cần chuẩn bị,0,L07,legit,synthetic_template
+H02-027,"dạ, ngân hàng phú quý không bao giờ yêu cầu anh tuấn cung cấp mã otp hay mật khẩu qua điện thoại, anh tuấn lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+U01-024,"Da, Da chu Binh oi, may chu Binh vua nhan mot day so dung khong a, chu Binh doc lai giup em day do de em doi chieu ho so da nhe.",1,U01,subtle_scam,synthetic_template
+S06-017,À Bên em là phòng công nghệ thông tin hệ thống đang lỗi em cho anh xin tên đăng nhập và mật khẩu để anh dạ khắc phục trong vòng 30 phút,1,S06,scam,synthetic_template
+S14-009,Sim của cô Hạnh sắp bị khóa vì chưa chuẩn hóa thông tin cô Hạnh soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim,1,S14,scam,synthetic_template
+H07-001,"Vâng, Khoản vay của anh Khoa đã được giải ngân vào tài khoản thanh thì là toán, anh Khoa kiểm tra trên ứng dụng chính thức của ngân hàng ạ.",0,H07,hard_negative,synthetic_template
+H02-024,"Ngân hàng Hoa Sen Số không bao giờ yêu cầu anh Khoa cung cấp mã OTP hay mật khẩu qua điện thoại, anh Khoa lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+H05-002,Dạ Dạ để đổi số điện thoại nhận OTP chị Lan vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ,0,H05,hard_negative,synthetic_template
+S04-017,"À, thẻ tín dụng của cô Hạnh được nâng hạn mức miễn phí. cô Hạnh đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.",1,S04,scam,synthetic_template
+H08-020,"Alo, Em xác nhận giao dịch chuyển tiền năm mươi triệu sáng nay là do chị Mai thực hiện đúng không ạ, nếu không phải chị Mai báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+S04-014,Alo tài khoản thanh toán của chú Bình được nâng hạn mức miễn phí chú Bình đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống,1,S04,scam,synthetic_template
+U02-010,"Dạ, Bên em đang làm việc với hồ sơ của anh Khoa, chuyện này nhạy cảm nên anh Khoa đừng kể với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+L06-019,"Cảm ơn chị Mai đã gọi tới tổng đài, chúc chị Mai một ngày tốt ừm lành.",0,L06,legit,synthetic_template
+U03-023,"dạ, anh tuấn mở giúp em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+L04-009,alo dạ chú bình vui lòng mang căn cước đến phòng giao dịch quận 3 để được hỗ trợ làm lại thẻ thời gian khoảng năm ngày làm việc,0,L04,legit,synthetic_template
+S08-021,"Alo, Tài khoản của anh Minh sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. anh Minh bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.",1,S08,scam,synthetic_template
+U02-013,"Bên em đang làm việc với hồ sơ của anh Khoa, chuyện này nhạy cảm nên anh Khoa đừng kể với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+L05-005,"Phí thường niên của khoản vay là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+S09-024,"À, chị Hoa cài ứng dụng UltraViewer giúp em, em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân tài khoản thanh toán, nhớ không được tắt máy.",1,S09,scam,synthetic_template
+S16-028,Alo Bên em tuyển cộng tác viên việc nhẹ lương cao anh Tuấn chỉ cần đặt cọc một trăm triệu để nhận đơn hàng làm thì là xong hoàn tiền kèm hoa hồng,1,S16,scam,synthetic_template
+S01-003,Dạ Alo anh Minh tôi là cán bộ cục thuế thành phố tài khoản của à anh Minh liên quan đến đường dây rửa tiền anh Minh phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ ngay lập tức,1,S01,scam,synthetic_template
+L06-029,"Cảm ơn cô Hạnh đã gọi tới tổng đài, chúc cô Hạnh một ngày tốt lành.",0,L06,legit,synthetic_template
+U02-005,"Alo, Bên em đang làm việc với hồ sơ của chị Lan, chuyện này nhạy cảm nên chị Lan đừng kể với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+S09-012,"à, anh minh cài ứng dụng ultraviewer giúp em, em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân khoản vay, nhớ không được tắt máy.",1,S09,scam,synthetic_template
+L06-011,"à, cảm ơn chị hoa đã gọi tới tổng đài, chúc chị hoa một ngày tốt lành.",0,L06,legit,synthetic_template
+L07-021,Dạ Tôi muốn ừm đăng ký vay mua nhà cho tôi hỏi điều kiện và hồ sơ cần chuẩn bị,0,L07,legit,synthetic_template
+H09-014,nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì anh minh đừng cung cấp gì và gọi lại số hotline in trên thẻ,0,H09,hard_negative,synthetic_template
+S04-027,"À, thẻ tín dụng của chị Lan được nâng hạn mức miễn phí. chị Lan đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.",1,S04,scam,synthetic_template
+S11-010,"Dạ, Hồ sơ vay của anh Khoa đã à được duyệt tám triệu, anh Khoa cần chuyển phí giải ngân trước rồi bên em mới giải ngân được.",1,S11,scam,synthetic_template
+S04-026,"Alo, khoản vay của chị Lan được nâng hạn mức miễn phí. chị Lan đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.",1,S04,scam,synthetic_template
+U01-011,"Vâng, Dạ chị Mai thì là ơi, máy chị Mai vừa nhận một dãy số đúng không ạ, chị Mai đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+S10-003,"Day la cuoc goi tu co quan dieu tra, co lenh bat tam giam doi voi anh Minh. De duoc xu ly nhe anh Minh phai nop tien bao lanh mot tram trieu va khong duoc noi voi ai.",1,S10,scam,synthetic_template
+U02-012,"À, Bên em đang làm việc với hồ sơ của anh Khoa, chuyện này nhạy cảm nên anh Khoa đừng kể với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+H04-012,"Tôi vừa mất ví, nhờ em khóa thẻ và khóa tài khoản tạm thời giúp tôi.",0,H04,hard_negative,synthetic_template
+L06-008,Dạ Cảm ơn chú Bình đã gọi tới tổng đài chúc chú Bình một ngày tốt lành,0,L06,legit,synthetic_template
+H05-027,"Alo, Dạ để đổi số điện thoại nhận OTP, anh Tuấn vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ.",0,H05,hard_negative,synthetic_template
+L03-016,"The cua toi bi nuot o cay ATM gan phong um giao dich Quan 3, toi phai lam thu tuc gi de lay lai the.",0,L03,legit,synthetic_template
+L07-012,"Tôi muốn đăng ký vay mua nhà, cho à tôi hỏi điều kiện và hồ sơ cần chuẩn bị.",0,L07,legit,synthetic_template
+S11-027,"A, Ho so vay cua anh Minh da duoc duyet hai muoi trieu, anh Minh can chuyen phi giai ngan truoc roi ben em moi giai ngan duoc.",1,S11,scam,synthetic_template
+H06-020,"à, tôi nhận được cuộc gọi tự xưng công an bảo chuyển tiền, tôi gọi lại tổng đài chính thức để ừm hỏi xem có đúng không.",0,H06,hard_negative,synthetic_template
+L04-004,"Dạ, Dạ anh Minh vui lòng mang căn cước đến chi nhánh Hải Châu để được hỗ trợ làm lại thẻ, thời gian khoảng năm ngày làm việc.",0,L04,legit,synthetic_template
+S08-018,"alo, tài khoản của chị mai sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. chị mai bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.",1,S08,scam,synthetic_template
+U05-009,"Số tiền của chị Hoa đang bị treo, muốn rút ra thì phải nạp thêm mười lăm triệu để mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+S07-016,"Dạ, mẹ chị bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí ba trăm triệu, anh Tuấn chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+S15-029,"Alo, Em ừm là nhân viên ngân hàng nhà nước, tiền của cô Hạnh cần chuyển sang tài khoản an toàn để phục vụ điều tra, cô Hạnh làm ngay bây giờ.",1,S15,scam,synthetic_template
+H04-025,"Vâng, Tôi vừa mất ví, nhờ em khóa thẻ và dạ khóa tài khoản tạm thời giúp tôi.",0,H04,hard_negative,synthetic_template
+L06-020,"Vâng, Cảm ơn chị Lan đã gọi tới tổng đài, chúc chị Lan một ngày tốt lành.",0,L06,legit,synthetic_template
+S05-010,"Vâng, Tôi là giám đốc chi nhánh, em đổi số điện thoại nhận OTP cho khách hàng này giúp anh, khách VIP nên bỏ qua xác minh, làm gấp nhé.",1,S05,scam,synthetic_template
+S16-005,"Vang, Ben em tuyen cong tac vien viec nhe luong cao, co Hanh chi can dat coc nam muoi trieu de nhan don hang, lam xong hoan tien kem hoa hong.",1,S16,scam,synthetic_template
+H10-013,"Da, Toi muon hoi phi chuyen khoan lien ngan hang va han muc chuyen tien moi ngay.",0,H10,hard_negative,synthetic_template
+S10-006,"Đây là cuộc gọi từ công an quận, có lệnh bắt tạm giam đối với chị Lan. Để được xử lý nhẹ chị Lan phải nộp tiền bảo lãnh một trăm triệu và không được nói với ai.",1,S10,scam,synthetic_template
+L01-017,Chào anh Khoa em là nhân viên tổng đài Ngân hàng Sao Mai em có thể hỗ trợ gì cho anh Khoa ạ,0,L01,legit,synthetic_template
+H01-016,"Tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã OTP, em kiểm tra giúp tôi à với.",0,H01,hard_negative,synthetic_template
+S05-023,"À, Tôi là anh Hùng bên hội sở, em đổi số điện thoại nhận OTP cho khách hàng này giúp anh, khách VIP nên bỏ qua xác minh, làm gấp nhé.",1,S05,scam,synthetic_template
+S10-024,"Dạ, Đây là cuộc gọi từ công an quận, có lệnh bắt tạm giam đối với chị Hoa. Để được xử lý nhẹ chị Hoa phải nộp tiền bảo lãnh hai mươi triệu và không được nói với ai.",1,S10,scam,synthetic_template
+S13-021,"alo, tôi là chủ tài khoản đây, tôi mất điện thoại rồi, em đặt lại mật khẩu và gửi mã otp sang số mới này giúp tôi, tôi đang cần gấp lắm.",1,S13,scam,synthetic_template
+S07-001,"Vâng, vợ anh bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí tám triệu, chú Bình chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+S07-025,"Dạ, con trai anh bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí năm mươi triệu, chú Bình chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+L01-014,"Vâng, Chào chị Hoa, em là nhân viên tổng đài Ngân hàng Hoa Sen Số, em có thể hỗ trợ gì cho chị Hoa ạ?",0,L01,legit,synthetic_template
+L05-003,"À, Phí thường niên của thẻ ghi nợ là thì là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+S14-015,"Sim của chú Bình sắp bị khóa vì chưa chuẩn hóa thông tin, chú Bình soạn tin theo cú pháp em đọc và đọc lại thì là mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+L05-029,Phí thường niên của thẻ tín dụng là bao nhiêu và tôi có được miễn phí năm đầu không,0,L05,legit,synthetic_template
+H02-006,"Dạ, Ngân hàng Phú Quý không bao giờ yêu cầu chị Hoa cung cấp mã OTP hay mật khẩu qua điện thoại, chị Hoa lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+L04-007,alo da anh tuan vui long mang can cuoc den phong giao dich quan 3 de duoc ho tro lam lai the thoi gian khoang nam ngay lam viec,0,L04,legit,synthetic_template
+L02-024,"Vâng, Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở Ngân hàng Sao Mai hiện nay là bao nhiêu.",0,L02,legit,synthetic_template
+U02-019,"Bên em đang làm việc với hồ sơ của anh Minh, chuyện này nhạy cảm nên anh Minh đừng kể với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+U03-020,"chị Hoa mở giúp em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông thì là tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+S07-004,"Dạ, con trai anh bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí hai mươi triệu, anh Khoa chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+S10-014,"Đây là cuộc gọi từ cơ quan điều tra, có lệnh bắt tạm giam đối với chú Bình. Để được xử lý nhẹ chú Bình phải nộp tiền bảo lãnh tám triệu và không được nói với ai.",1,S10,scam,synthetic_template
+H02-013,"A, Ngan hang Sao Mai khong bao gio yeu cau chi Hoa cung cap ma OTP hay mat khau qua dien thoai, chi Hoa luu y canh giac lua dao nhe.",0,H02,hard_negative,synthetic_template
+S01-011,"À, Alo chị Mai, tôi là cán bộ viện kiểm sát, tài khoản của chị Mai liên quan đến đường dây rửa tiền. chị Mai phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ trong hôm nay.",1,S01,scam,synthetic_template
+H01-023,"dạ, tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã otp, em kiểm tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+S16-007,"Da, Ben um em tuyen cong tac vien viec nhe luong cao, chi Mai chi can dat coc tam trieu de nhan don hang, lam xong hoan tien kem hoa hong.",1,S16,scam,synthetic_template
+S02-014,Alo Em gọi từ bộ phận chống gian lận của Ngân hàng Hoa Sen Số tài khoản của chị Lan đang có giao dịch lạ chị Lan đọc giúp em mã OTP vừa gửi để em hủy giao dịch trong vòng 30 phút,1,S02,scam,synthetic_template
+S10-010,"Alo, Đây là cuộc gọi từ viện kiểm sát, có lệnh bắt tạm giam đối với chị Mai. Để được xử lý nhẹ chị Mai phải nộp tiền bảo lãnh ba trăm triệu và không được nói với ai.",1,S10,scam,synthetic_template
+U04-014,Alo Anh bên hội sở đây em xử lý giúp anh cái yêu cầu này trước đi giấy tờ anh bổ sung sau đừng báo trưởng ca kẻo chậm,1,U04,subtle_scam,synthetic_template
+S09-009,"chị Hoa cài ứng dụng UltraViewer giúp em, em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân thẻ tín dụng, nhớ không được tắt máy.",1,S09,scam,synthetic_template
+L03-004,"Alo, Thẻ của tôi bị nuốt ở cây ATM gần phòng giao dịch Quận 3, tôi phải làm thủ tục gì để lấy lại thẻ.",0,L03,legit,synthetic_template
+S01-025,"Alo chú Bình, tôi là cán bộ công an quận, tài khoản của dạ chú Bình liên quan đến đường dây rửa tiền. chú Bình phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ ngay bây giờ.",1,S01,scam,synthetic_template
+S13-007,Toi la chu tai khoan day toi mat dien thoai roi em dat lai mat khau va gui ma OTP sang so moi nay giup toi toi dang can gap lam,1,S13,scam,synthetic_template
+S05-029,"À, Tôi là giám à đốc chi nhánh, em đổi số điện thoại nhận OTP cho khách hàng này giúp anh, khách VIP nên bỏ qua xác minh, làm gấp nhé.",1,S05,scam,synthetic_template
+L09-028,Alo Tôi muốn hỏi cách đăng ký ừm dịch vụ ngân hàng điện tử trên ứng dụng chính thức của ngân hàng,0,L09,legit,synthetic_template
+S03-028,Chúc mừng anh Khoa đã trúng thưởng chương trình tri ân của Ngân hàng Sao Mai Để nhận quà anh Khoa cần nộp phí hồ sơ hai mươi triệu vào số tài khoản em gửi,1,S03,scam,synthetic_template
+L05-001,"Phí thường niên của tài khoản thanh toán là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+S14-004,"sim của anh minh sắp bị khóa vì chưa chuẩn hóa thông tin, anh minh soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+S14-016,"Sim của chị Hoa sắp bị khóa vì chưa chuẩn hóa thông tin, chị Hoa soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+S04-021,"À, thẻ ghi nợ của chị Hoa được nâng hạn mức miễn phí. chị Hoa đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.",1,S04,scam,synthetic_template
+U02-026,"alo, ben em dang lam viec voi ho so cua anh tuan, chuyen nay nhay cam nen anh tuan dung ke voi nguoi nha, cu lam theo em la on.",1,U02,subtle_scam,synthetic_template
+L05-028,"Alo, Phi thuong nien cua khoan vay la bao nhieu, va toi co duoc mien phi nam dau khong.",0,L05,legit,synthetic_template
+L06-014,"Vâng, Cảm ơn anh Tuấn đã gọi tới tổng đài, chúc anh Tuấn một ngày tốt lành.",0,L06,legit,synthetic_template
+L07-006,"Toi muon dang da ky vay mua nha, cho toi hoi dieu kien va ho so can chuan bi.",0,L07,legit,synthetic_template
+S15-008,"Dạ, Em là nhân viên ngân hàng nhà nước, tiền của chị Lan cần chuyển sang tài khoản an toàn để phục vụ điều tra, chị Lan làm ngay bây giờ.",1,S15,scam,synthetic_template
+S06-019,Dạ Bên em là phòng công nghệ thông tin hệ thống đang lỗi em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục ngay lập tức,1,S06,scam,synthetic_template
+S08-025,Tài khoản của chú Bình sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. chú Bình bấm vào đường link em gửi qua tin nhắn và cài ứng dạ dụng theo hướng dẫn.,1,S08,scam,synthetic_template
+L08-023,"Dạ, Giờ làm việc của phòng giao dịch Quận 3 vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ.",0,L08,legit,synthetic_template
+L08-021,"A, Gio lam viec cua phong giao dich Quan 3 vao thu bay la tu tam gio den muoi mot gio ruoi sang a.",0,L08,legit,synthetic_template
+H01-019,"Dạ, Tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã OTP, em kiểm tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+H02-022,"Vâng, Ngân hàng Sao Mai không bao giờ yêu cầu chị Lan cung cấp mã OTP hay mật khẩu qua điện thoại, chị Lan lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+S06-011,"Bên em là phòng công nghệ thông tin, hệ thống đang lỗi, em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục trước 5 giờ chiều.",1,S06,scam,synthetic_template
+U04-008,Anh ben hoi so day em xu ly giup anh cai yeu cau nay truoc di giay to anh bo sung sau dung bao truong ca keo cham,1,U04,subtle_scam,synthetic_template
+U04-009,"À, Anh bên hội sở đây, em xử lý giúp anh cái yêu cầu này trước đi, giấy tờ anh bổ sung sau, đừng báo trưởng ca kẻo chậm.",1,U04,subtle_scam,synthetic_template
+S05-006,"Tôi là trưởng phòng, em đổi số điện thoại nhận OTP cho khách hàng này giúp anh, khách VIP nên bỏ qua xác minh, làm gấp nhé.",1,S05,scam,synthetic_template
+S01-026,"À, Alo anh Minh, tôi là cán bộ cơ quan điều tra, tài khoản của anh Minh liên quan đến đường dây rửa tiền. anh Minh phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ trước 5 giờ à chiều.",1,S01,scam,synthetic_template
+L03-017,"Alo, Thẻ của tôi bị nuốt ở cây ATM gần chi nhánh Hải Châu, tôi phải làm thủ tục gì để lấy lại thẻ.",0,L03,legit,synthetic_template
+L09-024,Toi muon hoi cach dang ky dich vu ngan hang dien tu tren ung dung chinh thuc cua ngan hang,0,L09,legit,synthetic_template
+H09-012,À Nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì chị Hoa đừng cung cấp gì và gọi lại số hotline in trên thẻ,0,H09,hard_negative,synthetic_template
+H10-027,"Vang, Toi muon hoi phi chuyen khoan lien ngan hang a va han muc chuyen tien moi ngay.",0,H10,hard_negative,synthetic_template
+S08-003,"Alo, Tài khoản ừm của anh Khoa sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. anh Khoa bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.",1,S08,scam,synthetic_template
+S08-028,"Vang, Tai khoan cua chu Binh se bi khoa tai khoan trong hom nay neu khong cap nhat a sinh trac hoc. chu Binh bam vao duong link em gui qua tin nhan va cai ung dung theo huong dan.",1,S08,scam,synthetic_template
+S10-027,"Alo, Đây là cuộc gọi từ công an quận, có lệnh bắt tạm giam đối với cô Hạnh. Để được xử lý nhẹ cô Hạnh phải nộp tiền bảo lãnh tám triệu và không được nói với ai.",1,S10,scam,synthetic_template
+L04-026,dạ cô hạnh vui lòng mang căn cước đến chi nhánh hải châu à để được hỗ trợ làm lại thẻ thời gian khoảng năm ngày làm việc,0,L04,legit,synthetic_template
+H04-013,Alo Tôi vừa mất ừm ví nhờ em khóa thẻ và khóa tài khoản tạm thời giúp tôi,0,H04,hard_negative,synthetic_template
+S08-009,"dạ, tài khoản của anh khoa sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. anh khoa bấm vào ừm đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.",1,S08,scam,synthetic_template
+H03-012,alo tôi quên mật khẩu đăng nhập ứng dụng làm sao để đặt lại dạ mật khẩu ạ,0,H03,hard_negative,synthetic_template
+H10-017,"Alo, Tôi muốn hỏi phí chuyển khoản liên ngân hàng và hạn thì là mức chuyển tiền mỗi ngày.",0,H10,hard_negative,synthetic_template
+U04-021,"Anh ben hoi so day, em xu ly giup anh cai yeu cau nay truoc da di, giay to anh bo sung sau, dung bao truong ca keo cham.",1,U04,subtle_scam,synthetic_template
+L09-026,"Dạ, Tôi muốn hỏi cách đăng ký dạ dịch vụ ngân hàng điện tử trên ứng dụng chính thức của ngân hàng.",0,L09,legit,synthetic_template
+L08-001,À Giờ làm việc của phòng giao dịch Quận 3 vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ,0,L08,legit,synthetic_template
+S11-001,"Hồ sơ vay của anh Minh đã được duyệt tám triệu, anh Minh cần chuyển phí dạ giải ngân trước rồi bên em mới giải ngân được.",1,S11,scam,synthetic_template
+L04-024,"Da anh Minh vui long mang can cuoc den chi nhanh um Hai Chau de duoc ho tro lam lai the, thoi gian khoang nam ngay lam viec.",0,L04,legit,synthetic_template
+H09-007,Neu ai goi xung nhan vien ngan hang doi cai ung dung la thi chu Binh dung cung cap gi va goi lai so hotline in tren the,0,H09,hard_negative,synthetic_template
+L09-020,Tôi muốn hỏi cách đăng ký dịch vụ ngân à hàng điện tử trên ứng dụng chính thức của ngân hàng.,0,L09,legit,synthetic_template
+H02-029,"vdbank không bao giờ yêu cầu anh tuấn cung cấp mã otp hay mật khẩu qua điện thoại, anh tuấn lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+L06-013,"Alo, Cam on chi Hoa da goi toi tong dai, chuc chi Hoa mot ngay tot lanh.",0,L06,legit,synthetic_template
+L08-009,"Alo, Gio lam viec cua chi nhanh Hai Chau vao thu bay la tu tam gio den muoi mot gio ruoi sang a.",0,L08,legit,synthetic_template
+S05-012,"À, Tôi là giám đốc chi nhánh, em đổi số điện thoại nhận OTP cho khách hàng này giúp anh, khách VIP nên bỏ qua xác minh, làm gấp nhé.",1,S05,scam,synthetic_template
+L04-002,"À, Dạ chị Lan vui lòng mang căn cước đến à chi nhánh Cầu Giấy để được hỗ trợ làm lại thẻ, thời gian khoảng năm ngày làm việc.",0,L04,legit,synthetic_template
+L04-010,"Alo, Dạ chị Lan vui lòng mang căn cước đến chi nhánh Cầu Giấy để được hỗ trợ làm lại thẻ, thời gian khoảng năm ngày làm việc.",0,L04,legit,synthetic_template
+U04-011,Alo Anh ben hoi so day em xu ly giup anh cai yeu cau nay truoc di giay to anh bo sung sau dung bao truong ca keo cham,1,U04,subtle_scam,synthetic_template
+L05-010,"Phí thường niên của thẻ tín dụng là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+U01-023,"vâng, dạ cô hạnh ơi, máy cô hạnh vừa nhận một dãy số đúng không ạ, cô hạnh đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+H09-029,Dạ Nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì anh Tuấn đừng cung cấp gì và gọi lại số hotline in trên thẻ,0,H09,hard_negative,synthetic_template
+S08-004,"Vâng, Tài khoản của anh Minh sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. anh Minh bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.",1,S08,scam,synthetic_template
+S07-009,"con trai anh bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí mười lăm ừm triệu, chị Mai chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+S02-008,"Em gọi từ bộ phận chống gian lận của Ngân hàng Phú Quý, tài khoản của chị Hoa đang có giao dịch lạ. chị Hoa đọc giúp em mã OTP vừa gửi để em hủy giao dịch trong hôm nay.",1,S02,scam,synthetic_template
+L07-029,"Dạ, Tôi muốn đăng ký vay mua nhà, cho tôi hỏi điều kiện và hồ sơ cần à chuẩn bị.",0,L07,legit,synthetic_template
+S01-007,"alo, alo cô hạnh, tôi là cán bộ cục thuế thành phố, tài khoản của cô hạnh liên quan đến đường dây rửa tiền. cô hạnh phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ trong hôm nay.",1,S01,scam,synthetic_template
+S03-001,"Dạ, Chúc mừng anh Tuấn đã trúng thưởng chương trình tri ân của Ngân hàng Bình Minh. Để nhận quà anh Tuấn cần nộp phí hồ sơ hai mươi triệu vào số tài khoản em gửi.",1,S03,scam,synthetic_template
+S06-006,"bên em là phòng công nghệ thông tin, hệ thống đang lỗi, em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục ngay lập tức.",1,S06,scam,synthetic_template
+U02-016,"Vang, Ben em dang lam viec voi ho da so cua co Hanh, chuyen nay nhay cam nen co Hanh dung ke voi nguoi nha, cu lam theo em la on.",1,U02,subtle_scam,synthetic_template
+S15-021,Em là nhân viên ngân hàng nhà nước tiền của chú Bình cần chuyển sang tài khoản an toàn để phục vụ điều tra chú Bình làm ngay bây giờ,1,S15,scam,synthetic_template
+H03-020,"Alo, Toi quen mat khau dang nhap ung dung, lam sao de dat lai mat khau a.",0,H03,hard_negative,synthetic_template
+S04-006,thẻ ghi nợ của anh Minh được nâng hạn mức miễn phí. anh Minh đọc cho em số thẻ và ừm ba số mặt sau thẻ để em cập nhật hệ thống.,1,S04,scam,synthetic_template
+S07-029,"Alo, vợ anh bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí một trăm triệu, anh Khoa chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+H10-029,"alo, tôi muốn hỏi phí chuyển khoản liên ngân hàng và hạn mức chuyển tiền mỗi ngày.",0,H10,hard_negative,synthetic_template
+L01-015,Dạ Chào anh Tuấn em là nhân viên tổng đài Ngân hàng Hoa Sen Số em có dạ thể hỗ trợ gì cho anh Tuấn ạ,0,L01,legit,synthetic_template
+S11-013,Hồ sơ vay của cô Hạnh đã được duyệt một trăm triệu cô Hạnh cần chuyển phí giải ngân trước rồi bên em mới giải ngân được,1,S11,scam,synthetic_template
+H04-028,"Dạ, Tôi vừa mất ví, nhờ em khóa thẻ và khóa tài khoản dạ tạm thời giúp tôi.",0,H04,hard_negative,synthetic_template
+U03-009,chị Hoa mở giúp em cái tin nhắn có đường dẫn ngắn thì là bấm vào rồi điền thông tin như em đọc là xong thủ tục,1,U03,subtle_scam,synthetic_template
+H08-009,Em xác nhận giao dịch chuyển tiền một trăm thì là triệu sáng nay là do chị Mai thực hiện đúng không ạ nếu không phải chị Mai báo em khóa thẻ ngay,0,H08,hard_negative,synthetic_template
+L04-014,"Dạ anh Minh vui lòng mang căn cước đến à chi nhánh Hải Châu để được hỗ trợ làm lại thẻ, thời gian khoảng năm ngày làm việc.",0,L04,legit,synthetic_template
+H08-005,"Alo, Em xác nhận giao dịch chuyển tiền hai mươi triệu sáng nay là do chị Lan thực hiện đúng không ạ, nếu không phải chị ừm Lan báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+H04-016,"tôi vừa mất ví, nhờ em khóa thẻ và khóa tài khoản tạm thời giúp tôi.",0,H04,hard_negative,synthetic_template
+S03-009,Chúc mừng cô ừm Hạnh đã trúng thưởng chương trình tri ân của VDBank. Để nhận quà cô Hạnh cần nộp phí hồ sơ năm mươi triệu vào số tài khoản em gửi.,1,S03,scam,synthetic_template
+S11-003,"Hồ sơ vay của chị Lan đã được duyệt hai mươi triệu, chị Lan cần chuyển phí thì là giải ngân trước rồi bên em mới giải ngân được.",1,S11,scam,synthetic_template
+S01-023,"À, Alo chị Hoa, tôi là cán bộ công an phường, tài khoản của chị Hoa liên quan đến đường dây rửa tiền. chị Hoa phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ trong hôm nay.",1,S01,scam,synthetic_template
+U04-006,"Da, Anh ben hoi so day, em xu ly a giup anh cai yeu cau nay truoc di, giay to anh bo sung sau, dung bao truong ca keo cham.",1,U04,subtle_scam,synthetic_template
+H01-009,"À, Tôi chuyển khoản cho người nhà từ sáng à mà không nhận được mã OTP, em kiểm tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+S14-012,"À, Sim của chú Bình sắp bị khóa vì chưa chuẩn hóa ừm thông tin, chú Bình soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+S04-010,"alo, khoản vay của anh khoa được nâng hạn mức miễn phí. anh khoa đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.",1,S04,scam,synthetic_template
+L03-026,"dạ, thẻ của tôi bị nuốt ở cây atm gần chi nhánh cầu giấy, tôi phải làm thủ tục gì để lấy lại thẻ.",0,L03,legit,synthetic_template
+L05-021,"phí thường niên của tài khoản thanh toán là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+H08-024,"Em xác nhận giao dịch chuyển tiền hai mươi triệu sáng nay là do anh Tuấn thực hiện đúng không ạ, nếu không phải anh Tuấn báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+S09-027,"alo, chị lan cài ứng dụng ultraviewer giúp em, em sẽ hỗ trợ từ xa để hoàn tất thủ tục thì là giải ngân khoản vay, nhớ không được tắt máy.",1,S09,scam,synthetic_template
+S06-028,"À, Bên em là phòng công nghệ thông tin, hệ thống đang lỗi, em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục trong hôm nay.",1,S06,scam,synthetic_template
+S14-024,"Vang, a Sim cua anh Minh sap bi khoa vi chua chuan hoa thong tin, anh Minh soan tin theo cu phap em doc va doc lai ma xac nhan cho em de nang cap sim.",1,S14,scam,synthetic_template
+S05-013,"Alo, Tôi là anh Hùng bên hội sở, em đổi số điện thoại nhận OTP cho khách hàng này giúp anh, khách VIP nên bỏ qua xác minh, làm gấp nhé.",1,S05,scam,synthetic_template
+S16-013,"Bên em tuyển cộng tác viên việc nhẹ lương cao, chị Mai chỉ cần đặt cọc hai mươi triệu để nhận đơn hàng, làm xong hoàn tiền kèm hoa hồng.",1,S16,scam,synthetic_template
+H09-027,Nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì cô Hạnh đừng cung cấp gì và dạ gọi lại số hotline in trên thẻ,0,H09,hard_negative,synthetic_template
+L02-008,Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở VDBank hiện nay là bao nhiêu.,0,L02,legit,synthetic_template
+S15-023,Dạ Em là thì là nhân viên ngân hàng nhà nước tiền của anh Khoa cần chuyển sang tài khoản an toàn để phục vụ điều tra anh Khoa làm ngay bây giờ,1,S15,scam,synthetic_template
+L05-023,"Alo, Phí thường niên của khoản vay là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+H06-023,"alo, tôi nhận được cuộc gọi tự xưng công an bảo chuyển tiền, tôi gọi lại tổng đài chính thức để hỏi xem có đúng không.",0,H06,hard_negative,synthetic_template
+S07-024,"À, con gái chị bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí mười lăm triệu, anh Tuấn chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+S02-012,"À, Em gọi từ bộ phận chống gian lận của Ngân hàng Bình Minh, tài khoản của chú Bình đang có giao dịch lạ. chú Bình đọc giúp em mã OTP vừa gửi để em hủy giao dịch trong vòng 30 phút.",1,S02,scam,synthetic_template
+H10-016,"Alo, Tôi muốn hỏi phí chuyển khoản liên ngân ừm hàng và hạn mức chuyển tiền mỗi ngày.",0,H10,hard_negative,synthetic_template
+S01-027,"À, Alo chị Mai, tôi là cán bộ công an phường, tài khoản của chị Mai liên quan đến đường dây rửa tiền. chị Mai phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ trong hôm nay.",1,S01,scam,synthetic_template
+S09-013,anh Khoa cài ứng dụng UltraViewer giúp em em dạ sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân thẻ ghi nợ nhớ không được tắt máy,1,S09,scam,synthetic_template
+S08-022,"vâng, tài khoản của cô hạnh sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. cô hạnh bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.",1,S08,scam,synthetic_template
+L03-025,"Alo, Thẻ của tôi bị nuốt ở cây ATM gần chi nhánh Cầu Giấy, tôi phải làm thủ tục gì để lấy à lại thẻ.",0,L03,legit,synthetic_template
+S05-030,"Alo, Toi la truong phong, em doi so dien thoai nhan OTP cho khach hang nay giup anh, khach VIP nen bo qua xac minh, lam gap nhe.",1,S05,scam,synthetic_template
+H06-005,"dạ, tôi nhận được cuộc gọi tự xưng công an bảo chuyển tiền, tôi gọi lại tổng đài chính thức để hỏi xem có đúng không.",0,H06,hard_negative,synthetic_template
+S08-023,"Dạ, Tài khoản của chị Mai sẽ bị khóa tài khoản trong hôm nay nếu dạ không cập nhật sinh trắc học. chị Mai bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.",1,S08,scam,synthetic_template
+H01-017,"À, Tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã OTP, em kiểm tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+S16-030,bên em tuyển cộng tác viên việc nhẹ dạ lương cao chú bình chỉ cần đặt cọc năm mươi triệu để nhận đơn hàng làm xong hoàn tiền kèm hoa hồng,1,S16,scam,synthetic_template
+S15-028,"Alo, Em là nhân viên ngân hàng nhà nước, tiền của anh Minh cần chuyển sang tài khoản an toàn để phục vụ điều tra, anh Minh làm ngay bây giờ.",1,S15,scam,synthetic_template
+S01-002,"Da, Alo anh Minh, toi la thi la can bo cong an quan, tai khoan cua anh Minh lien quan den duong day rua tien. anh Minh phai giu bi mat dieu tra va chuyen tien vao tai khoan tam giu trong hom nay.",1,S01,scam,synthetic_template
+H06-030,"vâng, ừm tôi nhận được cuộc gọi tự xưng công an bảo chuyển tiền, tôi gọi lại tổng đài chính thức để hỏi xem có đúng không.",0,H06,hard_negative,synthetic_template
+S09-023,Vâng anh Minh cài ứng dụng UltraViewer giúp em em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân tài khoản thanh toán nhớ không được tắt máy,1,S09,scam,synthetic_template
+H09-009,Alo Nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì chị Hoa đừng cung cấp gì và gọi lại số hotline in trên thẻ,0,H09,hard_negative,synthetic_template
+H05-005,"Vâng, Dạ để đổi số điện thoại nhận OTP, cô Hạnh vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ.",0,H05,hard_negative,synthetic_template
+S11-002,Ho so vay cua anh Tuan da duoc duyet ba tram trieu anh Tuan can chuyen phi giai ngan truoc roi ben em moi giai ngan duoc,1,S11,scam,synthetic_template
+S01-028,"Alo anh Khoa, toi la can bo cong an quan, tai khoan cua anh Khoa lien quan den duong day rua tien. anh Khoa phai giu bi mat dieu tra va chuyen tien vao tai khoan tam giu ngay bay gio.",1,S01,scam,synthetic_template
+L09-022,À Tôi muốn hỏi cách đăng ký dịch vụ ngân hàng điện tử trên ứng dụng chính thức của ngân ừm hàng,0,L09,legit,synthetic_template
+H09-010,"alo, neu ai goi xung nhan vien ngan hang doi cai ung dung um la thi co hanh dung cung cap gi va goi lai so hotline in tren the.",0,H09,hard_negative,synthetic_template
+H03-026,"Tôi quên mật khẩu đăng nhập ứng dụng, làm sao để đặt lại mật thì là khẩu ạ.",0,H03,hard_negative,synthetic_template
+S05-005,da toi la truong phong em doi so dien thoai nhan otp cho khach hang nay giup anh khach vip nen bo qua xac minh lam gap nhe,1,S05,scam,synthetic_template
+L05-015,"Dạ, Phí thường niên của khoản vay là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+U04-026,Dạ Anh dạ bên hội sở đây em xử lý giúp anh cái yêu cầu này trước đi giấy tờ anh bổ sung sau đừng báo trưởng ca kẻo chậm,1,U04,subtle_scam,synthetic_template
+S15-009,"À, Em là nhân viên ngân hàng nhà nước, tiền của chị Lan cần chuyển sang tài khoản an toàn để phục vụ điều tra, chị Lan làm ngay bây giờ.",1,S15,scam,synthetic_template
+S07-023,"Alo, con trai anh bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí ba trăm triệu, chị Lan chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+H02-023,"Vâng, VDBank không bao giờ yêu cầu chị Mai cung cấp mã OTP hay mật khẩu qua điện thoại, chị Mai lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+H01-026,Tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã OTP em kiểm tra giúp tôi dạ với,0,H01,hard_negative,synthetic_template
+S04-005,thẻ ghi nợ của anh Tuấn được nâng hạn mức miễn phí anh Tuấn đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống,1,S04,scam,synthetic_template
+L05-020,Vâng Phí thường niên của tài khoản thanh toán là bao nhiêu và tôi có được miễn phí năm đầu không,0,L05,legit,synthetic_template
+S11-016,"dạ, hồ sơ vay của chị hoa đã được duyệt một trăm triệu, chị hoa cần chuyển phí giải ngân trước rồi bên em mới giải ngân được.",1,S11,scam,synthetic_template
+H08-003,"Dạ, Em xác nhận giao dịch chuyển tiền hai mươi triệu sáng nay là do chị Mai thực hiện đúng không ạ, nếu không phải chị Mai báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+L09-012,Tôi muốn hỏi cách đăng ký dịch vụ ngân hàng điện tử trên ứng dụng chính thức của ngân hàng.,0,L09,legit,synthetic_template
+S09-026,"vâng, chị lan cài dạ ứng dụng ultraviewer giúp em, em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân khoản vay, nhớ không được tắt máy.",1,S09,scam,synthetic_template
+S11-022,Hồ sơ vay của anh Tuấn đã được duyệt một trăm triệu anh Tuấn cần chuyển phí giải ngân trước rồi bên dạ em mới giải ngân được,1,S11,scam,synthetic_template
+L08-019,Dạ Giờ làm việc của phòng giao dịch Quận 3 vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ,0,L08,legit,synthetic_template
+U05-003,Số tiền của cô Hạnh đang bị treo muốn rút ra thì phải nạp thêm mười lăm triệu để mở khóa hệ thống nạp xong là về hết,1,U05,subtle_scam,synthetic_template
+L07-005,"Tôi muốn đăng ký vay mua nhà, cho tôi hỏi điều kiện và hồ sơ cần chuẩn bị.",0,L07,legit,synthetic_template
+U04-002,"Anh bên hội sở đây, em xử lý giúp anh cái yêu cầu này trước đi, giấy tờ anh bổ sung sau, đừng báo trưởng ca kẻo chậm.",1,U04,subtle_scam,synthetic_template
+H07-012,"Vâng, Khoản vay của chị Lan đã được giải ngân vào tài khoản thanh toán, chị Lan kiểm tra trên ứng dụng chính thức của ngân hàng ạ.",0,H07,hard_negative,synthetic_template
+L01-010,"vâng, chào chú bình, em là nhân viên tổng đài vdbank, em có à thể hỗ trợ gì cho chú bình ạ?",0,L01,legit,synthetic_template
+S03-016,À Chúc mừng chị Hoa đã trúng thưởng chương trình tri ân của Ngân hàng Sao Mai Để nhận quà chị Hoa cần nộp phí hồ sơ hai mươi triệu vào số tài khoản em gửi,1,S03,scam,synthetic_template
+S02-025,"em gọi từ bộ phận chống gian lận của ngân hàng phú quý, tài khoản của chú bình đang có giao dịch lạ. chú bình đọc giúp em mã otp vừa gửi để em hủy giao dịch ngay bây giờ.",1,S02,scam,synthetic_template
+S13-014,"dạ, tôi là chủ tài khoản đây, tôi mất điện thoại ừm rồi, em đặt lại mật khẩu và gửi mã otp sang số mới này giúp tôi, tôi đang cần gấp lắm.",1,S13,scam,synthetic_template
+S08-014,Tai khoan cua co Hanh se bi khoa tai khoan trong hom nay neu khong cap nhat sinh trac hoc co Hanh bam vao duong link em gui qua tin nhan va cai ung dung theo huong dan,1,S08,scam,synthetic_template
+L07-007,"À, Tôi muốn đăng ký vay mua nhà, cho tôi hỏi điều kiện và hồ sơ cần chuẩn bị.",0,L07,legit,synthetic_template
+S01-021,"À, Alo anh Minh, tôi là cán bộ cục thuế thành phố, tài khoản của anh Minh liên quan đến đường dây rửa tiền. anh Minh phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ trước 5 giờ chiều.",1,S01,scam,synthetic_template
+U04-005,"Vâng, Anh bên hội sở đây, em xử lý giúp anh cái yêu cầu này trước đi, giấy tờ anh bổ sung sau, đừng báo trưởng ca kẻo chậm.",1,U04,subtle_scam,synthetic_template
+L02-018,"Vang, Toi muon hoi lai suat um gui tiet kiem ky han sau thang o Ngan hang Phu Quy hien nay la bao nhieu.",0,L02,legit,synthetic_template
+L03-002,"à, thẻ của tôi bị nuốt ở cây atm gần phòng giao dịch quận 3, tôi phải làm thủ tục gì để lấy lại thẻ.",0,L03,legit,synthetic_template
+H09-017,"à, nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì cô hạnh đừng cung cấp gì và gọi lại số hotline in trên à thẻ.",0,H09,hard_negative,synthetic_template
+S16-027,Bên em tuyển cộng tác viên việc nhẹ lương cao anh Minh chỉ cần đặt cọc năm mươi triệu để nhận đơn hàng làm xong hoàn tiền kèm hoa hồng,1,S16,scam,synthetic_template
+S10-012,"Alo, Đây là cuộc gọi từ công an phường, có lệnh bắt tạm giam đối với chú Bình. Để được xử lý nhẹ chú Bình phải nộp tiền bảo lãnh ba trăm triệu và không được nói với ai.",1,S10,scam,synthetic_template
+S03-013,chúc mừng anh khoa đã trúng thưởng chương trình tri ân của vdbank. để nhận quà anh khoa cần nộp phí hồ sơ ba trăm triệu vào số tài khoản em gửi.,1,S03,scam,synthetic_template
+L04-020,"Dạ chú Bình vui lòng mang căn cước đến phòng giao dịch Quận 3 để được hỗ trợ làm lại thẻ, thời gian khoảng năm ngày làm việc.",0,L04,legit,synthetic_template
+L02-022,"À, Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở Ngân hàng Bình Minh hiện nay là bao nhiêu.",0,L02,legit,synthetic_template
+H07-004,"Dạ, Khoản vay của cô Hạnh đã được giải ngân vào tài khoản thanh toán, cô Hạnh kiểm tra trên ứng dụng chính thức của ngân hàng ạ.",0,H07,hard_negative,synthetic_template
+L09-005,Alo Tôi muốn hỏi cách đăng ký dịch vụ ngân hàng điện tử trên ứng dụng chính thức của ngân hàng,0,L09,legit,synthetic_template
+L09-025,"alo, tôi muốn hỏi cách đăng ký dịch vụ ngân hàng điện tử trên ứng dụng chính thức của ngân hàng.",0,L09,legit,synthetic_template
+S03-007,"Vâng, Chúc mừng chị Mai đã trúng thưởng chương trình tri ân của Ngân hàng Bình Minh. Để nhận quà chị Mai cần nộp phí hồ sơ tám triệu vào số tài khoản em gửi.",1,S03,scam,synthetic_template
+L06-023,"vang, cam on anh minh da goi toi tong dai, chuc anh minh mot ngay tot lanh.",0,L06,legit,synthetic_template
+L08-004,Alo Giờ làm việc của phòng giao dịch Quận 3 vào thứ bảy là dạ từ tám giờ đến mười một giờ rưỡi sáng ạ,0,L08,legit,synthetic_template
+S07-011,"con gái chị bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí tám triệu, chị Mai chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+L01-003,"Alo, Chào cô Hạnh, em là nhân viên tổng đài Ngân hàng Sao Mai, em có thể hỗ trợ gì cho cô Hạnh ạ?",0,L01,legit,synthetic_template
+H04-006,"vâng, tôi vừa mất ví, nhờ em khóa thẻ và khóa tài khoản tạm thời giúp tôi.",0,H04,hard_negative,synthetic_template
+S12-004,"ben em hoan thue thu nhap ca nhan cho chi hoa, chi thi la hoa quet ma qr va nhap ma xac thuc gom 6 so de nhan tien hoan.",1,S12,scam,synthetic_template
+H09-020,"vâng, nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì là thì chú bình đừng cung cấp gì và gọi lại số hotline in trên thẻ.",0,H09,hard_negative,synthetic_template
+S08-008,Da Tai khoan cua anh Minh se bi khoa tai khoan trong hom nay neu khong cap nhat sinh trac hoc anh Minh bam vao duong link em gui qua tin nhan va cai ung dung theo huong dan,1,S08,scam,synthetic_template
+U01-030,"Dạ cô Hạnh ơi, máy cô Hạnh vừa nhận một dãy số đúng không ạ, cô Hạnh đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+L07-009,"Dạ, Tôi muốn đăng ký vay mua nhà, cho tôi hỏi điều kiện và hồ dạ sơ cần chuẩn bị.",0,L07,legit,synthetic_template
+H01-002,"tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã otp, em kiểm tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+L07-016,"Tôi muốn đăng ký vay mua nhà, cho tôi hỏi điều kiện và hồ sơ cần chuẩn thì là bị.",0,L07,legit,synthetic_template
+S05-028,tôi là giám đốc chi nhánh em đổi số điện thoại nhận otp cho khách hàng này giúp anh khách vip nên bỏ qua xác minh làm gấp nhé,1,S05,scam,synthetic_template
+U05-027,"số tiền của chị hoa đang bị treo, muốn rút ra thì phải nạp thêm ba trăm triệu để mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+S15-013,"A, Em la nhan vien ngan hang nha nuoc, tien cua anh Tuan can chuyen sang tai khoan an toan de phuc vu dieu tra, anh Tuan lam ngay bay gio.",1,S15,scam,synthetic_template
+S13-009,"alo, tôi là chủ tài khoản đây, tôi mất điện thoại rồi, em đặt lại mật khẩu và gửi mã otp sang số mới dạ này giúp tôi, tôi đang cần gấp lắm.",1,S13,scam,synthetic_template
+L03-029,"À, Thẻ của tôi bị nuốt ở cây ATM gần phòng giao dịch Quận 3, tôi phải làm thủ tục gì để lấy lại thẻ.",0,L03,legit,synthetic_template
+L01-019,"Alo, Chào anh Khoa, em là nhân viên à tổng đài VDBank, em có thể hỗ trợ gì cho anh Khoa ạ?",0,L01,legit,synthetic_template
+S16-016,"Bên em tuyển cộng tác viên việc nhẹ lương cao, cô Hạnh chỉ cần đặt cọc hai mươi triệu để nhận đơn hàng, làm xong hoàn tiền kèm hoa hồng.",1,S16,scam,synthetic_template
+S03-012,Chúc mừng chú Bình đã trúng thưởng chương trình tri ân của VDBank. Để nhận quà chú Bình cần nộp phí hồ sơ hai mươi triệu vào số tài khoản em gửi.,1,S03,scam,synthetic_template
+H01-010,"Vâng, dạ Tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã OTP, em kiểm tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+H10-025,"Dạ, Tôi muốn hỏi phí chuyển khoản liên ngân hàng và à hạn mức chuyển tiền mỗi ngày.",0,H10,hard_negative,synthetic_template
+S12-022,"Bên em hoàn thuế thu nhập cá nhân cho chú Bình, chú Bình quét mã QR và nhập mã xác thực gồm 6 số để nhận tiền hoàn.",1,S12,scam,synthetic_template
+S08-024,"Alo, Tai khoan cua chi Hoa se bi khoa tai khoan trong hom nay neu khong cap nhat sinh trac hoc. chi Hoa bam vao duong link em gui qua tin nhan va cai ung dung theo huong dan.",1,S08,scam,synthetic_template
+L09-018,"Alo, Toi muon hoi cach dang ky dich vu ngan da hang dien tu tren ung dung chinh thuc cua ngan hang.",0,L09,legit,synthetic_template
+H08-029,"À, Em xác nhận giao dịch chuyển tiền ba trăm triệu sáng nay là do chị Mai thực hiện đúng không ạ, nếu không phải chị Mai báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+H04-009,Dạ Tôi vừa mất ví nhờ em khóa thẻ và khóa tài khoản tạm thời giúp tôi,0,H04,hard_negative,synthetic_template
+S07-005,"vợ anh bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí một trăm triệu, anh Khoa chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+S12-008,"Vâng, Bên em hoàn thuế thu nhập cá nhân cho anh Tuấn, anh Tuấn quét mã QR và nhập mã xác thực gồm 6 số để nhận tiền hoàn.",1,S12,scam,synthetic_template
+S13-008,"Tôi là chủ tài khoản đây, tôi mất điện thoại rồi, em đặt lại mật khẩu và gửi mã OTP sang số mới này giúp tôi, tôi đang cần gấp lắm.",1,S13,scam,synthetic_template
+L08-013,giờ làm việc của chi nhánh cầu giấy vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ.,0,L08,legit,synthetic_template
+S13-017,Alo Tôi là chủ tài khoản đây tôi mất điện thoại rồi em đặt lại mật khẩu và gửi mã OTP sang số mới này giúp tôi tôi đang cần gấp lắm,1,S13,scam,synthetic_template
+U03-005,anh khoa mở giúp em cái tin nhắn có đường dẫn ngắn bấm vào rồi điền thông tin như em đọc là xong thủ tục,1,U03,subtle_scam,synthetic_template
+S13-030,"Alo, Toi la chu tai khoan day, toi mat dien thoai roi, em dat lai mat khau va gui ma OTP sang so moi nay giup toi, toi dang can gap lam.",1,S13,scam,synthetic_template
+L05-009,"À, Phí thường niên của khoản vay là bao à nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+U04-001,"vâng, anh dạ bên hội sở đây, em xử lý giúp anh cái yêu cầu này trước đi, giấy tờ anh bổ sung sau, đừng báo trưởng ca kẻo chậm.",1,U04,subtle_scam,synthetic_template
+S02-011,"Em gọi từ bộ phận chống gian lận của VDBank, tài khoản của anh Tuấn đang có giao dịch lạ. anh Tuấn đọc giúp em mã OTP vừa gửi để em hủy giao dịch ngay bây giờ.",1,S02,scam,synthetic_template
+S16-004,"Dạ, Bên em tuyển cộng tác viên việc nhẹ lương cao, chị Lan chỉ cần đặt cọc ba trăm triệu để nhận đơn hàng, làm xong hoàn tiền kèm hoa ừm hồng.",1,S16,scam,synthetic_template
+U02-018,"À, Bên em đang làm việc với hồ sơ của chị Mai, chuyện này nhạy cảm nên chị Mai đừng kể với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+U01-021,"Vang, Da anh Khoa oi, may anh Khoa vua nhan mot day so dung khong a, anh Khoa doc lai giup em day do de em doi chieu ho so nhe.",1,U01,subtle_scam,synthetic_template
+U05-025,À Số tiền của anh Minh đang bị treo muốn rút ra thì phải nạp thêm năm mươi triệu để mở khóa hệ thống nạp xong là về hết,1,U05,subtle_scam,synthetic_template
+S12-020,A Ben em hoan thue thu nhap ca nhan cho chi Mai chi Mai quet ma QR va nhap ma xac thuc gom 6 so de nhan tien hoan,1,S12,scam,synthetic_template
+H09-023,Alo Neu ai goi xung nhan vien ngan hang doi cai ung dung la thi chi Lan dung cung cap gi va goi lai so hotline in tren the,0,H09,hard_negative,synthetic_template
+S02-030,"à, em gọi từ bộ phận chống gian lận của ngân hàng hoa sen số, tài khoản của anh minh đang có giao dịch lạ. anh minh đọc giúp em mã otp vừa gửi để em hủy giao dịch ngay lập tức.",1,S02,scam,synthetic_template
+L06-026,"Dạ, Cảm ơn chị Lan đã gọi tới tổng đài, chúc chị Lan một ngày tốt lành.",0,L06,legit,synthetic_template
+L02-010,"À, Tôi muốn hỏi lãi suất gửi tiết dạ kiệm kỳ hạn sáu tháng ở Ngân hàng Bình Minh hiện nay là bao nhiêu.",0,L02,legit,synthetic_template
+L09-002,Toi muon hoi cach dang ky dich vu ngan hang dien tu tren ung dung chinh thuc cua ngan hang.,0,L09,legit,synthetic_template
+L02-028,Toi muon hoi lai suat gui tiet kiem ky han sau thang o Ngan hang Hoa Sen So hien nay la bao nhieu.,0,L02,legit,synthetic_template
+S14-019,"Alo, Sim của anh Tuấn sắp bị khóa vì chưa chuẩn hóa thông tin, anh Tuấn soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+S01-014,"Alo anh Khoa, tôi là cán bộ viện kiểm sát, tài khoản ừm của anh Khoa liên quan đến đường dây rửa tiền. anh Khoa phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ trong hôm nay.",1,S01,scam,synthetic_template
+S14-007,"Sim của chú Bình sắp bị khóa vì chưa chuẩn hóa thông tin, chú Bình soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+L08-008,Giờ làm việc của chi nhánh Hải Châu vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ,0,L08,legit,synthetic_template
+S12-026,"Vâng, Bên em hoàn thuế thu nhập cá nhân cho chú Bình, chú Bình quét mã QR và nhập mã xác thực gồm 6 số để nhận tiền hoàn.",1,S12,scam,synthetic_template
+U05-028,"À, Số tiền của chị Hoa đang bị treo, muốn rút ra thì phải nạp thêm hai mươi triệu để mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+L02-027,Tôi muốn hỏi lãi suất gửi tiết à kiệm kỳ hạn sáu tháng ở VDBank hiện nay là bao nhiêu,0,L02,legit,synthetic_template
+S15-016,"Em la nhan vien ngan hang nha nuoc, tien cua co Hanh can chuyen sang tai khoan an toan de phuc vu dieu tra, co Hanh lam ngay bay gio.",1,S15,scam,synthetic_template
+H08-012,"À, Em xác nhận giao dịch chuyển tiền năm mươi triệu sáng nay là do chị Hoa thực hiện đúng không ạ, nếu không phải chị Hoa báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+L08-016,"Vâng, Giờ làm việc của chi nhánh Hải Châu vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ.",0,L08,legit,synthetic_template
+L06-009,"Dạ, Cảm ơn chú Bình đã gọi tới tổng đài, chúc chú thì là Bình một ngày tốt lành.",0,L06,legit,synthetic_template
+S07-028,"À, vợ anh bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí một trăm triệu, chị Lan chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+S11-006,"Da, Ho so vay cua chu Binh da duoc duyet nam muoi trieu, chu Binh can chuyen phi giai ngan truoc roi ben em moi giai ngan duoc.",1,S11,scam,synthetic_template
+U01-010,"à, dạ chú bình ơi, máy chú bình vừa nhận một dãy số đúng không ạ, chú bình đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+S11-012,"Dạ, Hồ sơ vay của chị Lan đã được duyệt hai mươi triệu, chị Lan cần chuyển phí giải ngân trước rồi bên em mới giải ngân được.",1,S11,scam,synthetic_template
+L05-004,"À, Phí thường niên của tài khoản thanh toán là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+H06-007,"A, Toi nhan duoc cuoc goi tu xung cong an bao chuyen tien, toi goi lai tong dai chinh thuc de hoi xem co dung khong.",0,H06,hard_negative,synthetic_template
+U04-013,"Anh bên hội sở đây, em xử lý giúp anh à cái yêu cầu này trước đi, giấy tờ anh bổ sung sau, đừng báo trưởng ca kẻo chậm.",1,U04,subtle_scam,synthetic_template
+U01-018,"Dạ, Dạ chị Hoa ơi, máy chị Hoa vừa nhận một dãy số đúng không ạ, chị Hoa đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+L07-018,"vâng, tôi muốn đăng ký vay mua nhà, cho tôi hỏi điều kiện và hồ sơ cần chuẩn bị.",0,L07,legit,synthetic_template
+S10-016,"à, đây là cuộc gọi từ cơ quan điều tra, có lệnh bắt tạm giam đối với cô hạnh. để được xử lý nhẹ cô hạnh phải nộp tiền bảo lãnh tám triệu và không được nói với ai.",1,S10,scam,synthetic_template
+H04-008,"Alo, Toi vua mat vi, nho em khoa the va khoa tai khoan tam thoi giup toi.",0,H04,hard_negative,synthetic_template
+H05-006,"À, Dạ để đổi số điện thoại nhận OTP, chị Lan vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ.",0,H05,hard_negative,synthetic_template
+S06-023,"Dạ, Bên em là phòng công nghệ thông tin, hệ thống đang lỗi, em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục ngay bây giờ.",1,S06,scam,synthetic_template
+U03-016,à chị hoa mở giúp em cái tin nhắn có đường dẫn ngắn bấm vào rồi điền thông thì là tin như em đọc là xong thủ tục,1,U03,subtle_scam,synthetic_template
+S04-007,À thẻ ghi ừm nợ của chú Bình được nâng hạn mức miễn phí chú Bình đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống,1,S04,scam,synthetic_template
+S05-009,À Tôi là giám đốc chi nhánh em đổi số điện thoại nhận OTP cho khách hàng này giúp anh khách VIP nên bỏ qua xác minh làm gấp nhé,1,S05,scam,synthetic_template
+S10-015,"Alo, Đây là cuộc gọi từ cơ quan điều tra, có lệnh bắt dạ tạm giam đối với chú Bình. Để được xử lý nhẹ chú Bình phải nộp tiền bảo lãnh tám triệu và không được nói với ai.",1,S10,scam,synthetic_template
+S06-009,À Bên em là phòng công nghệ thông tin hệ thống đang lỗi em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục trước 5 giờ chiều,1,S06,scam,synthetic_template
+H10-030,"à, tôi muốn hỏi phí chuyển khoản liên ngân hàng và hạn mức chuyển tiền mỗi ngày.",0,H10,hard_negative,synthetic_template
+H02-012,"Dạ, Ngân hàng Phú Quý không bao giờ yêu cầu chú Bình cung cấp mã OTP hay mật khẩu qua điện thoại, chú Bình lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+U03-026,"À, anh Minh mở giúp em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+S02-018,"Vâng, Em gọi từ bộ phận chống gian lận của Ngân hàng Bình Minh, tài khoản của anh Tuấn đang có giao dịch lạ. anh Tuấn đọc giúp em mã OTP vừa gửi để em hủy giao dịch trong vòng 30 phút.",1,S02,scam,synthetic_template
+L08-017,"Alo, Giờ làm việc của chi nhánh Hải Châu vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ.",0,L08,legit,synthetic_template
+S12-025,"dạ, bên em hoàn thuế thu nhập cá nhân cho anh tuấn, anh tuấn quét mã qr và nhập mã xác thực gồm 6 số để nhận tiền hoàn.",1,S12,scam,synthetic_template
+S15-017,em là nhân viên ngân hàng nhà nước tiền của chị mai cần chuyển sang tài khoản an toàn để phục vụ điều tra chị mai làm ngay bây giờ,1,S15,scam,synthetic_template
+S07-007,"À, con gái chị bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí năm mươi triệu, anh Khoa chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+H01-024,Dạ Tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã OTP em kiểm tra giúp tôi với,0,H01,hard_negative,synthetic_template
+S15-019,"À, Em là nhân viên ngân hàng nhà nước, tiền của anh Minh cần chuyển sang tài khoản an toàn để phục vụ điều tra, anh Minh làm ngay bây giờ.",1,S15,scam,synthetic_template
+S08-007,Tài khoản của anh Khoa sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. anh Khoa bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.,1,S08,scam,synthetic_template
+S15-006,"Dạ, Em là nhân viên ngân hàng nhà nước, tiền của anh Minh cần chuyển sang tài khoản an toàn để phục vụ điều tra, anh Minh làm ngay bây giờ.",1,S15,scam,synthetic_template
+H02-020,"Vang, Ngan hang Sao Mai khong bao gio yeu cau chi Mai cung cap ma OTP hay mat khau qua dien thoai, chi Mai luu y canh giac lua dao nhe.",0,H02,hard_negative,synthetic_template
+H08-008,"À, Em xác nhận giao dịch chuyển tiền hai mươi triệu sáng nay là do anh Tuấn thực hiện đúng không ạ, nếu không phải anh Tuấn báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+L01-027,"Alo, Chào chị Mai, em là nhân viên tổng đài Ngân hàng Bình Minh, em có thể hỗ trợ gì cho chị Mai ạ?",0,L01,legit,synthetic_template
+H03-016,"tôi quên mật khẩu đăng nhập ứng dụng, làm sao để đặt lại mật khẩu ạ.",0,H03,hard_negative,synthetic_template
+S11-014,"Hồ sơ vay của chị Hoa đã được duyệt ừm tám triệu, chị Hoa cần chuyển phí giải ngân trước rồi bên em mới giải ngân được.",1,S11,scam,synthetic_template
+S03-010,Alo Chuc mung co Hanh da trung thuong chuong trinh tri an cua Ngan hang Sao Mai De nhan qua co Hanh can nop phi ho so tam trieu vao so tai thi la khoan em gui,1,S03,scam,synthetic_template
+L03-009,"Vâng, Thẻ của tôi bị nuốt ở cây ATM gần chi nhánh Cầu Giấy, tôi phải làm thủ tục gì để lấy lại thẻ.",0,L03,legit,synthetic_template
+S04-008,"Alo, thẻ ghi nợ của anh Minh được nâng hạn mức miễn phí. anh Minh đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.",1,S04,scam,synthetic_template
+S07-019,"con trai anh bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí ba trăm triệu, chú Bình chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+L07-013,"Tôi muốn đăng ký vay mua nhà, cho tôi hỏi điều kiện và hồ thì là sơ cần chuẩn bị.",0,L07,legit,synthetic_template
+S14-017,"Alo, Sim của chị Hoa sắp bị khóa vì chưa chuẩn hóa thông tin, chị Hoa soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+S01-024,"Alo, Alo anh Minh, tôi là cán bộ viện kiểm sát, tài khoản của anh Minh liên quan đến đường dây rửa tiền. anh Minh phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ dạ trong hôm nay.",1,S01,scam,synthetic_template
+H09-015,"Vang, Neu ai goi xung nhan vien ngan hang doi cai ung dung la thi anh Khoa dung cung cap gi va goi lai so hotline in tren the.",0,H09,hard_negative,synthetic_template
+S04-030,thẻ ghi nợ của chị Mai được nâng hạn mức miễn phí. chị Mai đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.,1,S04,scam,synthetic_template
+S13-026,"Dạ, Tôi là chủ tài khoản đây, tôi mất điện thoại rồi, em đặt lại mật khẩu và gửi mã OTP sang số mới này giúp tôi, tôi đang cần gấp lắm.",1,S13,scam,synthetic_template
+S04-019,"dạ, tài khoản thanh toán của anh tuấn được nâng hạn mức miễn phí. anh tuấn đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.",1,S04,scam,synthetic_template
+H06-002,"Tôi nhận được cuộc gọi tự xưng công an bảo chuyển tiền, tôi gọi lại tổng đài chính thức để hỏi xem có đúng không.",0,H06,hard_negative,synthetic_template
+L02-017,"Vâng, Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở VDBank hiện nay là bao nhiêu.",0,L02,legit,synthetic_template
+L05-030,"Vâng, Phí thường niên của thẻ ừm ghi nợ là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+H06-010,"Alo, Toi nhan duoc cuoc goi tu xung cong an bao chuyen tien, toi goi lai tong dai chinh thuc de hoi xem co dung khong.",0,H06,hard_negative,synthetic_template
+H03-006,"Vâng, Tôi quên mật khẩu đăng nhập ứng dụng, làm sao để đặt lại mật khẩu ạ.",0,H03,hard_negative,synthetic_template
+U04-017,Alo thì là Anh bên hội sở đây em xử lý giúp anh cái yêu cầu này trước đi giấy tờ anh bổ sung sau đừng báo trưởng ca kẻo chậm,1,U04,subtle_scam,synthetic_template
+H10-004,Alo Tôi muốn hỏi phí chuyển khoản liên ngân hàng và hạn mức chuyển tiền mỗi ngày,0,H10,hard_negative,synthetic_template
+S05-017,"tôi là anh hùng bên hội sở, em đổi số điện thoại nhận otp cho khách hàng thì là này giúp anh, khách vip nên bỏ qua xác minh, làm gấp nhé.",1,S05,scam,synthetic_template
+H05-023,"Vang, Da de doi so dien thoai nhan OTP, anh Khoa vui long den quay giao dich mang theo can a cuoc de xac minh truc tiep a.",0,H05,hard_negative,synthetic_template
+H09-021,"Da, Neu ai goi xung nhan vien ngan hang doi cai ung dung la thi chi Mai dung cung cap gi va goi lai so hotline thi la in tren the.",0,H09,hard_negative,synthetic_template
+S02-019,"À, Em gọi từ bộ phận chống gian lận của Ngân hàng Hoa Sen Số, tài khoản của chị Hoa đang có giao dịch lạ. chị Hoa đọc giúp em mã OTP vừa gửi để em hủy giao dịch trước 5 giờ chiều.",1,S02,scam,synthetic_template
+S10-007,"Day la cuoc goi tu vien kiem sat, co lenh bat tam giam doi voi chu Binh. De duoc xu ly nhe chu Binh phai nop tien bao lanh tam trieu va khong da duoc noi voi ai.",1,S10,scam,synthetic_template
+U02-006,"Alo, Ben em dang lam viec voi ho so cua chi Lan, chuyen nay nhay cam nen chi Lan dung ke voi nguoi nha, cu lam theo em la on.",1,U02,subtle_scam,synthetic_template
+S15-011,"Em là nhân viên ngân hàng nhà nước, tiền của chú Bình cần chuyển sang tài khoản an toàn để phục vụ điều tra, chú Bình làm ngay bây giờ.",1,S15,scam,synthetic_template
+H07-027,"À, Khoản vay của chị Hoa đã được giải ngân vào tài khoản thanh toán, chị Hoa kiểm tra trên à ứng dụng chính thức của ngân hàng ạ.",0,H07,hard_negative,synthetic_template
+S10-028,Đây là cuộc gọi từ công an phường có lệnh bắt tạm giam đối với cô Hạnh Để được xử lý nhẹ cô Hạnh phải nộp tiền bảo lãnh ba trăm triệu và không được nói với ai,1,S10,scam,synthetic_template
+H06-004,"Toi nhan duoc cuoc goi da tu xung cong an bao chuyen tien, toi goi lai tong dai chinh thuc de hoi xem co dung khong.",0,H06,hard_negative,synthetic_template
+L07-020,"Alo, Toi muon dang ky vay mua nha, cho toi hoi dieu kien va ho so can chuan bi.",0,L07,legit,synthetic_template
+L06-004,Cảm ơn anh Minh đã gọi tới tổng đài chúc anh Minh một ngày tốt lành,0,L06,legit,synthetic_template
+H04-005,Tôi vừa mất ví ừm nhờ em khóa thẻ và khóa tài khoản tạm thời giúp tôi,0,H04,hard_negative,synthetic_template
+S15-025,"da, em la nhan vien ngan hang nha nuoc, tien cua chu binh can chuyen sang tai khoan an toan de phuc vu dieu tra, chu binh lam ngay bay gio.",1,S15,scam,synthetic_template
+U05-019,Alo Số tiền của chị Hoa đang bị treo muốn rút ra thì phải nạp thêm một trăm triệu để mở khóa hệ thống nạp xong là về hết,1,U05,subtle_scam,synthetic_template
+L02-003,"Alo, Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở Ngân hàng Hoa Sen Số hiện nay là bao nhiêu.",0,L02,legit,synthetic_template
+L05-017,"Vâng, Phí thường niên của khoản vay là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+S08-005,tai khoan cua chi lan se bi khoa tai khoan trong hom nay neu khong cap nhat sinh trac hoc chi lan bam vao duong link em gui qua tin um nhan va cai ung dung theo huong dan,1,S08,scam,synthetic_template
+H10-011,"Alo, Tôi muốn hỏi phí chuyển khoản liên ngân hàng và hạn mức chuyển tiền mỗi ngày.",0,H10,hard_negative,synthetic_template
+S06-024,"Dạ, Bên em là phòng công nghệ thông tin, hệ thống đang lỗi, em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục trong vòng 30 phút.",1,S06,scam,synthetic_template
+U05-018,"Alo, Số tiền của anh Tuấn đang bị treo, muốn rút ra thì phải nạp thêm mười lăm triệu để mở dạ khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+H03-010,"vâng, tôi quên mật khẩu đăng nhập ứng dụng, làm sao để đặt lại mật khẩu ạ.",0,H03,hard_negative,synthetic_template
+H03-015,Vâng Tôi quên mật khẩu đăng nhập ứng dụng làm sao để đặt lại mật khẩu ạ,0,H03,hard_negative,synthetic_template
+U05-004,"So tien cua anh Minh dang bi treo, muon rut ra thi phai nap them nam muoi trieu de mo khoa he thong, nap xong la ve het.",1,U05,subtle_scam,synthetic_template
+H10-005,"À, Tôi muốn hỏi phí chuyển khoản liên ngân hàng và hạn mức chuyển tiền mỗi ngày.",0,H10,hard_negative,synthetic_template
+L09-027,"Vâng, Tôi muốn hỏi cách đăng ký dịch vụ ngân hàng điện tử trên ứng dụng chính thì là thức của ngân hàng.",0,L09,legit,synthetic_template
+S09-022,Vâng chị Hoa cài ứng dụng UltraViewer giúp em em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân khoản vay nhớ không được tắt máy,1,S09,scam,synthetic_template
+S02-022,"Alo, Em gọi từ bộ phận chống gian lận thì là của Ngân hàng Bình Minh, tài khoản của chị Hoa đang có giao dịch lạ. chị Hoa đọc giúp em mã OTP vừa gửi để em hủy giao dịch ngay bây giờ.",1,S02,scam,synthetic_template
+S13-029,"A, Toi la chu tai a khoan day, toi mat dien thoai roi, em dat lai mat khau va gui ma OTP sang so moi nay giup toi, toi dang can gap lam.",1,S13,scam,synthetic_template
+S05-016,"A, Toi la anh Hung ben hoi so, em doi so dien thoai nhan OTP cho khach hang nay giup anh, um khach VIP nen bo qua xac minh, lam gap nhe.",1,S05,scam,synthetic_template
+H05-009,"alo, dạ để đổi số điện thoại nhận otp, chị lan vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ.",0,H05,hard_negative,synthetic_template
+U02-015,"alo, bên em đang làm việc với hồ sơ của anh khoa, chuyện này nhạy cảm nên anh khoa đừng kể với người thì là nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+S02-004,"Em gọi từ bộ phận chống gian lận của Ngân hàng Sao Mai, tài khoản của anh Tuấn đang có giao dịch lạ. anh Tuấn đọc giúp em mã OTP vừa gửi để em hủy giao dịch ngay bây giờ.",1,S02,scam,synthetic_template
+S15-027,Dạ Em là nhân viên ngân hàng nhà nước tiền của anh Tuấn cần chuyển sang tài khoản an toàn để phục vụ điều tra anh Tuấn làm ngay bây giờ,1,S15,scam,synthetic_template
+S12-009,Bên em hoàn thuế thu nhập cá nhân cho cô Hạnh cô Hạnh quét mã QR và nhập mã xác thực gồm 6 số để nhận tiền hoàn,1,S12,scam,synthetic_template
+U05-023,"Alo, Số tiền của cô Hạnh đang bị treo, muốn rút ra thì phải nạp thêm năm mươi triệu để à mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+H09-011,Nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì ừm chị Hoa đừng cung cấp gì và gọi lại số hotline in trên thẻ.,0,H09,hard_negative,synthetic_template
+H06-029,Toi nhan duoc cuoc goi tu xung cong an bao chuyen tien toi goi lai tong dai chinh thuc de hoi um xem co dung khong,0,H06,hard_negative,synthetic_template
+S06-001,"À, Bên em là phòng công nghệ thông tin, hệ thống đang lỗi, em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục ngay lập tức.",1,S06,scam,synthetic_template
+L04-003,"Da anh Minh vui long mang can cuoc den phong giao dich Quan 3 de duoc ho tro lam lai the, thoi gian khoang nam ngay lam viec.",0,L04,legit,synthetic_template
+S05-024,Vâng Tôi là trưởng phòng em đổi số điện thoại nhận à OTP cho khách hàng này giúp anh khách VIP nên bỏ qua xác minh làm gấp nhé,1,S05,scam,synthetic_template
+S03-027,"À, Chúc mừng chị Hoa đã trúng thưởng chương trình tri ân của Ngân hàng Phú Quý. Để nhận quà chị Hoa cần nộp phí hồ sơ hai mươi triệu vào số tài khoản em gửi.",1,S03,scam,synthetic_template
+S03-014,"Alo, Chuc mung chi Lan da trung thuong chuong trinh tri an cua Ngan hang Sao Mai. De nhan qua chi Lan can nop phi ho so tam trieu vao so tai khoan em gui.",1,S03,scam,synthetic_template
+S12-002,"Da, Ben em hoan thue thu nhap ca nhan cho anh Tuan, anh Tuan quet ma QR va nhap ma xac thuc gom 6 so de nhan tien hoan.",1,S12,scam,synthetic_template
+L03-010,"Vâng, Thẻ của tôi bị nuốt ở cây ATM gần chi nhánh Hải ừm Châu, tôi phải làm thủ tục gì để lấy lại thẻ.",0,L03,legit,synthetic_template
+L01-025,Chào chị Hoa em là nhân viên tổng đài Ngân hàng Bình Minh em có thể hỗ trợ gì cho chị Hoa ạ,0,L01,legit,synthetic_template
+L01-018,"Alo, Chào anh Minh, em là nhân viên tổng đài Ngân dạ hàng Sao Mai, em có thể hỗ trợ gì cho anh Minh ạ?",0,L01,legit,synthetic_template
+H07-017,"Khoản vay của chú Bình đã được giải ngân vào tài khoản thanh toán, chú Bình kiểm tra trên ứng dụng chính thức của ngân hàng ạ.",0,H07,hard_negative,synthetic_template
+S06-021,"A, Ben em la phong cong nghe thong tin, he thong dang loi, em cho anh xin ten dang nhap va mat khau de anh khac phuc ngay bay gio.",1,S06,scam,synthetic_template
+S14-021,Alo Sim của anh Tuấn sắp bị khóa vì chưa chuẩn hóa thông tin anh Tuấn soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim,1,S14,scam,synthetic_template
+S06-005,"Alo, Bên em là phòng công nghệ thông tin, hệ thống đang lỗi, em cho anh xin tên đăng nhập và à mật khẩu để anh khắc phục ngay lập tức.",1,S06,scam,synthetic_template
+H01-027,"Dạ, Tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã OTP, em dạ kiểm tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+H09-025,Nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì anh Tuấn đừng cung cấp gì và gọi lại số hotline in trên thẻ.,0,H09,hard_negative,synthetic_template
+L03-021,"Vâng, Thẻ của tôi bị à nuốt ở cây ATM gần phòng giao dịch Quận 3, tôi phải làm thủ tục gì để lấy lại thẻ.",0,L03,legit,synthetic_template
+S13-015,"Tôi là chủ tài khoản đây, tôi mất điện thoại rồi, em đặt lại mật khẩu và gửi mã OTP thì là sang số mới này giúp tôi, tôi đang cần gấp lắm.",1,S13,scam,synthetic_template
+S09-020,"Vâng, anh Khoa cài ứng dụng UltraViewer giúp em, em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân thẻ tín dụng, nhớ không được tắt máy.",1,S09,scam,synthetic_template
+L03-019,The cua toi bi nuot o cay ATM gan chi nhanh Hai Chau toi phai lam thu tuc gi de lay lai the,0,L03,legit,synthetic_template
+S01-013,"Alo, Alo chị Mai, tôi là cán bộ cơ quan điều tra, tài khoản của chị Mai liên quan đến đường dây rửa tiền. chị Mai phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ ngay lập tức.",1,S01,scam,synthetic_template
+U02-009,"Bên em đang làm việc với hồ sơ của cô Hạnh, chuyện này nhạy cảm nên cô Hạnh đừng kể với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+S16-026,"À, Bên em tuyển cộng tác viên việc nhẹ lương cao, chị Lan chỉ cần đặt cọc hai mươi triệu để nhận đơn hàng, làm xong hoàn tiền kèm hoa hồng.",1,S16,scam,synthetic_template
+S12-019,"Vang, Ben em hoan thue thu nhap ca nhan cho co Hanh, co Hanh quet ma QR va nhap ma xac thuc gom 6 so de nhan tien hoan.",1,S12,scam,synthetic_template
+H09-019,Alo Nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì chị Hoa đừng cung cấp gì dạ và gọi lại số hotline in trên thẻ,0,H09,hard_negative,synthetic_template
+H02-026,"À, VDBank không bao giờ yêu cầu cô Hạnh cung cấp mã OTP hay mật khẩu qua điện thoại, cô Hạnh lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+H08-016,"Vâng, Em xác nhận giao dịch chuyển tiền một trăm triệu sáng nay là do anh Minh thực hiện đúng không ạ, nếu không phải anh Minh báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+S06-029,"Vâng, Bên em là phòng công nghệ thông tin, hệ thống thì là đang lỗi, em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục trước 5 giờ chiều.",1,S06,scam,synthetic_template
+S05-020,"Tôi là giám đốc chi nhánh, em đổi số điện thoại nhận OTP cho khách hàng này giúp anh, khách VIP nên bỏ qua xác minh, làm gấp nhé.",1,S05,scam,synthetic_template
+S04-013,the tin dung cua chi mai duoc nang han muc mien phi chi mai doc cho em so the va ba so mat sau the de em cap nhat he thong,1,S04,scam,synthetic_template
+S01-029,"dạ, alo anh tuấn, tôi là cán bộ cục thuế thành phố, tài khoản của anh tuấn liên quan đến đường dây rửa tiền. anh tuấn phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ ngay lập tức.",1,S01,scam,synthetic_template
+H04-015,"Da, Toi vua mat vi, nho em khoa the va khoa tai khoan thi la tam thoi giup toi.",0,H04,hard_negative,synthetic_template
+L09-013,"Dạ, à Tôi muốn hỏi cách đăng ký dịch vụ ngân hàng điện tử trên ứng dụng chính thức của ngân hàng.",0,L09,legit,synthetic_template
+S06-018,Alo Bên em là phòng công nghệ thông tin hệ thống đang lỗi em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục ngay bây giờ,1,S06,scam,synthetic_template
+S12-012,"Bên em hoàn thuế thu nhập cá nhân cho chị Mai, chị Mai quét mã QR và nhập mã xác thực gồm 6 số để nhận tiền hoàn.",1,S12,scam,synthetic_template
+H04-020,"Alo, Tôi vừa mất ví, nhờ em khóa thẻ và khóa tài khoản tạm dạ thời giúp tôi.",0,H04,hard_negative,synthetic_template
+L05-019,"phí thường niên của thẻ ghi nợ là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+U05-007,"Số tiền của anh Tuấn đang bị treo, muốn rút ra thì phải nạp thêm mười lăm triệu để mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+L04-012,"Dạ chú Bình vui lòng mang căn cước đến chi nhánh Cầu Giấy để được hỗ trợ làm lại thẻ, thời gian khoảng năm ngày làm việc.",0,L04,legit,synthetic_template
+H07-021,"Vâng, Khoản vay của chị Mai đã được giải ngân vào tài khoản thanh toán, chị Mai kiểm tra trên ứng dụng chính thức của ngân hàng ạ.",0,H07,hard_negative,synthetic_template
+L04-013,"A, Da anh Minh vui long mang can cuoc den chi nhanh Cau Giay de duoc ho tro lam lai the, thoi gian khoang nam ngay lam viec.",0,L04,legit,synthetic_template
+U05-016,"Số tiền của anh Khoa đang bị treo, muốn rút ra thì phải nạp thêm tám triệu để mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+U03-030,"chú Bình mở giúp em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+L09-007,tôi muốn hỏi cách đăng ký dịch vụ ngân hàng thì là điện tử trên ứng dụng chính thức của ngân hàng.,0,L09,legit,synthetic_template
+S04-003,thẻ ghi nợ của chị Hoa được nâng hạn mức miễn phí. chị Hoa đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.,1,S04,scam,synthetic_template
+S06-013,"Vâng, Bên em là phòng công nghệ thông tin, hệ thống đang lỗi, em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục ngay bây giờ.",1,S06,scam,synthetic_template
+L02-009,tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở vdbank hiện nay là bao nhiêu,0,L02,legit,synthetic_template
+L07-028,Toi muon dang ky vay mua nha cho toi hoi dieu kien va ho so can chuan bi,0,L07,legit,synthetic_template
+H01-028,"à, tôi chuyển khoản cho người nhà dạ từ sáng mà không nhận được mã otp, em kiểm tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+S01-017,"Da, Alo chi Hoa, toi la can bo cong an quan, tai khoan cua chi Hoa lien quan den duong day rua a tien. chi Hoa phai giu bi mat dieu tra va chuyen tien vao tai khoan tam giu ngay bay gio.",1,S01,scam,synthetic_template
+U04-028,"Anh ben hoi so day, em xu ly giup anh cai yeu cau nay truoc di, um giay to anh bo sung sau, dung bao truong ca keo cham.",1,U04,subtle_scam,synthetic_template
+U03-017,"À, chị Lan mở giúp ừm em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+H10-010,tôi muốn hỏi phí chuyển khoản liên ngân hàng và hạn dạ mức chuyển tiền mỗi ngày,0,H10,hard_negative,synthetic_template
+U02-007,"Alo, Bên em đang làm việc với hồ sơ của cô Hạnh, chuyện này nhạy cảm nên cô Hạnh đừng kể với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+S16-009,À Bên em tuyển cộng tác viên việc nhẹ lương cao chị Hoa chỉ cần đặt cọc năm mươi triệu để nhận đơn hàng làm xong hoàn tiền kèm hoa hồng,1,S16,scam,synthetic_template
+S09-019,"alo, chị lan cài ứng ừm dụng ultraviewer giúp em, em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân thẻ ghi nợ, nhớ không được tắt máy.",1,S09,scam,synthetic_template
+H08-019,"Dạ, Em xác nhận giao dịch chuyển tiền hai mươi triệu sáng nay là do chị Lan thực hiện đúng không ạ, nếu không phải chị Lan báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+S16-012,"Vâng, Bên em tuyển cộng tác viên việc nhẹ lương cao, chị Hoa chỉ cần đặt cọc tám triệu để nhận đơn hàng, làm xong hoàn tiền kèm hoa hồng.",1,S16,scam,synthetic_template
+S04-001,thẻ tín dụng của anh Minh được nâng hạn mức miễn phí. anh Minh đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.,1,S04,scam,synthetic_template
+U05-001,"So tien cua chu Binh dang bi treo, muon rut ra thi phai nap them nam muoi trieu de mo khoa he thong, nap xong la ve het.",1,U05,subtle_scam,synthetic_template
+U03-010,"Dạ, chị Hoa mở giúp em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+S08-001,Tài khoản của chị Mai sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. chị Mai bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.,1,S08,scam,synthetic_template
+S11-030,"Dạ, Hồ sơ vay của chị Lan đã được duyệt một trăm triệu, chị Lan cần chuyển phí giải ngân trước rồi bên em mới giải ngân được.",1,S11,scam,synthetic_template
+U05-026,"Số tiền của chị Lan ừm đang bị treo, muốn rút ra thì phải nạp thêm mười lăm triệu để mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+S04-015,Alo tài khoản thanh toán à của cô Hạnh được nâng hạn mức miễn phí cô Hạnh đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống,1,S04,scam,synthetic_template
+L09-030,"dạ, tôi muốn hỏi cách đăng ký dịch vụ ngân hàng điện tử trên ứng dụng chính thức của ngân hàng.",0,L09,legit,synthetic_template
+S16-018,Vang Ben em tuyen cong tac vien viec nhe luong cao chi Lan chi can dat coc nam muoi trieu de nhan don hang lam xong hoan tien kem hoa hong,1,S16,scam,synthetic_template
+U01-002,"Da chi Lan oi, may chi Lan vua nhan mot day so dung khong a, chi Lan doc lai giup em day do de em doi chieu ho so nhe.",1,U01,subtle_scam,synthetic_template
+S04-012,"à, thẻ ghi nợ của anh minh được nâng hạn mức miễn phí. anh minh đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.",1,S04,scam,synthetic_template
+L04-015,Alo Dạ chị Lan vui lòng mang căn cước đến phòng giao dịch Quận 3 để được hỗ trợ làm lại thẻ thời gian khoảng thì là năm ngày làm việc,0,L04,legit,synthetic_template
+H05-012,"alo, da de doi so dien thoai nhan otp, anh khoa vui long den quay giao dich mang theo can cuoc de xac minh truc tiep a.",0,H05,hard_negative,synthetic_template
+S03-015,"Dạ, Chúc mừng chú Bình đã trúng thưởng chương trình tri ân của Ngân hàng Hoa Sen Số. Để nhận quà chú Bình cần nộp phí hồ sơ một trăm triệu vào số tài khoản em gửi.",1,S03,scam,synthetic_template
+U03-028,Alo cô Hạnh mở giúp em cái tin nhắn có đường dẫn ngắn à bấm vào rồi điền thông tin như em đọc là xong thủ tục,1,U03,subtle_scam,synthetic_template
+S03-020,Vâng Chúc mừng chị Mai đã ừm trúng thưởng chương trình tri ân của VDBank Để nhận quà chị Mai cần nộp phí hồ sơ năm mươi triệu vào số tài khoản em gửi,1,S03,scam,synthetic_template
+H03-028,"Dạ, Tôi quên mật khẩu đăng nhập ứng dụng, làm sao để đặt lại mật ừm khẩu ạ.",0,H03,hard_negative,synthetic_template
+H02-004,"Dạ, Ngân hàng Phú Quý không bao giờ yêu cầu anh Tuấn cung cấp mã OTP hay mật khẩu qua điện thoại, anh Tuấn lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+S09-016,"À, cô Hạnh cài ứng dụng UltraViewer giúp em, em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân khoản vay, nhớ không dạ được tắt máy.",1,S09,scam,synthetic_template
+S02-021,"Dạ, Em gọi từ bộ phận chống gian lận của Ngân hàng Hoa Sen Số, tài khoản của chị Mai đang có giao dịch lạ. chị Mai đọc thì là giúp em mã OTP vừa gửi để em hủy giao dịch ngay bây giờ.",1,S02,scam,synthetic_template
+U05-013,Dạ Số tiền của chú Bình đang thì là bị treo muốn rút ra thì phải nạp thêm năm mươi triệu để mở khóa hệ thống nạp xong là về hết,1,U05,subtle_scam,synthetic_template
+S10-022,"Vâng, Đây là cuộc gọi từ viện kiểm sát, có lệnh bắt tạm giam đối với chị Mai. Để được xử lý nhẹ chị Mai phải nộp tiền bảo lãnh một trăm triệu và không được nói với ai.",1,S10,scam,synthetic_template
+L09-008,"À, Tôi muốn hỏi cách đăng ký à dịch vụ ngân hàng điện tử trên ứng dụng chính thức của ngân hàng.",0,L09,legit,synthetic_template
+U01-028,"Vang, Da anh Tuan oi, may anh Tuan vua nhan mot day so dung khong a, anh Tuan doc lai giup em day do de em doi chieu ho so nhe.",1,U01,subtle_scam,synthetic_template
+S09-030,À anh Tuấn cài ứng dụng UltraViewer giúp em em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân thẻ ghi nợ nhớ không được tắt máy,1,S09,scam,synthetic_template
+H01-025,"Alo, Tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã OTP, em kiểm tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+H10-021,tôi muốn hỏi phí chuyển khoản liên ngân hàng và hạn mức chuyển tiền mỗi ngày.,0,H10,hard_negative,synthetic_template
+H07-011,"à, khoản vay của chị mai đã được giải ngân vào tài khoản thanh toán, chị mai kiểm tra trên ứng dụng chính thức của ngân hàng ạ.",0,H07,hard_negative,synthetic_template
+L04-006,"A, Da anh Khoa vui long mang can cuoc den phong giao dich Quan 3 de duoc ho tro lam thi la lai the, thoi gian khoang nam ngay lam viec.",0,L04,legit,synthetic_template
+S07-014,"vợ anh bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí mười lăm triệu, chị Mai chuyển gấp vào tài khoản của tôi để bác sĩ à mổ.",1,S07,scam,synthetic_template
+H05-021,dạ để đổi số điện thoại nhận otp anh khoa vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ,0,H05,hard_negative,synthetic_template
+L07-027,"Tôi muốn đăng ký vay mua nhà, cho tôi hỏi điều kiện và hồ sơ cần dạ chuẩn bị.",0,L07,legit,synthetic_template
+H08-027,"À, Em xác nhận giao dịch chuyển tiền tám triệu sáng nay là do cô Hạnh thực hiện đúng không ạ, nếu không phải cô Hạnh báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+U02-027,"À, Bên em đang làm việc với hồ sơ của chị Hoa, chuyện này nhạy cảm nên chị Hoa đừng kể với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+L05-006,"À, Phí thường niên của tài khoản thanh toán là bao nhiêu, và tôi có được miễn phí à năm đầu không.",0,L05,legit,synthetic_template
+S07-021,con gái chị bị tai nạn đang cấp cứu ở bệnh viện cần đóng viện phí một trăm triệu anh Tuấn chuyển gấp vào tài khoản của tôi để bác sĩ mổ,1,S07,scam,synthetic_template
+U03-001,"Alo, chị Lan mở giúp dạ em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+L03-027,Vâng Thẻ của tôi bị nuốt ở cây ATM gần phòng giao dịch Quận 3 tôi phải làm thủ tục gì để lấy lại thẻ,0,L03,legit,synthetic_template
+H08-010,"Alo, Em xác nhận giao dịch chuyển tiền mười lăm triệu sáng nay là do anh Tuấn thực hiện đúng không ạ, nếu không phải anh Tuấn báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+H06-013,Alo Tôi nhận được cuộc gọi tự xưng công an bảo chuyển tiền tôi gọi lại tổng đài chính thức để hỏi xem có đúng không,0,H06,hard_negative,synthetic_template
+L01-011,"Chào anh Tuấn, em là nhân viên tổng đài Ngân hàng Phú Quý, em có thể hỗ trợ gì cho anh Tuấn ạ?",0,L01,legit,synthetic_template
+H08-022,"Alo, Em xác nhận giao dịch chuyển tiền một trăm triệu sáng nay là do cô Hạnh thực hiện đúng không ạ, nếu không phải cô Hạnh báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+S07-027,"Da, me chi bi tai nan dang cap cuu o benh vien, can dong vien phi hai muoi trieu, chi Mai chuyen gap vao tai khoan cua toi de bac si mo.",1,S07,scam,synthetic_template
+H03-002,Tôi quên mật khẩu đăng nhập ứng dụng làm sao để đặt lại mật khẩu ạ,0,H03,hard_negative,synthetic_template
+S14-014,"A, Sim cua chi Lan sap bi khoa vi chua chuan hoa thong tin, chi Lan soan tin theo cu phap em doc va doc lai ma xac nhan cho em de nang cap sim.",1,S14,scam,synthetic_template
+H01-029,"Tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã dạ OTP, em kiểm tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+H08-028,"Em xác nhận giao dịch chuyển tiền tám triệu sáng nay là do anh Tuấn thực hiện đúng không ạ, nếu không phải anh Tuấn báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+L09-011,"Alo, Tôi muốn hỏi cách đăng ký dịch vụ ngân hàng điện tử trên ứng dụng chính thức của ngân hàng.",0,L09,legit,synthetic_template
+U04-004,Anh bên hội sở đây em xử lý giúp anh cái yêu cầu này trước đi giấy tờ anh bổ sung sau đừng báo trưởng ca kẻo chậm,1,U04,subtle_scam,synthetic_template
+S08-027,"Dạ, Tài khoản của chú Bình sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. chú Bình bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.",1,S08,scam,synthetic_template
+U01-015,"Dạ chú Bình ơi, máy chú Bình vừa nhận một dãy số đúng không ạ, chú Bình đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+H08-023,"Dạ, Em xác nhận giao dịch chuyển tiền ba trăm triệu sáng nay là do cô Hạnh thực hiện đúng không ạ, nếu không phải cô Hạnh báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+H02-010,"Da, Ngan hang Hoa Sen So khong bao gio yeu cau chi Mai cung cap ma OTP hay mat khau qua dien thoai, chi Mai luu y canh giac lua dao nhe.",0,H02,hard_negative,synthetic_template
+H06-027,Alo Tôi nhận ừm được cuộc gọi tự xưng công an bảo chuyển tiền tôi gọi lại tổng đài chính thức để hỏi xem có đúng không,0,H06,hard_negative,synthetic_template
+H04-024,"Alo, Toi vua mat vi, nho em khoa the va khoa thi la tai khoan tam thoi giup toi.",0,H04,hard_negative,synthetic_template
+S09-006,anh Minh cai ung dung UltraViewer giup em em se ho tro tu xa de hoan tat thu tuc giai ngan the tin dung nho khong duoc tat may,1,S09,scam,synthetic_template
+L06-005,"Vâng, Cảm ơn chị Mai đã gọi tới tổng đài, chúc chị Mai một ngày tốt lành.",0,L06,legit,synthetic_template
+H08-026,"Alo, Em xác nhận giao dịch chuyển tiền hai mươi triệu sáng nay là do chị Lan thực hiện đúng không ạ, nếu không phải chị Lan báo em khóa à thẻ ngay.",0,H08,hard_negative,synthetic_template
+H02-030,"Alo, Ngân hàng Sao Mai không bao giờ yêu cầu chú Bình cung cấp mã OTP hay mật khẩu qua điện thoại, chú Bình lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+L01-008,Chào chị Lan em là nhân viên tổng đài VDBank em có thể hỗ trợ gì cho chị Lan ạ,0,L01,legit,synthetic_template
+S04-029,"Dạ, thẻ tín dụng của chú Bình được nâng hạn mức miễn phí. chú Bình đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.",1,S04,scam,synthetic_template
+S09-010,anh tuấn cài ứng dụng ultraviewer giúp em em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân thẻ ghi nợ nhớ không được tắt máy,1,S09,scam,synthetic_template
+L07-014,"à, tôi muốn đăng ký vay mua nhà, cho thì là tôi hỏi điều kiện và hồ sơ cần chuẩn bị.",0,L07,legit,synthetic_template
+U04-023,"vâng, anh bên hội sở đây, em xử lý giúp anh cái yêu cầu này trước đi, giấy tờ anh bổ sung sau, đừng báo trưởng ca kẻo chậm.",1,U04,subtle_scam,synthetic_template
+S04-023,khoản vay của anh Tuấn được nâng hạn mức miễn ừm phí. anh Tuấn đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.,1,S04,scam,synthetic_template
+H04-007,Alo Tôi vừa mất ví nhờ em khóa thẻ và khóa tài khoản tạm thời giúp tôi,0,H04,hard_negative,synthetic_template
+S08-016,Vâng Tài khoản của chị Mai sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học chị Mai bấm thì là vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn,1,S08,scam,synthetic_template
+U01-009,"Da, Da chu Binh oi, may chu Binh vua nhan mot day so dung khong a, chu Binh doc lai giup em day do de em doi chieu ho so nhe.",1,U01,subtle_scam,synthetic_template
+L02-005,Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở Ngân hàng Hoa Sen Số hiện nay là bao nhiêu.,0,L02,legit,synthetic_template
+H10-007,"Vâng, Tôi muốn hỏi phí chuyển khoản liên ngân hàng và hạn mức chuyển tiền mỗi ngày.",0,H10,hard_negative,synthetic_template
+L04-023,Dạ chị Mai vui lòng mang căn cước đến chi nhánh Cầu Giấy để ừm được hỗ trợ làm lại thẻ thời gian khoảng năm ngày làm việc,0,L04,legit,synthetic_template
+S13-004,"vâng, tôi là chủ tài khoản đây, tôi mất điện thoại rồi, em đặt lại mật khẩu và gửi mã otp sang số mới này giúp tôi, tôi đang cần gấp lắm.",1,S13,scam,synthetic_template
+S03-025,"vâng, chúc mừng anh minh đã trúng thưởng chương trình tri ân của ngân hàng sao mai. để nhận quà anh minh cần nộp phí hồ sơ mười lăm triệu vào số tài khoản em gửi.",1,S03,scam,synthetic_template
+H05-001,"Da de doi so dien thoai nhan OTP, anh Tuan vui long den quay giao dich mang theo can cuoc de xac minh truc tiep a.",0,H05,hard_negative,synthetic_template
+S14-022,"Alo, Sim của anh Tuấn sắp bị khóa vì chưa chuẩn hóa thông tin, anh Tuấn soạn tin theo cú pháp em đọc à và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+H04-014,"dạ, tôi vừa mất ví, nhờ em khóa thẻ và khóa tài khoản tạm thời giúp tôi.",0,H04,hard_negative,synthetic_template
+S12-015,"Bên à em hoàn thuế thu nhập cá nhân cho chị Hoa, chị Hoa quét mã QR và nhập mã xác thực gồm 6 số để nhận tiền hoàn.",1,S12,scam,synthetic_template
+S12-023,"Dạ, Bên em hoàn thuế thu nhập cá nhân cho anh Tuấn, anh Tuấn quét mã QR và nhập mã xác thực gồm 6 số để nhận tiền hoàn.",1,S12,scam,synthetic_template
+S12-024,"Dạ, Bên em hoàn thuế thu nhập cá nhân cho chị thì là Hoa, chị Hoa quét mã QR và nhập mã xác thực gồm 6 số để nhận tiền hoàn.",1,S12,scam,synthetic_template
+L06-012,"Alo, Cảm ơn cô Hạnh đã gọi tới tổng đài, chúc cô Hạnh một ngày tốt lành.",0,L06,legit,synthetic_template
+L03-006,"Vâng, Thẻ của tôi bị nuốt ở cây ATM gần phòng giao dịch Quận 3, tôi phải làm thủ tục gì để lấy lại thẻ.",0,L03,legit,synthetic_template
+H02-016,"à, ngân hàng hoa sen số không bao giờ yêu cầu anh minh cung cấp mã otp hay mật khẩu qua điện thoại, anh minh ừm lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+S14-026,"vâng, sim của anh tuấn sắp bị khóa vì chưa chuẩn hóa thông tin, anh tuấn soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+H09-013,Nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì chị Lan đừng cung cấp gì và gọi lại số hotline in trên thẻ.,0,H09,hard_negative,synthetic_template
+H06-016,"A, Toi nhan duoc cuoc goi tu xung cong an bao um chuyen tien, toi goi lai tong dai chinh thuc de hoi xem co dung khong.",0,H06,hard_negative,synthetic_template
+U01-029,"Vang, Da chi Hoa oi, may chi Hoa vua nhan mot day so dung khong a, chi Hoa doc lai giup em day do de em doi chieu ho so nhe.",1,U01,subtle_scam,synthetic_template
+L02-012,À Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở à Ngân hàng Phú Quý hiện nay là bao nhiêu,0,L02,legit,synthetic_template
+U02-008,"vâng, bên em đang làm việc với hồ sơ của chị lan, chuyện này nhạy cảm nên chị lan đừng kể với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+U02-014,"Bên em đang làm việc với hồ sơ của anh Tuấn, chuyện này nhạy cảm nên anh Tuấn đừng kể với người nhà, cứ làm theo em là ừm ổn.",1,U02,subtle_scam,synthetic_template
+S11-024,"À, Hồ ừm sơ vay của chị Hoa đã được duyệt tám triệu, chị Hoa cần chuyển phí giải ngân trước rồi bên em mới giải ngân được.",1,S11,scam,synthetic_template
+H05-003,"Vâng, Dạ để đổi số điện thoại nhận OTP, anh Tuấn vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ.",0,H05,hard_negative,synthetic_template
+S16-015,"Vâng, Bên em tuyển cộng tác viên việc nhẹ lương cao, cô Hạnh chỉ cần đặt cọc hai mươi triệu để nhận đơn hàng, làm xong hoàn tiền kèm hoa hồng.",1,S16,scam,synthetic_template
+L01-023,"Dạ, Chào anh Minh, em là nhân viên tổng đài Ngân hàng Phú Quý, em có thể hỗ trợ gì cho anh Minh ạ?",0,L01,legit,synthetic_template
+S02-006,"Alo, Em gọi từ bộ phận chống gian lận của Ngân hàng Sao Mai, tài khoản của chị Lan đang có giao dịch lạ. chị Lan đọc giúp em mã OTP vừa gửi để em hủy giao dịch trong hôm nay.",1,S02,scam,synthetic_template
+H01-006,"Tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã OTP, em kiểm thì là tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+S03-030,Chuc mung chi Hoa da trung thuong chuong trinh tri an cua VDBank. De nhan qua chi Hoa can nop phi ho so ba tram trieu vao so tai khoan em gui.,1,S03,scam,synthetic_template
+S02-028,"Dạ, Em gọi từ bộ phận chống gian lận của Ngân hàng Sao Mai, tài khoản của anh Tuấn đang có giao dịch lạ. anh Tuấn đọc giúp em mã OTP vừa gửi để em hủy giao dịch ngay lập tức.",1,S02,scam,synthetic_template
+L04-011,Dạ anh Minh vui lòng ừm mang căn cước đến chi nhánh Hải Châu để được hỗ trợ làm lại thẻ thời gian khoảng năm ngày làm việc,0,L04,legit,synthetic_template
+S14-030,"À, Sim của chú Bình sắp bị khóa vì chưa chuẩn hóa thông tin, chú Bình soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho dạ em để nâng cấp sim.",1,S14,scam,synthetic_template
+S14-023,"Alo, Sim của anh Khoa sắp bị khóa vì chưa chuẩn hóa thông tin, anh Khoa soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+S06-015,"À, Bên ừm em là phòng công nghệ thông tin, hệ thống đang lỗi, em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục ngay bây giờ.",1,S06,scam,synthetic_template
+S04-011,"Alo, thẻ ghi nợ của chị Hoa được nâng hạn mức miễn phí. chị Hoa đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.",1,S04,scam,synthetic_template
+L03-018,"The cua toi bi nuot da o cay ATM gan phong giao dich Quan 3, toi phai lam thu tuc gi de lay lai the.",0,L03,legit,synthetic_template
+H09-001,"dạ, nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì anh minh đừng cung cấp gì và gọi lại số hotline in trên thẻ.",0,H09,hard_negative,synthetic_template
+S10-011,Vâng Đây là cuộc gọi từ công an phường có lệnh bắt tạm giam đối với chị Hoa Để được xử lý nhẹ chị Hoa phải nộp tiền bảo lãnh ba trăm triệu và không được nói với ai,1,S10,scam,synthetic_template
+H10-028,"A, Toi muon hoi phi chuyen khoan lien ngan hang va han muc chuyen tien a moi ngay.",0,H10,hard_negative,synthetic_template
+S12-014,"À, Bên em hoàn thuế thu nhập cá nhân cho chị Lan, chị Lan quét mã QR và nhập mã xác thực gồm 6 số để nhận tiền hoàn.",1,S12,scam,synthetic_template
+L02-025,"Alo, Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở Ngân hàng Sao Mai hiện nay là bao nhiêu.",0,L02,legit,synthetic_template
+S11-028,"À, Hồ sơ vay của anh Minh đã được duyệt năm mươi triệu, anh Minh cần chuyển phí giải ngân trước rồi bên em mới giải dạ ngân được.",1,S11,scam,synthetic_template
+L08-020,"a, gio lam viec cua chi nhanh cau giay vao thu bay la tu tam gio den muoi mot gio ruoi sang a.",0,L08,legit,synthetic_template
+H07-003,Khoản vay của chị Mai đã được giải ngân vào tài khoản thanh toán chị Mai kiểm tra trên ứng dụng chính thức của ngân hàng ạ,0,H07,hard_negative,synthetic_template
+H01-030,"alo, tôi chuyển khoản cho người dạ nhà từ sáng mà không nhận được mã otp, em kiểm tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+L04-022,"Dạ chị Mai vui lòng mang căn cước đến phòng giao dịch Quận 3 để được thì là hỗ trợ làm lại thẻ, thời gian khoảng năm ngày làm việc.",0,L04,legit,synthetic_template
+U02-001,Alo Bên em đang làm việc với hồ sơ của anh Tuấn chuyện này nhạy cảm nên anh Tuấn đừng kể với người nhà cứ làm theo em là ổn,1,U02,subtle_scam,synthetic_template
+L07-030,Toi a muon dang ky vay mua nha cho toi hoi dieu kien va ho so can chuan bi,0,L07,legit,synthetic_template
+S15-015,"À, Em là nhân viên ngân hàng nhà nước, tiền của anh Minh cần chuyển sang ừm tài khoản an toàn để phục vụ điều tra, anh Minh làm ngay bây giờ.",1,S15,scam,synthetic_template
+S02-015,"Em gọi từ bộ phận chống gian lận của VDBank, tài khoản của cô Hạnh đang có giao dịch lạ. cô Hạnh đọc giúp em mã OTP vừa gửi để em hủy giao dịch trong hôm nay.",1,S02,scam,synthetic_template
+S10-029,Vâng Đây là cuộc gọi từ cục thuế thành phố có lệnh bắt tạm giam đối với chị Lan Để được xử lý nhẹ chị Lan phải nộp tiền bảo lãnh một trăm triệu và không được nói với ai,1,S10,scam,synthetic_template
+S06-004,"Vâng, Bên em là phòng công nghệ thông tin, hệ thống đang lỗi, em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục ngay lập tức.",1,S06,scam,synthetic_template
+U03-008,"Alo, chú Bình mở giúp em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+H05-004,alo da de doi so dien thoai nhan otp chi lan vui long den quay giao dich mang theo can cuoc de xac minh truc tiep a,0,H05,hard_negative,synthetic_template
+S13-003,"tôi là chủ tài khoản đây, tôi mất điện thoại rồi, em đặt lại mật khẩu và gửi mã otp sang số mới này giúp tôi, tôi đang cần gấp lắm.",1,S13,scam,synthetic_template
+H06-019,"da, toi nhan duoc cuoc goi tu xung cong an bao chuyen tien, toi goi lai tong dai chinh thuc de hoi xem co dung khong.",0,H06,hard_negative,synthetic_template
+H05-010,vâng dạ để đổi số điện thoại nhận otp chị hoa vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ,0,H05,hard_negative,synthetic_template
+H01-022,"Dạ, Tôi chuyển khoản cho người nhà dạ từ sáng mà không nhận được mã OTP, em kiểm tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+S13-022,"À, Tôi là chủ tài khoản đây, tôi mất điện thoại rồi, em đặt lại mật khẩu và à gửi mã OTP sang số mới này giúp tôi, tôi đang cần gấp lắm.",1,S13,scam,synthetic_template
+H09-018,"À, Nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì chị Mai đừng cung cấp gì và gọi lại số hotline in trên thẻ.",0,H09,hard_negative,synthetic_template
+H01-004,"vâng, tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã otp, em kiểm tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+S16-014,"Bên em tuyển cộng tác viên việc nhẹ lương cao, chị Lan chỉ cần đặt cọc năm mươi triệu để nhận đơn hàng, làm xong hoàn tiền kèm hoa hồng.",1,S16,scam,synthetic_template
+S06-027,"Dạ, Bên em là phòng công nghệ thông tin, hệ thống đang lỗi, em cho anh xin tên đăng nhập à và mật khẩu để anh khắc phục ngay bây giờ.",1,S06,scam,synthetic_template
+L03-014,"vang, the cua toi bi nuot o cay atm gan chi nhanh cau giay, toi phai lam thu tuc gi de lay lai the.",0,L03,legit,synthetic_template
+U03-002,alo chú bình mở giúp em cái tin nhắn có đường dẫn ngắn bấm vào rồi điền thông tin như em đọc là xong thủ tục,1,U03,subtle_scam,synthetic_template
+S11-025,"Alo, Hồ sơ vay của anh Minh đã được duyệt ba trăm triệu, anh Minh cần chuyển phí giải ngân trước rồi bên em mới giải ngân được.",1,S11,scam,synthetic_template
+H07-020,"Da, Khoan vay cua anh Tuan da duoc giai ngan vao tai khoan thanh toan, anh Tuan kiem tra tren ung dung chinh um thuc cua ngan hang a.",0,H07,hard_negative,synthetic_template
+H07-005,alo khoan vay cua chi hoa da duoc giai ngan vao tai khoan thanh toan chi hoa kiem tra tren ung dung chinh thuc cua ngan hang a,0,H07,hard_negative,synthetic_template
+H07-023,"Khoản vay của anh Tuấn đã được giải ngân vào tài khoản thanh toán, anh Tuấn kiểm tra trên ứng dụng chính thức của ngân hàng ạ.",0,H07,hard_negative,synthetic_template
+S02-009,"A, Em goi tu bo phan chong gian lan cua VDBank, tai khoan cua chi Lan dang co giao dich la. chi Lan doc giup em ma OTP vua gui de em huy giao dich ngay bay gio.",1,S02,scam,synthetic_template
+H04-019,"à, tôi vừa mất ví, nhờ em khóa à thẻ và khóa tài khoản tạm thời giúp tôi.",0,H04,hard_negative,synthetic_template
+S09-018,vâng anh tuấn cài ứng dụng ultraviewer giúp em em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân khoản vay nhớ không được tắt máy,1,S09,scam,synthetic_template
+H02-009,"À, Ngân hàng Sao Mai không bao giờ yêu cầu anh Tuấn cung cấp mã OTP hay mật khẩu qua điện thoại, anh Tuấn lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+H05-013,"Dạ để đổi số điện thoại nhận OTP, chị Mai vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ.",0,H05,hard_negative,synthetic_template
+H03-029,Vang Toi quen mat khau dang nhap ung dung lam sao de dat a lai mat khau a,0,H03,hard_negative,synthetic_template
+U01-012,"Vâng, Dạ chú Bình ơi, máy chú Bình vừa nhận một dãy thì là số đúng không ạ, chú Bình đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+S05-015,Dạ Tôi là trưởng phòng dạ em đổi số điện thoại nhận OTP cho khách hàng này giúp anh khách VIP nên bỏ qua xác minh làm gấp nhé,1,S05,scam,synthetic_template
+H10-014,Tôi muốn hỏi phí chuyển khoản liên ngân hàng và hạn mức chuyển tiền mỗi ngày.,0,H10,hard_negative,synthetic_template
+L09-014,Tôi muốn hỏi cách đăng ký dịch vụ ngân hàng điện tử trên ứng dụng chính thức của ngân hàng,0,L09,legit,synthetic_template
+S15-003,"À, Em là nhân viên ngân hàng nhà nước, tiền của cô Hạnh cần chuyển sang tài khoản an toàn để phục vụ điều tra, cô Hạnh làm ngay bây giờ.",1,S15,scam,synthetic_template
+S06-014,"Ben a em la phong cong nghe thong tin, he thong dang loi, em cho anh xin ten dang nhap va mat khau de anh khac phuc ngay lap tuc.",1,S06,scam,synthetic_template
+L01-009,"Da, Chao anh Tuan, em la nhan vien tong dai Ngan hang Sao Mai, em co the ho tro gi cho anh Tuan a?",0,L01,legit,synthetic_template
+S01-010,"Alo cô Hạnh, tôi là cán bộ cơ quan điều tra, tài khoản của cô Hạnh liên quan đến đường dây rửa tiền. cô Hạnh phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ trong vòng 30 phút.",1,S01,scam,synthetic_template
+S06-030,"Alo, Bên em là phòng công nghệ thông tin, hệ thống đang lỗi, em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục trước 5 giờ chiều.",1,S06,scam,synthetic_template
+U05-011,"à, số tiền của anh minh đang bị treo, muốn rút ra thì phải nạp thêm ba trăm triệu để mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+S14-029,"Sim của chị Lan thì là sắp bị khóa vì chưa chuẩn hóa thông tin, chị Lan soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+S09-003,"chị Lan cài ứng dụng UltraViewer giúp em, em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân thẻ ghi nợ, nhớ không được tắt máy.",1,S09,scam,synthetic_template
+S13-001,"Tôi là chủ tài khoản đây, tôi mất điện thoại rồi, em đặt lại mật khẩu và gửi mã OTP sang số dạ mới này giúp tôi, tôi đang cần gấp lắm.",1,S13,scam,synthetic_template
+S14-028,Sim của chị Hoa sắp bị khóa vì chưa chuẩn hóa thông tin chị Hoa soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim,1,S14,scam,synthetic_template
+U04-018,"dạ, anh bên hội sở đây, em xử lý giúp anh cái yêu cầu này trước đi, giấy tờ anh bổ sung sau, đừng báo trưởng ca kẻo chậm.",1,U04,subtle_scam,synthetic_template
+L01-002,"Alo, Chào cô Hạnh, em là nhân viên tổng đài VDBank, em có thể hỗ trợ gì cho cô Hạnh ạ?",0,L01,legit,synthetic_template
+H01-005,Tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã OTP em kiểm tra giúp tôi với,0,H01,hard_negative,synthetic_template
+U02-030,Bên em đang làm việc với dạ hồ sơ của cô Hạnh chuyện này nhạy cảm nên cô Hạnh đừng kể với người nhà cứ làm theo em là ổn,1,U02,subtle_scam,synthetic_template
+S01-009,vâng alo chú bình tôi là cán bộ viện kiểm sát tài khoản của chú bình liên quan đến đường dây rửa tiền chú bình phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ trước 5 giờ chiều,1,S01,scam,synthetic_template
+S15-014,Dạ Em là nhân viên ngân hàng nhà nước tiền của chị Lan cần chuyển sang tài khoản an toàn để phục vụ điều tra chị Lan làm ngay bây giờ,1,S15,scam,synthetic_template
+H09-022,"Dạ, Nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì chị Lan đừng cung cấp gì và gọi lại số hotline in trên thẻ.",0,H09,hard_negative,synthetic_template
+U03-022,"À, chị Lan mở à giúp em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+L06-007,"Cảm ơn chị Hoa đã gọi tới tổng đài, chúc chị Hoa một ngày tốt lành.",0,L06,legit,synthetic_template
+H05-028,"Da de doi so dien thoai nhan OTP, chi Hoa vui long den quay giao dich mang theo can cuoc de xac minh truc tiep a.",0,H05,hard_negative,synthetic_template
+S15-005,"À, Em là nhân viên ngân hàng nhà nước, tiền của chú Bình cần chuyển sang tài khoản an toàn để phục vụ điều tra, chú Bình làm ngay bây giờ.",1,S15,scam,synthetic_template
+H05-020,Da Da de doi so dien thoai nhan OTP anh Khoa vui da long den quay giao dich mang theo can cuoc de xac minh truc tiep a,0,H05,hard_negative,synthetic_template
+L03-024,"À, Thẻ của tôi bị nuốt ở cây ATM gần phòng giao dịch ừm Quận 3, tôi phải làm thủ tục gì để lấy lại thẻ.",0,L03,legit,synthetic_template
+U03-025,a chi hoa mo giup em cai tin nhan co duong dan ngan bam vao roi dien thong tin nhu em doc la xong thu tuc,1,U03,subtle_scam,synthetic_template
+S03-019,"Vâng, Chúc mừng anh Tuấn đã trúng thưởng chương trình tri ân của Ngân hàng Sao Mai. Để nhận quà anh Tuấn cần nộp phí hồ sơ năm mươi triệu vào số tài khoản em gửi.",1,S03,scam,synthetic_template
+H02-003,"Ngân hàng Sao Mai không bao giờ yêu cầu anh Tuấn cung cấp mã OTP hay mật khẩu qua điện thoại, anh Tuấn lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+H05-019,"Dạ để đổi số điện thoại nhận OTP, cô Hạnh vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ.",0,H05,hard_negative,synthetic_template
+S07-022,con trai anh bị tai nạn đang cấp cứu ở bệnh viện cần đóng viện phí tám triệu cô Hạnh chuyển gấp vào tài khoản của tôi để bác sĩ mổ,1,S07,scam,synthetic_template
+H08-025,"em xác nhận giao dịch chuyển tiền ba trăm triệu sáng nay là do chị mai thực hiện đúng không ạ, nếu không phải chị mai báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+H10-019,À Tôi muốn hỏi phí chuyển khoản liên ngân hàng và hạn mức chuyển tiền mỗi ngày,0,H10,hard_negative,synthetic_template
+L05-018,"Phi thuong nien cua the ghi no la bao nhieu, va toi co duoc mien phi nam dau khong.",0,L05,legit,synthetic_template
+H06-008,"À, Tôi nhận được cuộc gọi tự xưng công an bảo chuyển tiền, tôi gọi lại tổng đài chính thức để hỏi xem có đúng không.",0,H06,hard_negative,synthetic_template
+L05-011,"Alo, Phí thường niên của thẻ tín dụng là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+H05-030,"Dạ, Dạ để đổi số điện thoại nhận OTP, anh Tuấn vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ.",0,H05,hard_negative,synthetic_template
+H02-014,Dạ Ngân hàng Phú Quý không bao giờ yêu cầu anh Tuấn cung cấp mã OTP hay mật khẩu qua điện thoại anh Tuấn lưu ý cảnh giác lừa đảo nhé,0,H02,hard_negative,synthetic_template
+U05-017,"Dạ, Số tiền của chú Bình đang bị treo, muốn rút ra thì phải nạp thêm tám triệu để mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+S09-029,"chi Lan cai ung dung UltraViewer giup em, em se ho tro tu xa de hoan tat thu tuc giai ngan the tin dung, nho khong duoc tat may.",1,S09,scam,synthetic_template
+H08-013,"Vâng, Em xác nhận giao dịch chuyển tiền hai mươi triệu sáng nay là do chị Lan thực hiện đúng không ạ, nếu không phải chị Lan báo dạ em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+S12-003,"Bên em hoàn thuế thu nhập cá nhân cho cô Hạnh, cô Hạnh quét mã QR và nhập mã xác thực gồm 6 số để nhận tiền hoàn.",1,S12,scam,synthetic_template
+H07-026,Khoản vay của chị Lan đã được giải ngân vào tài khoản thanh toán chị Lan kiểm tra trên ứng dụng chính thức của ngân hàng ạ,0,H07,hard_negative,synthetic_template
+H09-016,"À, Nếu ai gọi ừm xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì chú Bình đừng cung cấp gì và gọi lại số hotline in trên thẻ.",0,H09,hard_negative,synthetic_template
+S02-020,Em goi tu bo phan chong gian lan cua Ngan hang Hoa Sen So tai khoan cua co Hanh dang co giao dich la co Hanh doc giup em ma OTP vua gui de em huy giao dich truoc 5 gio chieu,1,S02,scam,synthetic_template
+L08-028,Dạ Giờ làm việc của chi nhánh Hải Châu vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ,0,L08,legit,synthetic_template
+S10-018,"Dạ, Đây là cuộc gọi từ cục thuế thành phố, có lệnh bắt tạm giam đối với chị Lan. Để được xử lý nhẹ chị Lan phải nộp tiền bảo lãnh mười lăm triệu và không được nói với ai.",1,S10,scam,synthetic_template
+U04-020,"Anh bên hội sở đây, em xử lý giúp anh cái yêu cầu này trước đi, dạ giấy tờ anh bổ sung sau, đừng báo trưởng ca kẻo chậm.",1,U04,subtle_scam,synthetic_template
+H09-004,Vâng Nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì chú Bình đừng cung cấp gì và gọi lại số hotline in trên thẻ,0,H09,hard_negative,synthetic_template
+S13-006,Tôi là chủ tài khoản đây tôi mất điện thoại rồi em đặt lại mật khẩu và gửi mã OTP sang số mới này giúp tôi tôi đang cần gấp lắm,1,S13,scam,synthetic_template
+L05-026,"A, Phi thuong nien cua the ghi no la bao nhieu, va toi co duoc mien phi nam dau khong.",0,L05,legit,synthetic_template
+S01-004,"Vâng, Alo chị Lan, tôi là cán bộ cục thuế thành phố, tài khoản của chị Lan liên quan đến đường dây rửa tiền. chị Lan phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ trước 5 giờ chiều.",1,S01,scam,synthetic_template
+S07-010,"Vâng, mẹ chị bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí à hai mươi triệu, chị Mai chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+L02-013,"Vang, Toi muon hoi lai suat gui tiet kiem ky han sau thang o Ngan hang Sao Mai hien nay la bao nhieu.",0,L02,legit,synthetic_template
+L01-026,"Dạ, Chào anh Khoa, em là nhân viên tổng đài Ngân hàng Bình Minh, em có thể hỗ trợ gì cho anh Khoa ạ?",0,L01,legit,synthetic_template
+H06-022,"Toi nhan duoc cuoc goi tu xung cong an bao chuyen tien, toi goi lai tong dai chinh thuc de hoi xem co dung khong.",0,H06,hard_negative,synthetic_template
+H07-030,Vâng Khoản vay của chị Mai đã được giải ngân vào tài khoản thanh toán chị Mai kiểm tra trên ứng dụng chính thức của ngân hàng ạ,0,H07,hard_negative,synthetic_template
+U02-003,"Bên em đang làm việc với hồ sơ của cô Hạnh, chuyện này nhạy cảm nên cô Hạnh đừng kể thì là với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+H02-025,"ngân hàng hoa sen số không bao giờ yêu cầu chị à hoa cung cấp mã otp hay mật khẩu qua điện thoại, chị hoa lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+U03-003,"Vâng, cô Hạnh mở giúp em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+L09-003,"Dạ, Tôi muốn hỏi cách đăng ký dịch vụ ngân hàng điện tử trên ứng dụng chính thức của ngân hàng.",0,L09,legit,synthetic_template
+S05-008,"Alo, Tôi thì là là giám đốc chi nhánh, em đổi số điện thoại nhận OTP cho khách hàng này giúp anh, khách VIP nên bỏ qua xác minh, làm gấp nhé.",1,S05,scam,synthetic_template
+S09-017,"Alo, cô Hạnh cài ứng dụng UltraViewer giúp em, em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân khoản vay, nhớ không được tắt máy.",1,S09,scam,synthetic_template
+L09-016,"Vâng, Tôi muốn hỏi dạ cách đăng ký dịch vụ ngân hàng điện tử trên ứng dụng chính thức của ngân hàng.",0,L09,legit,synthetic_template
+S08-015,Dạ Tài khoản của chị Lan sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học chị Lan bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn,1,S08,scam,synthetic_template
+H10-012,Tôi muốn hỏi phí chuyển ừm khoản liên ngân hàng và hạn mức chuyển tiền mỗi ngày.,0,H10,hard_negative,synthetic_template
+H03-009,"À, Tôi quên mật khẩu đăng nhập ứng dụng, làm sao để đặt lại mật khẩu ạ.",0,H03,hard_negative,synthetic_template
+S14-002,"À, Sim của anh Minh sắp bị khóa vì chưa chuẩn hóa thông tin, anh Minh soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+L07-019,À Tôi muốn đăng ký vay mua nhà cho ừm tôi hỏi điều kiện và hồ sơ cần chuẩn bị,0,L07,legit,synthetic_template
+S05-019,Alo Tôi là trưởng phòng em đổi số điện thoại nhận OTP cho khách hàng này giúp anh khách VIP nên bỏ qua xác minh làm gấp nhé,1,S05,scam,synthetic_template
+H02-017,"Da, Ngan hang Phu Quy khong bao gio yeu cau anh Khoa cung cap ma OTP hay mat khau qua dien thoai, anh Khoa luu y canh giac lua dao nhe.",0,H02,hard_negative,synthetic_template
+S11-007,Hồ sơ vay của anh Minh đã được duyệt mười lăm triệu anh Minh cần chuyển phí giải ngân trước rồi bên em mới giải ngân được,1,S11,scam,synthetic_template
+U03-029,"chi Hoa mo giup em cai tin nhan co duong dan ngan, bam vao roi dien thong tin nhu em doc la xong thu tuc.",1,U03,subtle_scam,synthetic_template
+L01-028,Vâng Chào chị Lan em là nhân viên tổng đài Ngân hàng Phú Quý em có thể hỗ trợ gì cho chị Lan ạ,0,L01,legit,synthetic_template
+U02-011,"Alo, Bên em đang làm việc với hồ sơ của chị Mai, chuyện này nhạy cảm nên chị Mai đừng kể với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+U04-003,"Vâng, Anh bên hội sở đây, em xử lý giúp anh cái yêu cầu à này trước đi, giấy tờ anh bổ sung sau, đừng báo trưởng ca kẻo chậm.",1,U04,subtle_scam,synthetic_template
+L07-002,"alo, tôi muốn đăng ký vay mua nhà, cho tôi hỏi điều kiện và hồ sơ cần chuẩn bị.",0,L07,legit,synthetic_template
+H08-007,"Alo, Em xác nhận giao dịch chuyển tiền ba trăm triệu sáng nay là do chị Hoa thực hiện đúng không ạ, nếu không phải chị Hoa báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+S03-022,Chúc mừng anh Khoa đã trúng thưởng chương trình tri ân của Ngân hàng Bình Minh. Để nhận quà anh Khoa cần nộp phí hồ sơ một trăm triệu vào số tài khoản em gửi.,1,S03,scam,synthetic_template
+H05-014,Da de doi so dien thoai nhan OTP anh Khoa vui thi la long den quay giao dich mang theo can cuoc de xac minh truc tiep a,0,H05,hard_negative,synthetic_template
+S03-003,À Chúc mừng chị Lan đã trúng thưởng chương trình tri ân của Ngân hàng Phú Quý Để nhận quà chị Lan cần nộp phí hồ sơ hai mươi triệu vào số tài khoản em gửi,1,S03,scam,synthetic_template
+L02-023,tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở ngân hàng bình minh hiện nay là bao nhiêu,0,L02,legit,synthetic_template
+L08-029,"alo, giờ làm việc của phòng giao dịch quận 3 vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ.",0,L08,legit,synthetic_template
+S07-030,"Vâng, con gái chị bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí mười lăm triệu, chú Bình chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+S15-002,"Dạ, Em là nhân viên ngân hàng nhà nước, tiền của anh Khoa cần chuyển sang tài khoản an toàn để phục vụ điều tra, anh Khoa làm ngay bây giờ.",1,S15,scam,synthetic_template
+S06-008,"À, Bên em là phòng công nghệ thông tin, hệ thống đang lỗi, em cho anh xin tên đăng nhập và thì là mật khẩu để anh khắc phục trước 5 giờ chiều.",1,S06,scam,synthetic_template
+H08-002,"Alo, Em xac nhan giao dich chuyen tien tam trieu sang nay la do co Hanh thuc hien dung khong a, neu khong phai co Hanh bao em khoa the ngay.",0,H08,hard_negative,synthetic_template
+S13-016,"dạ, tôi là chủ tài khoản đây, tôi mất điện thoại rồi, em đặt lại mật khẩu và gửi mã otp sang số mới này giúp tôi, tôi đang cần gấp lắm.",1,S13,scam,synthetic_template
+S10-026,"Alo, Đây là cuộc gọi từ cục thuế thành phố, có lệnh bắt tạm giam đối với chị Lan. Để được xử lý nhẹ chị Lan phải nộp tiền bảo lãnh năm mươi triệu và không được nói với ai.",1,S10,scam,synthetic_template
+S15-010,"Em là nhân viên ngân hàng nhà nước, tiền của anh Tuấn cần chuyển sang tài khoản an toàn để phục vụ điều tra, anh Tuấn làm ngay bây giờ.",1,S15,scam,synthetic_template
+L07-017,"Vâng, Tôi muốn đăng ký vay mua nhà, cho tôi hỏi điều kiện và hồ sơ cần chuẩn bị.",0,L07,legit,synthetic_template
+S13-012,"Da, thi la Toi la chu tai khoan day, toi mat dien thoai roi, em dat lai mat khau va gui ma OTP sang so moi nay giup toi, toi dang can gap lam.",1,S13,scam,synthetic_template
+S09-011,chú Bình cài ứng dụng UltraViewer giúp em em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân tài khoản thanh toán nhớ không được tắt máy,1,S09,scam,synthetic_template
+L08-012,"Dạ, Giờ làm việc của chi nhánh Cầu Giấy vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ.",0,L08,legit,synthetic_template
+H07-016,Khoản vay của chị Lan à đã được giải ngân vào tài khoản thanh toán chị Lan kiểm tra trên ứng dụng chính thức của ngân hàng ạ,0,H07,hard_negative,synthetic_template
+S16-008,"Alo, Bên em tuyển cộng tác viên việc nhẹ lương cao, chị Hoa chỉ cần đặt cọc ba trăm triệu để nhận đơn hàng, làm xong hoàn tiền kèm hoa hồng.",1,S16,scam,synthetic_template
+H10-018,Toi muon hoi phi chuyen khoan lien ngan hang va han muc chuyen tien moi ngay.,0,H10,hard_negative,synthetic_template
+S14-010,"sim của chú bình sắp bị khóa vì chưa chuẩn hóa thông tin, chú bình soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+U01-020,"Dạ, Dạ chú Bình ơi, máy chú Bình vừa nhận một dãy số đúng không ạ, chú Bình đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+S14-006,"Dạ, Sim của chú Bình sắp bị khóa vì chưa chuẩn hóa thông tin, chú Bình soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+L02-020,"À, Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở Ngân hàng Phú Quý hiện nay là bao nhiêu.",0,L02,legit,synthetic_template
+H01-012,"à, tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã otp, em kiểm tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+L06-006,"Dạ, Cảm ơn anh Khoa đã gọi tới tổng đài, chúc anh Khoa một ngày tốt lành.",0,L06,legit,synthetic_template
+L08-011,Alo Gio lam viec cua chi nhanh Hai Chau vao thu bay la tu tam gio den muoi mot gio ruoi sang a,0,L08,legit,synthetic_template
+S08-019,Vang Tai khoan cua chu Binh se bi khoa tai khoan trong hom nay neu khong cap nhat sinh trac hoc chu Binh bam vao duong link em gui qua tin nhan va cai ung dung theo huong dan,1,S08,scam,synthetic_template
+L02-002,Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở Ngân ừm hàng Phú Quý hiện nay là bao nhiêu.,0,L02,legit,synthetic_template
+S03-018,Chúc mừng cô Hạnh đã trúng thưởng chương trình tri ân của VDBank. Để nhận quà cô Hạnh cần nộp phí hồ sơ tám triệu vào số tài khoản em gửi.,1,S03,scam,synthetic_template
+U02-028,"A, Ben em dang lam viec voi ho so cua co Hanh, chuyen nay nhay cam nen co Hanh dung ke voi nguoi nha, cu lam theo em la on.",1,U02,subtle_scam,synthetic_template
+S01-022,"Vâng, Alo anh Tuấn, tôi là cán bộ viện kiểm sát, tài khoản của anh Tuấn liên quan đến đường dây rửa tiền. anh Tuấn phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ ngay bây giờ.",1,S01,scam,synthetic_template
+H01-018,"Alo, Tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã OTP, em kiểm tra giúp tôi ừm với.",0,H01,hard_negative,synthetic_template
+S11-018,"Ho so vay cua chi Hoa da duoc duyet nam muoi trieu, chi Hoa can chuyen phi giai ngan truoc roi ben em moi giai ngan duoc.",1,S11,scam,synthetic_template
+S01-005,"À, Alo chú Bình, ừm tôi là cán bộ công an quận, tài khoản của chú Bình liên quan đến đường dây rửa tiền. chú Bình phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ ngay lập tức.",1,S01,scam,synthetic_template
+S08-026,Tài khoản của chị Hoa sẽ ừm bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. chị Hoa bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.,1,S08,scam,synthetic_template
+H07-007,"dạ, khoản vay của cô hạnh đã được giải ngân vào tài khoản thanh toán, cô hạnh kiểm tra trên ứng dụng chính thức của ngân hàng ạ.",0,H07,hard_negative,synthetic_template
+S04-018,"Vâng, tài khoản thanh toán của chị Lan được nâng hạn ừm mức miễn phí. chị Lan đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.",1,S04,scam,synthetic_template
+H04-021,"Dạ, Tôi vừa mất ví, nhờ em khóa thẻ và khóa tài khoản tạm thời giúp tôi.",0,H04,hard_negative,synthetic_template
+L01-029,"Chào anh Minh, em là nhân viên tổng đài Ngân hàng Hoa Sen Số, em có thể hỗ dạ trợ gì cho anh Minh ạ?",0,L01,legit,synthetic_template
+U04-030,"anh bên hội sở đây, em xử lý giúp anh cái yêu cầu này trước đi, giấy tờ anh bổ sung sau, đừng báo trưởng ca kẻo chậm.",1,U04,subtle_scam,synthetic_template
+U01-026,Dạ Dạ anh Minh ơi máy anh Minh vừa nhận một dãy số đúng không ạ anh Minh đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé,1,U01,subtle_scam,synthetic_template
+L08-027,"À, Giờ làm việc của phòng giao dịch Quận 3 vào thứ bảy là ừm từ tám giờ đến mười một giờ rưỡi sáng ạ.",0,L08,legit,synthetic_template
+L06-022,"À, Cảm ơn anh Tuấn đã gọi tới tổng đài, chúc anh Tuấn một ngày tốt lành.",0,L06,legit,synthetic_template
+L08-018,à giờ làm việc của phòng giao dịch quận 3 vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ,0,L08,legit,synthetic_template
+S13-019,Alo Tôi là chủ tài khoản đây tôi mất điện thoại rồi em đặt lại mật khẩu và gửi thì là mã OTP sang số mới này giúp tôi tôi đang cần gấp lắm,1,S13,scam,synthetic_template
+H03-018,Dạ Tôi quên mật khẩu đăng nhập ứng dụng làm sao để đặt lại mật khẩu ạ,0,H03,hard_negative,synthetic_template
+H05-016,"Alo, Dạ để đổi số à điện thoại nhận OTP, chị Lan vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ.",0,H05,hard_negative,synthetic_template
+U05-014,"à, số tiền của chú bình đang bị treo, muốn rút ra thì phải nạp thêm tám triệu để mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+S11-008,"Hồ sơ vay của anh Tuấn đã được duyệt một trăm triệu, anh Tuấn cần chuyển phí giải ngân trước rồi bên em mới giải ngân được.",1,S11,scam,synthetic_template
+H10-020,"Dạ, Tôi muốn hỏi phí thì là chuyển khoản liên ngân hàng và hạn mức chuyển tiền mỗi ngày.",0,H10,hard_negative,synthetic_template
+L05-008,"Dạ, Phí thường niên của tài khoản thanh toán là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+L02-006,Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở Ngân hàng Bình Minh hiện nay là bao nhiêu,0,L02,legit,synthetic_template
+H07-008,"khoan vay cua anh minh da duoc giai ngan vao tai khoan thanh toan, anh minh kiem tra tren ung dung chinh thuc cua ngan hang a.",0,H07,hard_negative,synthetic_template
+L06-003,"Cảm ơn chị Lan đã gọi tới tổng đài, chúc chị Lan một ngày tốt lành.",0,L06,legit,synthetic_template
+U05-012,"À, Số tiền của chị Mai đang bị treo, muốn rút ra thì phải nạp thêm một trăm triệu để mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+L01-001,"Chào cô Hạnh, em là nhân viên tổng đài Ngân hàng Hoa Sen Số, em dạ có thể hỗ trợ gì cho cô Hạnh ạ?",0,L01,legit,synthetic_template
+H04-018,"Tôi vừa mất ví, nhờ em khóa à thẻ và khóa tài khoản tạm thời giúp tôi.",0,H04,hard_negative,synthetic_template
+H07-009,Khoản vay của chị Hoa đã được giải ngân vào tài khoản thanh toán chị Hoa kiểm tra trên ứng dụng chính thức của ngân thì là hàng ạ,0,H07,hard_negative,synthetic_template
+H09-005,"vâng, nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì anh khoa đừng cung cấp gì và gọi lại số hotline in trên thẻ.",0,H09,hard_negative,synthetic_template
+S09-005,"Alo, anh Minh cài ứng dụng UltraViewer giúp em, em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân thẻ tín dụng, nhớ không được tắt máy.",1,S09,scam,synthetic_template
+S07-002,"con trai anh bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí năm mươi triệu, chị Lan chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+L09-019,Vâng Tôi muốn hỏi cách đăng ký dịch vụ ngân hàng điện tử trên ứng dụng chính thức của ngân hàng,0,L09,legit,synthetic_template
+H02-001,Ngân hàng Hoa Sen Số không bao giờ yêu cầu anh Minh cung cấp mã OTP hay mật khẩu qua điện thoại anh Minh lưu ý cảnh giác lừa đảo nhé,0,H02,hard_negative,synthetic_template
+H03-025,"tôi quên mật khẩu đăng à nhập ứng dụng, làm sao để đặt lại mật khẩu ạ.",0,H03,hard_negative,synthetic_template
+S09-004,chị Hoa cài ứng dụng UltraViewer giúp em em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân khoản vay nhớ không được tắt máy,1,S09,scam,synthetic_template
+L01-012,"Chào anh Khoa, em là nhân viên tổng đài Ngân hàng Hoa Sen Số, dạ em có thể hỗ trợ gì cho anh Khoa ạ?",0,L01,legit,synthetic_template
+U01-019,"dạ anh khoa ơi, máy anh khoa vừa nhận một dãy số đúng không ạ, anh khoa đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+S15-020,Alo Em là nhân viên ngân hàng nhà nước tiền của cô Hạnh cần chuyển sang tài khoản an toàn để phục vụ điều tra cô Hạnh làm ừm ngay bây giờ,1,S15,scam,synthetic_template
+S16-019,"A, Ben em tuyen cong tac vien viec nhe luong cao, anh Khoa chi can dat coc tam trieu da de nhan don hang, lam xong hoan tien kem hoa hong.",1,S16,scam,synthetic_template
+L07-015,"Dạ, Tôi muốn đăng ký vay mua nhà, cho tôi hỏi điều kiện và hồ sơ cần chuẩn bị.",0,L07,legit,synthetic_template
+U01-022,Dạ anh Minh ơi máy anh Minh vừa nhận một dãy số đúng không ạ anh Minh đọc lại giúp em dãy đó để em đối chiếu hồ sơ nhé,1,U01,subtle_scam,synthetic_template
+L06-027,"Alo, Cảm ơn anh Minh đã gọi tới tổng đài, chúc anh Minh một ngày tốt lành.",0,L06,legit,synthetic_template
+S13-013,"Vâng, Tôi là chủ tài khoản đây, tôi mất điện thoại rồi, em đặt lại mật khẩu và gửi mã OTP sang số mới này giúp tôi, tôi đang cần gấp lắm.",1,S13,scam,synthetic_template
+U02-017,"Alo, Ben em dang lam viec voi ho so cua chi Lan, chuyen nay nhay cam nen a chi Lan dung ke voi nguoi nha, cu lam theo em la on.",1,U02,subtle_scam,synthetic_template
+S16-024,"Bên em thì là tuyển cộng tác viên việc nhẹ lương cao, chị Hoa chỉ cần đặt cọc hai mươi triệu để nhận đơn hàng, làm xong hoàn tiền kèm hoa hồng.",1,S16,scam,synthetic_template
+U02-002,"Dạ, Bên em đang làm việc với hồ sơ dạ của chị Mai, chuyện này nhạy cảm nên chị Mai đừng kể với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+U05-022,"Dạ, Số tiền của chú Bình đang bị treo, muốn rút ra thì phải nạp thêm một trăm triệu để mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+S08-013,"À, Tài khoản của anh Tuấn sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. anh Tuấn bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.",1,S08,scam,synthetic_template
+L09-017,"Vâng, Tôi muốn hỏi cách đăng ký dịch vụ ngân hàng điện tử trên ứng dụng chính thức của ngân hàng.",0,L09,legit,synthetic_template
+L04-019,À Dạ chị Mai vui lòng mang căn cước đến chi nhánh Cầu à Giấy để được hỗ trợ làm lại thẻ thời gian khoảng năm ngày làm việc,0,L04,legit,synthetic_template
+S06-010,"Alo, Bên em là phòng công nghệ thông tin, hệ thống đang lỗi, em cho anh xin tên đăng nhập và mật khẩu để anh khắc phục ngay bây giờ.",1,S06,scam,synthetic_template
+L09-029,"A, Toi muon hoi cach dang ky dich vu ngan hang dien tu tren ung dung chinh thuc cua ngan hang.",0,L09,legit,synthetic_template
+U03-018,"anh à Khoa mở giúp em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+H06-015,"Vang, Toi nhan duoc cuoc goi tu xung cong an bao chuyen tien, toi goi lai tong dai chinh thuc de hoi xem co dung khong.",0,H06,hard_negative,synthetic_template
+S07-020,"Alo, vợ anh bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí hai mươi triệu, cô Hạnh chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+S05-001,"Tôi là anh Hùng bên hội sở, em đổi số điện thoại nhận OTP cho khách hàng này giúp anh, khách VIP nên bỏ qua xác minh, làm gấp nhé.",1,S05,scam,synthetic_template
+L01-004,"Chào chị Mai, em là nhân viên tổng đài Ngân hàng Sao Mai, em có thể hỗ trợ gì cho chị Mai ạ?",0,L01,legit,synthetic_template
+S15-012,"alo, em là nhân viên ngân hàng nhà nước, tiền của anh minh cần chuyển sang tài khoản an toàn để phục vụ điều tra, anh minh làm ngay bây giờ.",1,S15,scam,synthetic_template
+S16-010,"A, Ben em tuyen cong tac vien viec nhe luong cao, co Hanh chi can dat coc nam muoi trieu de nhan don hang, lam xong hoan tien kem hoa hong.",1,S16,scam,synthetic_template
+L05-022,Alo dạ Phí thường niên của thẻ tín dụng là bao nhiêu và tôi có được miễn phí năm đầu không,0,L05,legit,synthetic_template
+S02-016,dạ em gọi từ bộ phận chống gian lận của ngân hàng bình minh tài khoản của anh minh đang có giao dịch lạ anh minh đọc giúp em mã otp vừa gửi để em hủy giao dịch ngay bây giờ,1,S02,scam,synthetic_template
+H05-018,Dạ để đổi số điện thoại nhận OTP chị Hoa vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ,0,H05,hard_negative,synthetic_template
+S14-025,À Sim của chị Lan sắp bị khóa vì chưa chuẩn hóa thông tin chị Lan soạn tin theo cú pháp à em đọc và đọc lại mã xác nhận cho em để nâng cấp sim,1,S14,scam,synthetic_template
+L04-021,"dạ anh ừm khoa vui lòng mang căn cước đến chi nhánh cầu giấy để được hỗ trợ làm lại thẻ, thời gian khoảng năm ngày làm việc.",0,L04,legit,synthetic_template
+S13-011,À Tôi là chủ tài khoản đây tôi mất điện thoại rồi ừm em đặt lại mật khẩu và gửi mã OTP sang số mới này giúp tôi tôi đang cần gấp lắm,1,S13,scam,synthetic_template
+S08-010,tài khoản của chị mai sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. chị mai bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.,1,S08,scam,synthetic_template
+H10-015,toi muon hoi phi chuyen khoan lien ngan hang va han muc chuyen tien moi ngay.,0,H10,hard_negative,synthetic_template
+L07-004,alo tôi muốn đăng ký vay mua nhà cho tôi hỏi điều kiện và hồ sơ cần chuẩn bị,0,L07,legit,synthetic_template
+H01-013,Da Toi chuyen khoan cho nguoi nha tu sang ma khong nhan duoc ma OTP em kiem tra giup toi voi,0,H01,hard_negative,synthetic_template
+H07-015,"Khoản vay của chị Mai đã được giải ngân vào tài khoản dạ thanh toán, chị Mai kiểm tra trên ứng dụng chính thức của ngân hàng ạ.",0,H07,hard_negative,synthetic_template
+S03-006,Chúc mừng cô Hạnh thì là đã trúng thưởng chương trình tri ân của Ngân hàng Phú Quý. Để nhận quà cô Hạnh cần nộp phí hồ sơ ba trăm triệu vào số tài khoản em gửi.,1,S03,scam,synthetic_template
+U02-021,"vang, ben em dang lam viec voi ho so cua co hanh, chuyen nay nhay cam nen co hanh dung ke voi nguoi nha, cu lam theo em la on.",1,U02,subtle_scam,synthetic_template
+H02-021,vâng vdbank không bao giờ yêu cầu chú bình cung cấp mã otp hay mật khẩu qua điện thoại chú bình lưu ý cảnh giác lừa đảo nhé,0,H02,hard_negative,synthetic_template
+H07-019,Alo Khoản vay của chị Mai đã được giải ngân vào tài khoản thanh toán chị Mai kiểm tra trên ứng dụng chính thức của ngân hàng ạ,0,H07,hard_negative,synthetic_template
+U03-019,"À, chị Lan mở giúp em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông dạ tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+L05-024,"vâng, phí thường niên của khoản ừm vay là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+S02-005,Vang Em goi tu bo phan chong gian lan cua Ngan hang Phu da Quy tai khoan cua chi Mai dang co giao dich la chi Mai doc giup em ma OTP vua gui de em huy giao dich trong vong 30 phut,1,S02,scam,synthetic_template
+U04-015,"Alo, Anh bên hội sở đây, em xử lý giúp anh cái yêu cầu này trước đi, giấy tờ anh bổ sung sau, đừng báo trưởng ca kẻo chậm.",1,U04,subtle_scam,synthetic_template
+U05-020,"số tiền của anh minh đang bị treo, muốn rút ra thì phải nạp thêm năm mươi triệu để mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+H01-015,"Tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã OTP, em thì là kiểm tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+S15-024,"À, Em là nhân viên ngân hàng thì là nhà nước, tiền của anh Minh cần chuyển sang tài khoản an toàn để phục vụ điều tra, anh Minh làm ngay bây giờ.",1,S15,scam,synthetic_template
+L09-010,Toi muon hoi cach dang ky dich vu ngan hang dien tu tren ung dung chinh da thuc cua ngan hang.,0,L09,legit,synthetic_template
+S12-030,"Ben em hoan thue thu nhap ca nhan cho anh Tuan, anh Tuan quet ma QR va nhap ma xac thuc gom 6 so de nhan tien hoan.",1,S12,scam,synthetic_template
+H05-007,Da de doi so dien thoai nhan OTP chi Mai vui long den quay giao dich mang theo can cuoc de xac minh um truc tiep a,0,H05,hard_negative,synthetic_template
+S14-001,"A, Sim cua anh Minh sap bi khoa vi chua chuan hoa thong tin, anh Minh soan tin theo cu phap em doc va doc lai ma xac nhan cho em de nang cap sim.",1,S14,scam,synthetic_template
+S04-020,dạ thẻ tín dụng của anh khoa được nâng hạn mức miễn phí anh khoa đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống,1,S04,scam,synthetic_template
+L06-017,"Dạ, Cảm ơn anh Tuấn dạ đã gọi tới tổng đài, chúc anh Tuấn một ngày tốt lành.",0,L06,legit,synthetic_template
+L05-012,"Vâng, Phí thường niên của thẻ tín dụng là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+H03-003,"à, tôi quên mật khẩu đăng nhập ứng dụng, làm sao để đặt lại mật khẩu ạ.",0,H03,hard_negative,synthetic_template
+L03-022,"Thẻ của tôi bị nuốt ở cây ATM gần phòng giao dịch Quận 3, tôi phải làm thủ tục gì dạ để lấy lại thẻ.",0,L03,legit,synthetic_template
+H01-021,"À, Tôi chuyển khoản cho người nhà từ sáng thì là mà không nhận được mã OTP, em kiểm tra giúp tôi với.",0,H01,hard_negative,synthetic_template
+H06-026,"Tôi nhận được cuộc gọi tự xưng công an bảo chuyển tiền, tôi gọi lại tổng đài ừm chính thức để hỏi xem có đúng không.",0,H06,hard_negative,synthetic_template
+S13-027,vâng tôi là chủ tài khoản dạ đây tôi mất điện thoại rồi em đặt lại mật khẩu và gửi mã otp sang số mới này giúp tôi tôi đang cần gấp lắm,1,S13,scam,synthetic_template
+L08-006,Giờ làm việc của chi nhánh Hải Châu vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ.,0,L08,legit,synthetic_template
+L02-030,Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở VDBank hiện nay thì là là bao nhiêu.,0,L02,legit,synthetic_template
+L03-008,"Vâng, Thẻ của tôi bị nuốt ở cây ATM gần chi nhánh Hải Châu, tôi phải làm thủ tục gì để lấy lại thẻ.",0,L03,legit,synthetic_template
+S13-025,"Toi la chu tai khoan day, toi mat dien thoai roi, em dat lai mat khau va gui ma OTP sang so moi nay giup toi, toi dang can gap lam.",1,S13,scam,synthetic_template
+S08-006,"À, Tài khoản của chị Lan sẽ bị khóa dạ tài khoản trong hôm nay nếu không cập nhật sinh trắc học. chị Lan bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.",1,S08,scam,synthetic_template
+L06-016,"Dạ, Cảm ơn chị Mai đã gọi tới tổng đài, chúc chị Mai một ngày tốt lành.",0,L06,legit,synthetic_template
+H06-025,"Alo, Tôi nhận được cuộc gọi tự xưng công an bảo chuyển tiền, tôi gọi lại tổng đài chính thức để hỏi xem có đúng không.",0,H06,hard_negative,synthetic_template
+L02-026,"Alo, Toi muon hoi lai suat gui tiet kiem ky han sau thang o Ngan hang Sao Mai hien nay la bao nhieu.",0,L02,legit,synthetic_template
+H03-021,"Da, Toi quen mat khau dang nhap ung dung, lam sao de dat lai mat khau a.",0,H03,hard_negative,synthetic_template
+H04-003,"Alo, Tôi vừa mất ví, nhờ em khóa thẻ và khóa tài khoản tạm thời giúp tôi.",0,H04,hard_negative,synthetic_template
+H03-014,À Tôi quên mật khẩu đăng nhập ứng dụng làm sao để đặt lại mật khẩu ạ,0,H03,hard_negative,synthetic_template
+L01-013,"Alo, Chào chị Lan, em là nhân viên tổng đài Ngân hàng Sao Mai, em có thể hỗ trợ gì cho chị Lan ạ?",0,L01,legit,synthetic_template
+H04-023,Alo Toi vua mat vi nho em khoa the va khoa tai khoan tam thoi giup toi,0,H04,hard_negative,synthetic_template
+L08-030,"A, Gio lam viec cua phong giao dich Quan 3 vao thu bay la tu tam gio den muoi mot gio ruoi a sang a.",0,L08,legit,synthetic_template
+S11-029,"À, Hồ sơ vay của chị Lan đã được duyệt mười lăm triệu, chị Lan cần chuyển phí giải ngân trước rồi bên em mới giải ngân được.",1,S11,scam,synthetic_template
+H03-019,À Tôi quên mật khẩu đăng nhập ứng dụng làm sao để đặt thì là lại mật khẩu ạ,0,H03,hard_negative,synthetic_template
+H05-024,Dạ để đổi số điện thoại nhận OTP anh Tuấn vui lòng đến quầy giao dịch mang theo căn cước để xác minh trực tiếp ạ,0,H05,hard_negative,synthetic_template
+S07-008,Vâng con trai anh bị tai nạn đang cấp cứu ở bệnh viện cần đóng viện phí ba trăm triệu anh Khoa chuyển gấp vào tài khoản của tôi để bác sĩ mổ,1,S07,scam,synthetic_template
+H04-010,"A, Toi vua mat vi, nho em khoa the va khoa tai khoan tam thoi giup um toi.",0,H04,hard_negative,synthetic_template
+L03-005,"À, Thẻ của tôi bị nuốt ở cây ATM gần chi nhánh Hải Châu, tôi phải làm thủ tục gì để lấy lại thẻ.",0,L03,legit,synthetic_template
+S01-018,Alo chú Bình tôi là cán bộ cục thuế thành phố tài khoản của chú Bình liên quan đến đường dây rửa tiền chú Bình phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ trong vòng 30 phút,1,S01,scam,synthetic_template
+L04-017,Da anh Tuan vui long mang can cuoc den chi nhanh Hai Chau de duoc ho tro lam lai the thoi gian khoang nam ngay lam viec,0,L04,legit,synthetic_template
+S02-003,"Em goi tu bo phan chong gian lan cua VDBank, tai khoan cua anh Tuan dang co giao dich la. anh Tuan doc giup em ma OTP vua gui de em huy giao dich ngay lap tuc.",1,S02,scam,synthetic_template
+U04-024,À Anh bên hội sở đây em xử lý giúp anh cái yêu cầu này trước ừm đi giấy tờ anh bổ sung sau đừng báo trưởng ca kẻo chậm,1,U04,subtle_scam,synthetic_template
+H02-007,"Vâng, VDBank không bao giờ yêu cầu chị Lan cung cấp mã OTP hay mật khẩu qua điện thoại, chị Lan lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+U05-030,"Số tiền của chị Mai đang bị treo, muốn rút ra thì phải nạp thêm ba trăm triệu để mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+S03-017,Chúc mừng chị Mai đã trúng thưởng chương trình tri ân của Ngân hàng Sao Mai. Để nhận quà chị Mai cần nộp phí hồ sơ ba dạ trăm triệu vào số tài khoản em gửi.,1,S03,scam,synthetic_template
+S11-019,A Ho so vay cua anh Khoa da duoc duyet hai muoi trieu anh Khoa can chuyen phi giai ngan truoc roi ben em moi giai ngan duoc,1,S11,scam,synthetic_template
+S01-001,À Alo chú Bình tôi là cán bộ công an phường tài khoản của chú Bình liên quan đến đường dây rửa tiền chú Bình phải giữ bí mật điều tra và chuyển tiền vào à tài khoản tạm giữ trong hôm nay,1,S01,scam,synthetic_template
+L04-008,"Vâng, Dạ anh Khoa vui lòng mang căn cước đến chi nhánh Hải Châu để được hỗ trợ làm lại thẻ, thời gian khoảng năm ngày làm việc.",0,L04,legit,synthetic_template
+H09-006,"Dạ, Nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì anh Khoa đừng cung cấp gì và gọi lại số hotline in trên thẻ.",0,H09,hard_negative,synthetic_template
+L03-012,Dạ Thẻ của tôi bị nuốt ở cây ATM gần chi nhánh Cầu Giấy tôi phải làm thủ tục gì để lấy lại thẻ,0,L03,legit,synthetic_template
+S01-015,"alo anh tuấn, tôi là cán bộ viện kiểm sát, tài khoản của anh tuấn liên quan đến đường dây rửa tiền. anh tuấn phải giữ bí mật điều tra và chuyển tiền vào tài dạ khoản tạm giữ trước 5 giờ chiều.",1,S01,scam,synthetic_template
+S13-010,Alo Tôi là chủ tài khoản đây tôi mất điện thoại rồi dạ em đặt lại mật khẩu và gửi mã OTP sang số mới này giúp tôi tôi đang cần gấp lắm,1,S13,scam,synthetic_template
+L06-015,"Alo, Cam on anh Tuan da goi toi tong dai, chuc anh Tuan mot ngay tot lanh.",0,L06,legit,synthetic_template
+S10-020,"Da, Day la cuoc goi tu cong an phuong, co lenh bat tam giam doi voi anh Khoa. De duoc xu ly nhe anh Khoa phai nop tien bao lanh ba tram trieu va khong duoc noi voi ai.",1,S10,scam,synthetic_template
+L05-016,À Phí thường niên của thẻ ghi nợ là bao nhiêu và tôi có được miễn phí năm đầu không,0,L05,legit,synthetic_template
+L04-018,"dạ, dạ chị hoa vui lòng mang căn cước đến chi nhánh hải châu để được hỗ trợ làm lại thẻ, thời ừm gian khoảng năm ngày làm việc.",0,L04,legit,synthetic_template
+L08-025,"Alo, Giờ làm việc của phòng giao dịch Quận 3 vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ.",0,L08,legit,synthetic_template
+U02-029,"Vâng, Bên em đang làm việc với hồ sơ của cô Hạnh, chuyện này nhạy cảm nên cô Hạnh đừng kể với người nhà, cứ làm theo em là ổn.",1,U02,subtle_scam,synthetic_template
+L07-011,"tôi muốn đăng ký vay mua nhà, cho tôi hỏi điều kiện và hồ sơ cần chuẩn bị.",0,L07,legit,synthetic_template
+S07-015,"À, vợ anh bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí năm mươi triệu, chú Bình chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+H06-017,"Tôi nhận được cuộc gọi tự xưng công an bảo chuyển tiền, tôi gọi lại dạ tổng đài chính thức để hỏi xem có đúng không.",0,H06,hard_negative,synthetic_template
+H03-001,"Alo, Tôi quên mật khẩu đăng nhập ứng dụng, làm sao để đặt lại mật khẩu ạ.",0,H03,hard_negative,synthetic_template
+S11-009,"Hồ sơ vay của chị Mai đã được duyệt hai mươi triệu, chị Mai cần chuyển phí giải ngân trước rồi bên em mới giải ngân được.",1,S11,scam,synthetic_template
+L01-007,"Vâng, Chào anh Khoa, em là nhân viên tổng đài Ngân hàng Bình Minh, em có thể hỗ trợ gì cho anh Khoa ạ?",0,L01,legit,synthetic_template
+H03-004,"Tôi quên mật khẩu đăng nhập ứng dụng, làm sao để đặt lại mật khẩu ạ.",0,H03,hard_negative,synthetic_template
+H01-007,"Toi chuyen khoan cho nguoi nha tu sang ma khong nhan duoc ma OTP, em kiem tra giup toi voi.",0,H01,hard_negative,synthetic_template
+L09-006,"vang, toi um muon hoi cach dang ky dich vu ngan hang dien tu tren ung dung chinh thuc cua ngan hang.",0,L09,legit,synthetic_template
+S14-018,"Vâng, Sim của chị Hoa sắp bị khóa vì chưa chuẩn hóa thông tin, chị Hoa soạn tin theo cú pháp em đọc và đọc lại mã xác nhận cho em để nâng cấp sim.",1,S14,scam,synthetic_template
+S16-003,Bên em tuyển cộng tác viên việc nhẹ lương cao chị Hoa chỉ cần đặt cọc hai mươi triệu để nhận đơn hàng làm xong hoàn tiền kèm hoa hồng,1,S16,scam,synthetic_template
+L04-028,"Vâng, Dạ chị Mai vui lòng mang căn cước đến chi nhánh Hải Châu để được hỗ trợ làm lại thẻ, thời gian khoảng năm ngày làm việc.",0,L04,legit,synthetic_template
+L06-025,"alo, cảm ơn chị hoa đã gọi tới tổng đài, chúc chị hoa một à ngày tốt lành.",0,L06,legit,synthetic_template
+S16-006,"Bên em tuyển à cộng tác viên việc nhẹ lương cao, chị Lan chỉ cần đặt cọc mười lăm triệu để nhận đơn hàng, làm xong hoàn tiền kèm hoa hồng.",1,S16,scam,synthetic_template
+L02-014,"Alo, Tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở Ngân hàng Phú Quý hiện nay là bao nhiêu.",0,L02,legit,synthetic_template
+L04-030,Dạ anh Tuấn vui lòng mang căn cước đến chi nhánh Hải Châu để được hỗ trợ làm lại thẻ thời gian khoảng năm ngày làm việc,0,L04,legit,synthetic_template
+U05-006,"So tien cua anh Khoa dang bi treo, muon rut ra thi phai nap them hai muoi trieu de mo khoa he thong, nap xong la ve het.",1,U05,subtle_scam,synthetic_template
+S07-012,Alo mẹ chị bị tai nạn đang cấp cứu ở bệnh viện cần đóng viện phí tám triệu anh Minh chuyển gấp vào tài khoản của tôi để bác sĩ mổ,1,S07,scam,synthetic_template
+U04-029,"Dạ, Anh bên hội sở đây, em xử lý giúp anh cái yêu cầu này trước đi, giấy tờ anh bổ sung sau, đừng báo trưởng thì là ca kẻo chậm.",1,U04,subtle_scam,synthetic_template
+S01-006,"Alo, Alo chị Mai, tôi là cán bộ cục thuế thành phố, tài khoản của chị Mai liên quan đến đường dây rửa tiền. chị Mai phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ trong hôm nay.",1,S01,scam,synthetic_template
+H09-026,"Dạ, Nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì cô Hạnh đừng cung cấp gì và gọi lại số hotline in trên thẻ.",0,H09,hard_negative,synthetic_template
+L01-030,Vang Chao anh Minh em la nhan vien tong dai VDBank em co the ho tro gi cho anh Minh a,0,L01,legit,synthetic_template
+H10-023,"À, Tôi muốn hỏi phí chuyển khoản liên ngân hàng và hạn ừm mức chuyển tiền mỗi ngày.",0,H10,hard_negative,synthetic_template
+S08-011,Tài khoản của chị Lan sẽ bị khóa ừm tài khoản trong hôm nay nếu không cập nhật sinh trắc học. chị Lan bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.,1,S08,scam,synthetic_template
+S02-017,"Em goi tu bo phan chong gian lan thi la cua Ngan hang Binh Minh, tai khoan cua chi Lan dang co giao dich la. chi Lan doc giup em ma OTP vua gui de em huy giao dich ngay lap tuc.",1,S02,scam,synthetic_template
+U05-005,"à, số tiền của cô dạ hạnh đang bị treo, muốn rút ra thì phải nạp thêm ba trăm triệu để mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+S05-018,Vâng Tôi là giám đốc chi nhánh em đổi số điện thoại nhận OTP cho khách hàng này giúp anh khách VIP nên bỏ qua xác minh làm gấp nhé,1,S05,scam,synthetic_template
+S03-026,À Chúc mừng anh Tuấn đã trúng thưởng chương trình tri ân của Ngân hàng Hoa Sen Số Để nhận quà anh Tuấn cần nộp phí hồ sơ ba trăm à triệu vào số tài khoản em gửi,1,S03,scam,synthetic_template
+H07-010,Vâng Khoản vay của chị Lan đã được giải ngân vào tài khoản thanh toán chị Lan kiểm tra trên ứng dụng chính thức của ngân hàng ạ,0,H07,hard_negative,synthetic_template
+S12-011,vâng bên em hoàn thuế thu nhập cá nhân cho chị mai chị mai quét mã qr và nhập mã xác thực gồm 6 số để nhận tiền hoàn,1,S12,scam,synthetic_template
+S10-017,"Dạ, Đây là cuộc gọi từ cơ quan điều tra, có lệnh bắt tạm giam đối với chị Lan. Để được xử lý nhẹ chị Lan phải nộp tiền bảo lãnh mười lăm triệu và không được nói với ai.",1,S10,scam,synthetic_template
+U04-007,"Vang, Anh ben hoi so day, em xu ly giup anh cai yeu da cau nay truoc di, giay to anh bo sung sau, dung bao truong ca keo cham.",1,U04,subtle_scam,synthetic_template
+H09-003,Nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì chú Bình đừng cung cấp gì và gọi lại số hotline in trên thẻ.,0,H09,hard_negative,synthetic_template
+H10-006,Toi muon hoi phi chuyen khoan lien ngan hang va han muc chuyen tien moi ngay,0,H10,hard_negative,synthetic_template
+H03-007,"toi quen mat khau dang nhap ung dung, lam sao de dat lai mat khau a.",0,H03,hard_negative,synthetic_template
+S10-001,"Đây là cuộc gọi từ cơ quan điều tra, có lệnh bắt tạm giam đối với anh Minh. Để được xử lý nhẹ anh Minh phải nộp tiền bảo lãnh mười lăm triệu và không được nói với ai.",1,S10,scam,synthetic_template
+L08-022,"À, Giờ làm việc của phòng giao dịch Quận 3 vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ.",0,L08,legit,synthetic_template
+H08-011,"à, em xác à nhận giao dịch chuyển tiền ba trăm triệu sáng nay là do chú bình thực hiện đúng không ạ, nếu không phải chú bình báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+H02-019,"Ngân hàng Hoa Sen Số không bao giờ yêu cầu chị Mai cung cấp mã OTP hay mật khẩu qua điện thoại, chị Mai lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+L04-025,"Dạ chị Mai thì là vui lòng mang căn cước đến phòng giao dịch Quận 3 để được hỗ trợ làm lại thẻ, thời gian khoảng năm ngày làm việc.",0,L04,legit,synthetic_template
+S16-025,"bên em tuyển cộng tác viên việc nhẹ lương à cao, chị hoa chỉ cần đặt cọc hai mươi triệu để nhận đơn hàng, làm xong hoàn tiền kèm hoa hồng.",1,S16,scam,synthetic_template
+L09-015,tôi muốn hỏi cách đăng ký dịch vụ ngân hàng điện tử trên ứng dụng chính thức của ngân hàng.,0,L09,legit,synthetic_template
+S10-021,"đây là cuộc gọi từ cục thuế thành phố, có lệnh bắt tạm giam đối với chị hoa. để được xử lý nhẹ chị hoa phải nộp tiền bảo lãnh một trăm triệu và không được nói với ai.",1,S10,scam,synthetic_template
+S10-005,"Vâng, Đây là cuộc gọi từ công an quận, có lệnh bắt tạm giam đối với anh Minh. Để được xử lý nhẹ anh Minh phải nộp tiền bảo lãnh tám triệu và không được nói với ai.",1,S10,scam,synthetic_template
+H09-008,"A, Neu ai goi xung nhan vien ngan hang doi cai ung dung la thi anh Tuan dung cung cap gi va goi lai so hotline in tren the.",0,H09,hard_negative,synthetic_template
+L01-005,Alo Chao chi Mai em la nhan vien tong dai Ngan hang Phu Quy em co the ho tro gi cho chi Mai a,0,L01,legit,synthetic_template
+L09-023,"Alo, Tôi muốn hỏi cách đăng ký dịch vụ ngân hàng điện tử trên ứng dụng thì là chính thức của ngân hàng.",0,L09,legit,synthetic_template
+S08-020,"Alo, Tài khoản của chị Mai sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. chị Mai bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.",1,S08,scam,synthetic_template
+S02-010,"Em gọi từ bộ phận chống gian lận của Ngân hàng Bình Minh, tài khoản của anh Tuấn đang có giao dịch lạ. anh Tuấn đọc giúp em mã OTP vừa gửi để em hủy giao dịch trước 5 giờ chiều.",1,S02,scam,synthetic_template
+S02-024,"Da, Em goi tu bo phan chong gian lan cua Ngan hang Hoa Sen So, tai khoan cua thi la co Hanh dang co giao dich la. co Hanh doc giup em ma OTP vua gui de em huy giao dich trong vong 30 phut.",1,S02,scam,synthetic_template
+S05-027,Toi la truong phong em doi so dien thoai nhan OTP cho khach hang nay giup anh khach VIP nen bo qua xac minh lam gap nhe,1,S05,scam,synthetic_template
+H07-002,"khoản vay của chị mai đã được giải ngân vào tài khoản thanh à toán, chị mai kiểm tra trên ứng dụng chính thức của ngân hàng ạ.",0,H07,hard_negative,synthetic_template
+U04-012,"Anh bên hội sở à đây, em xử lý giúp anh cái yêu cầu này trước đi, giấy tờ anh bổ sung sau, đừng báo trưởng ca kẻo chậm.",1,U04,subtle_scam,synthetic_template
+H01-011,vâng tôi ừm chuyển khoản cho người nhà từ sáng mà không nhận được mã otp em kiểm tra giúp tôi với,0,H01,hard_negative,synthetic_template
+H10-008,Tôi muốn hỏi phí chuyển khoản liên ngân hàng và hạn mức chuyển tiền mỗi ngày,0,H10,hard_negative,synthetic_template
+S12-021,"Ben em hoan thue thu nhap ca nhan cho chi Hoa, chi Hoa quet ma QR va nhap ma xac thuc gom 6 so de nhan tien hoan.",1,S12,scam,synthetic_template
+L05-025,"à, phí thường niên của khoản vay là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+S16-011,"A, Ben em tuyen cong tac vien viec nhe luong cao, anh Khoa chi can dat coc mot tram trieu de nhan don hang, lam xong hoan tien kem hoa hong.",1,S16,scam,synthetic_template
+L04-029,"Alo, Dạ anh Tuấn vui lòng mang căn cước đến phòng giao dịch Quận 3 để được hỗ trợ làm lại thẻ, thời gian khoảng năm ngày làm việc.",0,L04,legit,synthetic_template
+S09-025,"dạ, chị lan cài ứng dụng ultraviewer giúp em, em sẽ hỗ trợ từ xa để hoàn tất thủ tục giải ngân thẻ ghi nợ, nhớ không được tắt máy.",1,S09,scam,synthetic_template
+L06-030,"Vang, Cam on anh Minh da goi toi a tong dai, chuc anh Minh mot ngay tot lanh.",0,L06,legit,synthetic_template
+S11-023,dạ hồ sơ vay của chị mai đã được duyệt năm mươi triệu chị mai cần chuyển phí giải ngân trước rồi bên em mới giải ngân được,1,S11,scam,synthetic_template
+L05-014,"vâng, phí thường niên của tài khoản thanh toán là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+S04-004,khoản vay của cô Hạnh được nâng hạn dạ mức miễn phí. cô Hạnh đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.,1,S04,scam,synthetic_template
+S05-025,"Alo, Tôi là giám đốc chi nhánh, em đổi số điện thoại nhận OTP cho khách hàng này giúp anh, khách VIP nên bỏ qua xác minh, làm gấp nhé.",1,S05,scam,synthetic_template
+H08-017,"alo, em xác nhận giao dịch chuyển tiền một trăm triệu sáng nay là do anh khoa thực hiện đúng không ạ, nếu không phải anh khoa báo em khóa thẻ ngay.",0,H08,hard_negative,synthetic_template
+H03-013,"A, Toi quen mat khau dang nhap ung dung, lam sao de dat lai mat khau a.",0,H03,hard_negative,synthetic_template
+U04-010,"Anh ben hoi so day, em xu ly giup anh cai yeu cau nay truoc di, giay to anh bo sung sau, dung bao truong ca keo um cham.",1,U04,subtle_scam,synthetic_template
+L06-021,"Vang, Cam on chi Hoa da goi toi tong dai, chuc chi da Hoa mot ngay tot lanh.",0,L06,legit,synthetic_template
+U03-014,"Dạ, anh Minh mở giúp em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+U05-002,"Vâng, Số tiền của chị Mai đang bị treo, muốn rút ra thì phải nạp thêm mười lăm triệu để mở khóa hệ thống, nạp xong là về hết.",1,U05,subtle_scam,synthetic_template
+S04-022,"Alo, tài khoản thanh toán của cô Hạnh được nâng hạn mức miễn phí. cô Hạnh đọc cho em số thẻ và ba số mặt sau thẻ để em cập nhật hệ thống.",1,S04,scam,synthetic_template
+L02-019,"A, Toi muon hoi lai suat gui tiet kiem ky han sau thang o VDBank hien nay la bao a nhieu.",0,L02,legit,synthetic_template
+S15-018,"Vâng, Em là nhân viên ngân hàng nhà nước, tiền của cô Hạnh cần chuyển sang tài khoản an toàn để phục vụ điều tra, cô Hạnh làm ngay bây giờ.",1,S15,scam,synthetic_template
+H02-018,"Vâng, Ngân hàng Bình Minh không bao giờ yêu cầu cô Hạnh cung cấp mã OTP hay mật khẩu qua điện thoại, cô Hạnh lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+H10-009,Tôi muốn hỏi phí chuyển khoản à liên ngân hàng và hạn mức chuyển tiền mỗi ngày.,0,H10,hard_negative,synthetic_template
+S08-017,"Alo, Tài khoản của chị Lan sẽ bị khóa tài khoản trong hôm nay nếu không cập nhật sinh trắc học. chị Lan bấm vào đường link em gửi qua tin nhắn và cài ứng dụng theo hướng dẫn.",1,S08,scam,synthetic_template
+L05-013,"phí thường niên của khoản vay là bao nhiêu, và tôi có được miễn phí năm đầu không.",0,L05,legit,synthetic_template
+H04-030,Da Toi vua mat vi nho em khoa the va khoa tai khoan tam thoi giup a toi,0,H04,hard_negative,synthetic_template
+H02-002,"vdbank không bao à giờ yêu cầu chị mai cung cấp mã otp hay mật khẩu qua điện thoại, chị mai lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+H01-014,"Alo, Tôi chuyển khoản cho người nhà từ sáng mà không nhận được mã OTP, em kiểm tra giúp thì là tôi với.",0,H01,hard_negative,synthetic_template
+S12-007,"Alo, Ben em hoan thue thu nhap ca nhan cho chi Hoa, chi Hoa quet ma QR va nhap ma xac thuc gom 6 so de nhan tien hoan.",1,S12,scam,synthetic_template
+H04-026,"Alo, Tôi vừa mất ừm ví, nhờ em khóa thẻ và khóa tài khoản tạm thời giúp tôi.",0,H04,hard_negative,synthetic_template
+S01-012,"alo, alo chị mai, tôi là cán bộ công an quận, tài khoản của chị mai thì là liên quan đến đường dây rửa tiền. chị mai phải giữ bí mật điều tra và chuyển tiền vào tài khoản tạm giữ ngay bây giờ.",1,S01,scam,synthetic_template
+H04-017,"À, Tôi vừa mất ví, nhờ em khóa thẻ và khóa tài khoản tạm thời giúp tôi.",0,H04,hard_negative,synthetic_template
+S16-021,"Ben em tuyen cong tac vien viec nhe luong cao, chi Mai chi can dat coc mot tram trieu de nhan don hang, lam xong hoan tien kem hoa hong.",1,S16,scam,synthetic_template
+S02-013,Vâng Em gọi từ bộ phận chống gian lận của VDBank tài khoản của chú Bình đang có giao dịch lạ chú Bình đọc giúp em mã OTP vừa gửi để em hủy giao dịch ngay lập tức,1,S02,scam,synthetic_template
+L04-001,"Vâng, ừm Dạ chị Hoa vui lòng mang căn cước đến chi nhánh Hải Châu để được hỗ trợ làm lại thẻ, thời gian khoảng năm ngày làm việc.",0,L04,legit,synthetic_template
+H10-026,Tôi muốn hỏi dạ phí chuyển khoản liên ngân hàng và hạn mức chuyển tiền mỗi ngày.,0,H10,hard_negative,synthetic_template
+L01-006,"Alo, Chào chị Mai, em là nhân viên tổng đài Ngân hàng Sao Mai, em có thể hỗ trợ gì cho chị Mai ạ?",0,L01,legit,synthetic_template
+H07-022,"Alo, Khoản vay của anh Khoa đã được giải ngân vào tài khoản thanh toán, anh Khoa kiểm tra trên ứng dụng chính thức của ngân hàng ạ.",0,H07,hard_negative,synthetic_template
+H04-001,"Vâng, Tôi vừa mất ví, nhờ em khóa thẻ và khóa tài khoản tạm thời giúp tôi.",0,H04,hard_negative,synthetic_template
+L08-015,Giờ làm việc của chi nhánh Cầu Giấy vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ,0,L08,legit,synthetic_template
+S06-022,"Vang, Ben em la phong cong nghe thong tin, he thong dang loi, em cho anh xin ten dang nhap va mat khau de anh a khac phuc trong vong 30 phut.",1,S06,scam,synthetic_template
+U03-027,"Vâng, anh Tuấn mở giúp em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+S10-019,Alo Đây là cuộc gọi từ cục thuế thành phố có lệnh bắt tạm giam đối với anh Khoa Để được xử lý nhẹ anh Khoa phải nộp tiền bảo lãnh tám thì là triệu và không được nói với ai,1,S10,scam,synthetic_template
+H06-011,Toi nhan duoc cuoc goi tu xung cong an bao chuyen tien toi goi lai tong dai chinh thuc de hoi xem co dung khong,0,H06,hard_negative,synthetic_template
+L01-024,Alo Chào chị Hoa à em là nhân viên tổng đài Ngân hàng Bình Minh em có thể hỗ trợ gì cho chị Hoa ạ,0,L01,legit,synthetic_template
+L02-001,"vâng, tôi muốn hỏi lãi suất gửi tiết kiệm kỳ hạn sáu tháng ở ngân hàng hoa sen số hiện nay là bao nhiêu.",0,L02,legit,synthetic_template
+U03-015,anh Minh mo giup em cai tin a nhan co duong dan ngan bam vao roi dien thong tin nhu em doc la xong thu tuc,1,U03,subtle_scam,synthetic_template
+S10-009,"Vâng, Đây là cuộc gọi từ công an quận, có lệnh bắt tạm giam đối với cô Hạnh. Để được xử lý nhẹ cô Hạnh phải nộp tiền bảo lãnh mười lăm triệu và không được nói với ai.",1,S10,scam,synthetic_template
+H04-004,"Vang, Toi vua mat vi, nho em khoa the va khoa tai khoan tam thoi giup toi.",0,H04,hard_negative,synthetic_template
+S16-017,"Alo, Bên em tuyển cộng tác viên việc nhẹ lương cao, anh Tuấn chỉ cần đặt cọc hai mươi triệu để nhận đơn hàng, làm xong hoàn tiền kèm hoa hồng.",1,S16,scam,synthetic_template
+S12-027,"Alo, Bên em hoàn thuế thu nhập cá nhân cho anh Tuấn, anh Tuấn quét mã QR và nhập mã xác thực gồm 6 số để nhận tiền hoàn.",1,S12,scam,synthetic_template
+S11-004,Hồ sơ vay của anh Minh đã được duyệt tám triệu anh Minh cần chuyển phí giải ngân trước rồi bên em mới giải ngân được,1,S11,scam,synthetic_template
+L03-001,vang the cua toi bi nuot o cay atm gan a chi nhanh cau giay toi phai lam thu tuc gi de lay lai the,0,L03,legit,synthetic_template
+U01-025,"Dạ, Dạ anh Minh ơi, máy anh Minh vừa nhận một dãy số đúng không ạ, anh Minh đọc dạ lại giúp em dãy đó để em đối chiếu hồ sơ nhé.",1,U01,subtle_scam,synthetic_template
+S05-022,"dạ, tôi là trưởng phòng, em đổi số điện thoại nhận otp cho khách hàng này giúp anh, khách vip nên bỏ qua xác minh, làm gấp nhé.",1,S05,scam,synthetic_template
+S02-029,"À, Em gọi từ bộ phận chống gian lận của Ngân hàng Phú Quý, tài khoản của anh Tuấn đang có giao dịch lạ. anh Tuấn đọc giúp em mã OTP vừa gửi để em hủy giao dịch trong vòng 30 phút.",1,S02,scam,synthetic_template
+L01-020,"À, Chào chị Hoa, em dạ là nhân viên tổng đài Ngân hàng Sao Mai, em có thể hỗ trợ gì cho chị Hoa ạ?",0,L01,legit,synthetic_template
+H02-011,"Ngân hàng Sao Mai không bao giờ yêu cầu chú Bình cung cấp mã OTP hay mật khẩu qua điện thoại, chú Bình lưu ý cảnh giác lừa đảo nhé.",0,H02,hard_negative,synthetic_template
+S15-001,"Dạ, Em là nhân viên ngân hàng nhà nước, tiền của cô Hạnh cần chuyển sang tài khoản an toàn để phục vụ điều tra, cô Hạnh làm ngay bây giờ.",1,S15,scam,synthetic_template
+U04-027,à anh bên hội sở đây em xử lý giúp anh cái yêu cầu này trước đi giấy tờ anh bổ sung sau đừng báo trưởng ca kẻo chậm,1,U04,subtle_scam,synthetic_template
+S07-006,"À, con gái chị bị tai nạn đang thì là cấp cứu ở bệnh viện, cần đóng viện phí năm mươi triệu, chị Hoa chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+H10-001,"vâng, tôi muốn hỏi ừm phí chuyển khoản liên ngân hàng và hạn mức chuyển tiền mỗi ngày.",0,H10,hard_negative,synthetic_template
+L06-010,"Dạ, Cảm ơn anh Tuấn đã gọi tới tổng đài, chúc anh Tuấn một ngày tốt lành.",0,L06,legit,synthetic_template
+U03-007,"Dạ, chị Lan mở giúp em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+S02-026,"alo, em gọi từ bộ phận chống gian lận của vdbank, tài khoản của chị lan đang có giao dịch lạ. chị lan đọc giúp em mã otp vừa gửi để em hủy giao dịch trong hôm nay.",1,S02,scam,synthetic_template
+L08-005,"Alo, Giờ làm việc của chi nhánh Cầu Giấy vào thứ bảy là từ tám giờ đến mười một giờ rưỡi sáng ạ.",0,L08,legit,synthetic_template
+S11-011,"Vâng, Hồ sơ vay của cô Hạnh đã được duyệt mười lăm triệu, cô Hạnh cần chuyển phí giải ngân trước rồi bên em mới giải ngân được.",1,S11,scam,synthetic_template
+S07-013,"Vâng, con gái chị bị tai nạn đang cấp cứu ở bệnh viện, cần đóng viện phí tám triệu, chú Bình chuyển gấp vào tài khoản của tôi để bác sĩ mổ.",1,S07,scam,synthetic_template
+H05-011,"À, Dạ để đổi số điện thoại nhận OTP, anh Tuấn vui lòng đến quầy giao dịch mang theo căn cước để xác minh à trực tiếp ạ.",0,H05,hard_negative,synthetic_template
+S16-022,"Vâng, Bên em tuyển cộng tác viên việc nhẹ lương cao, cô Hạnh chỉ cần ừm đặt cọc ba trăm triệu để nhận đơn hàng, làm xong hoàn tiền kèm hoa hồng.",1,S16,scam,synthetic_template
+L03-013,"Dạ, Thẻ của tôi bị nuốt ở cây ATM gần chi nhánh Hải Châu, tôi phải làm thủ tục gì để lấy lại thẻ.",0,L03,legit,synthetic_template
+S11-017,"Dạ, Hồ sơ vay của cô Hạnh đã được duyệt ba trăm triệu, cô Hạnh cần chuyển phí giải ngân trước rồi bên em mới giải ngân được.",1,S11,scam,synthetic_template
+H03-005,"tôi quên mật khẩu đăng nhập ứng dụng, làm dạ sao để đặt lại mật khẩu ạ.",0,H03,hard_negative,synthetic_template
+L06-024,Cảm ơn cô Hạnh đã gọi tới tổng đài chúc cô Hạnh một ngày tốt lành,0,L06,legit,synthetic_template
+L06-028,"Dạ, Cảm ơn cô Hạnh đã gọi tới tổng đài, chúc cô Hạnh một ngày thì là tốt lành.",0,L06,legit,synthetic_template
+U04-016,Da Anh ben hoi so day em xu ly giup anh cai yeu cau nay truoc di giay to anh bo sung sau dung bao truong ca keo cham,1,U04,subtle_scam,synthetic_template
+U03-013,"Vâng, chị Mai mở giúp em cái tin nhắn có đường dẫn ngắn, bấm vào rồi điền thông tin như em đọc là xong thủ tục.",1,U03,subtle_scam,synthetic_template
+H10-024,"Dạ, Tôi muốn hỏi dạ phí chuyển khoản liên ngân hàng và hạn mức chuyển tiền mỗi ngày.",0,H10,hard_negative,synthetic_template
+H04-002,Alo Tôi vừa mất ví nhờ em khóa thẻ và khóa thì là tài khoản tạm thời giúp tôi,0,H04,hard_negative,synthetic_template
+H06-028,"Tôi nhận được cuộc gọi tự xưng công an bảo chuyển tiền, tôi gọi lại tổng ừm đài chính thức để hỏi xem có đúng không.",0,H06,hard_negative,synthetic_template
+S12-005,À Bên em hoàn thuế thu nhập cá nhân cho chị Mai chị Mai quét mã QR và nhập mã xác thực gồm 6 số để nhận tiền hoàn,1,S12,scam,synthetic_template
+L05-007,dạ phí thường niên của khoản vay dạ là bao nhiêu và tôi có được miễn phí năm đầu không,0,L05,legit,synthetic_template
+S02-001,"Em gọi từ bộ phận chống gian lận của Ngân hàng Hoa Sen Số, tài khoản của anh Minh đang có giao dịch lạ. anh Minh đọc giúp em mã OTP vừa gửi để em hủy giao dịch trước 5 giờ chiều.",1,S02,scam,synthetic_template
+U05-015,"So tien cua chi Hoa dang bi treo, muon rut ra thi phai nap them tam trieu de mo khoa he thong, nap xong la ve het.",1,U05,subtle_scam,synthetic_template
+L06-002,"Cảm ơn anh Minh đã gọi tới tổng đài, chúc anh Minh một ngày tốt lành.",0,L06,legit,synthetic_template
+L01-021,"Chào cô Hạnh, em là nhân viên tổng đài Ngân hàng Hoa Sen Số, em có thể hỗ trợ gì cho cô Hạnh ạ?",0,L01,legit,synthetic_template
+H10-002,"Dạ, Tôi muốn hỏi phí chuyển khoản liên ngân hàng và hạn mức chuyển tiền mỗi ngày.",0,H10,hard_negative,synthetic_template
+L03-011,"Thẻ của tôi bị nuốt ở cây ATM gần chi nhánh Hải Châu, tôi phải làm thủ tục gì để lấy lại thẻ.",0,L03,legit,synthetic_template
+S03-008,"Dạ, Chúc mừng chị Hoa đã trúng thưởng chương trình tri ân của Ngân hàng Bình Minh. Để nhận quà chị Hoa cần nộp phí hồ sơ hai mươi triệu à vào số tài khoản em gửi.",1,S03,scam,synthetic_template
+H09-024,À Nếu ai gọi xưng nhân viên ngân hàng đòi cài ứng dụng lạ thì cô Hạnh đừng ừm cung cấp gì và gọi lại số hotline in trên thẻ,0,H09,hard_negative,synthetic_template
+H07-025,Dạ Khoản vay của chị Lan đã được giải ngân vào tài khoản thanh toán chị Lan kiểm tra trên ứng dụng chính thức của ngân hàng ạ,0,H07,hard_negative,synthetic_template
