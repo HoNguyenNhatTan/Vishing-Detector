@@ -71,7 +71,7 @@ async def lifespan(app: FastAPI):
     """Nạp mọi mô hình MỘT LẦN khi khởi động (quy tắc kiến trúc số 5)."""
     t0 = time.perf_counter()
     if len(settings.shared_secret) < 32:
-        log.error("AI_SHARED_SECRET chưa cấu hình (>= 32 ký tự) – mọi request sẽ bị từ chối. Chạy tools/setup_secrets.py")
+        log.error("AI_SHARED_SECRET chưa cấu hình (>= 32 ký tự) – mọi request sẽ bị từ chối. Chạy scripts/setup_secrets.py")
     engines.rules = RuleEngine(settings.patterns_file)
     engines.audio = AudioAnalyzer(settings)
     engines.text = TextClassifier(settings, engines.rules)

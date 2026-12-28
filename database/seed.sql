@@ -1,5 +1,5 @@
 -- =========================================================================
--- seed.sql – DỮ LIỆU MẪU (giả) cho VishGuard. Sinh tự động bởi tools/gen_seed.py
+-- seed.sql – DỮ LIỆU MẪU (giả) cho VishGuard. Sinh tự động bởi scripts/gen_seed.py
 -- Tài khoản demo: admin/Admin@123, nv01/Agent@123, nv02/Agent@123 -> ĐỔI MẬT KHẨU NGAY.
 -- ⚠ Dữ liệu chỉ để demo dashboard, KHÔNG dùng để đánh giá mô hình.
 -- =========================================================================

@@ -41,7 +41,7 @@ call :port_open 3306 || (
 
 rem --- 2. Khoa bi mat dung chung PHP va Python ---
 echo [1/5] Sinh khoa bi mat dung chung PHP - Python...
-%PYL% tools\setup_secrets.py || goto :fail
+%PYL% scripts\setup_secrets.py || goto :fail
 echo.
 
 rem --- 3. Gan thu muc web vao XAMPP + import CSDL ---
@@ -53,7 +53,7 @@ if not errorlevel 1 (
   if errorlevel 2 set "SKIPDB=-SkipDb"
 )
 echo [2/5] Gan thu muc web vao XAMPP va import CSDL...
-powershell -NoProfile -ExecutionPolicy Bypass -File tools\setup_xampp.ps1 %SKIPDB% || goto :fail
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts\setup_xampp.ps1 %SKIPDB% || goto :fail
 echo.
 
 rem --- 4. Moi truong Python + thu vien ---
@@ -68,7 +68,7 @@ echo.
 
 rem --- 5. Mo hinh van ban baseline ---
 echo [5/5] Huan luyen mo hinh van ban baseline - vai giay...
-"%VENV_PY%" tools\train_baseline.py || goto :fail
+"%VENV_PY%" scripts\train_baseline.py || goto :fail
 
 echo.
 echo ============================================================

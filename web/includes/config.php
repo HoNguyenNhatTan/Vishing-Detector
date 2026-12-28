@@ -2,7 +2,7 @@
 /**
  * config.php – Cấu hình chung của phần web PHP.
  *
- * KHÔNG ghi khóa bí mật thật vào file này. Chạy `py tools\setup_secrets.py`
+ * KHÔNG ghi khóa bí mật thật vào file này. Chạy `py scripts\setup_secrets.py`
  * để sinh file includes/config.local.php (đã nằm trong .gitignore) chứa
  * AI_SHARED_SECRET và PHONE_PEPPER; file đó sẽ ghi đè các giá trị bên dưới.
  */
@@ -60,7 +60,7 @@ $GLOBALS['VD_CONFIG'] = [
     ],
 ];
 
-// Ghi đè bằng config.local.php (do tools/setup_secrets.py sinh ra)
+// Ghi đè bằng config.local.php (do scripts/setup_secrets.py sinh ra)
 $vdLocal = __DIR__ . '/config.local.php';
 if (is_file($vdLocal)) {
     $vdOverride = require $vdLocal;

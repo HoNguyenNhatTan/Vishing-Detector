@@ -81,9 +81,10 @@ vishing-detector/
 │                   tests/ selftest.cpp test_audio_core.py
 ├── data/           raw/ synthetic/ test_separate/
 ├── notebooks/      train_text_classifier.ipynb
-├── tools/          setup_secrets.py setup_xampp.ps1 run_ai.ps1 gen_seed.py gen_synthetic.py
-│                   train_baseline.py evaluate.py create_user.php
-└── docs/           BAO_CAO.md DEMO.md
+├── scripts/        setup_secrets.py setup_xampp.ps1 run_ai.ps1 gen_seed.py gen_synthetic.py
+│                   train_baseline.py evaluate.py create_user.php analyze_transcript.py
+├── references/     huong-dan-cai-dat.md bao-cao.md demo.md
+└── SKILL.md        # khai báo folder này là skill của Claude Code
 ```
 
 ---
@@ -104,7 +105,7 @@ Các lệnh dưới đây chạy trong PowerShell, tại thư mục gốc dự �
 ### 1. Sinh khóa bí mật dùng chung PHP ↔ Python
 
 ```powershell
-py tools\setup_secrets.py
+py scripts\setup_secrets.py
 ```
 
 Lệnh này tạo `web/includes/config.local.php` và `ai_service/.env` với cùng một `AI_SHARED_SECRET`. Cả hai file đều đã nằm trong `.gitignore`.
@@ -115,7 +116,7 @@ Lệnh này tạo `web/includes/config.local.php` và `ai_service/.env` với c�
 2. Tạo junction tới `htdocs` và import CSDL (schema + dữ liệu mẫu):
 
    ```powershell
-   powershell -ExecutionPolicy Bypass -File tools\setup_xampp.ps1
+   powershell -ExecutionPolicy Bypass -File scripts\setup_xampp.ps1
    ```
 
    Muốn làm tay: vào phpMyAdmin, import `database/schema.sql` rồi `database/seed.sql`; sau đó copy hoặc junction thư mục `web` thành `C:\xampp\htdocs\vishing`.
@@ -129,7 +130,7 @@ Lệnh này tạo `web/includes/config.local.php` và `ai_service/.env` với c�
 4. **Đổi mật khẩu ngay**:
 
    ```powershell
-   C:\xampp\php\php.exe tools\create_user.php --reset admin
+   C:\xampp\php\php.exe scripts\create_user.php --reset admin
    ```
 
 Đến đây web đã chạy được ở **chế độ luật từ khóa**: vào *Giám sát cuộc gọi*, tick ô thông báo ghi âm, rồi bấm *Bắt đầu*.
@@ -140,8 +141,8 @@ Lệnh này tạo `web/includes/config.local.php` và `ai_service/.env` với c�
 py -3.13 -m venv ai_service\.venv
 ai_service\.venv\Scripts\python.exe -m pip install --upgrade pip
 ai_service\.venv\Scripts\python.exe -m pip install -r ai_service\requirements.txt
-ai_service\.venv\Scripts\python.exe tools\train_baseline.py
-powershell -ExecutionPolicy Bypass -File tools\run_ai.ps1
+ai_service\.venv\Scripts\python.exe scripts\train_baseline.py
+powershell -ExecutionPolicy Bypass -File scripts\run_ai.ps1
 ```
 
 - Lệnh thứ 4 huấn luyện mô hình TF-IDF + Logistic Regression, mất vài giây.
@@ -175,7 +176,7 @@ ai_service\.venv\Scripts\python.exe -m pip install transformers pyvi
 ### 6. Đánh giá 
 
 ```powershell
-ai_service\.venv\Scripts\python.exe tools\evaluate.py
+ai_service\.venv\Scripts\python.exe scripts\evaluate.py
 ```
 
 Kết quả ghi vào `data/eval_report.md`. Có âm thanh kiểm thử thì thêm `--audio data\test_separate\audio_manifest.csv`.
@@ -219,8 +220,8 @@ Cách tầng này hoạt động:
 | Triệu chứng | Nguyên nhân / cách sửa |
 |---|---|
 | Trang trắng hoặc "Không kết nối được cơ sở dữ liệu" | MySQL chưa Start, hoặc chưa import `schema.sql`. Kiểm tra lại user/mật khẩu DB trong `config.php` (hoặc `config.local.php`). |
-| "Chưa cấu hình AI_SHARED_SECRET" | Chưa chạy `py tools\setup_secrets.py`. |
-| AI báo `TOKEN_INVALID` | Khóa ở `config.local.php` và `.env` khác nhau. Chạy `py tools\setup_secrets.py --force` rồi khởi động lại AI. |
+| "Chưa cấu hình AI_SHARED_SECRET" | Chưa chạy `py scripts\setup_secrets.py`. |
+| AI báo `TOKEN_INVALID` | Khóa ở `config.local.php` và `.env` khác nhau. Chạy `py scripts\setup_secrets.py --force` rồi khởi động lại AI. |
 | Lỗi CORS / WebSocket đóng mã 4403 | Mở web bằng địa chỉ khác `http://localhost` (ví dụ IP LAN). Thêm origin đó vào `ALLOWED_ORIGINS` trong `.env`. |
 | Không xin được quyền micro | Phải mở qua `http://localhost` (secure context), không mở file trực tiếp. Cho phép micro ở biểu tượng ổ khóa. |
 | Web Speech báo lỗi `network` | Web Speech cần Internet (gửi âm thanh lên Google/Microsoft). Tắt nó đi để dùng Whisper. |
@@ -285,11 +286,11 @@ Cách tầng này hoạt động:
 
 ## Dữ liệu và đánh giá
 
-- **Dữ liệu huấn luyện là dữ liệu tổng hợp**: `data/synthetic/text_dataset.csv` gồm 1.200 câu, sinh từ 40 kịch bản (`tools/gen_synthetic.py`). Dữ liệu này khác xa cuộc gọi thật. Giọng TTS cũng khác giọng người.
+- **Dữ liệu huấn luyện là dữ liệu tổng hợp**: `data/synthetic/text_dataset.csv` gồm 1.200 câu, sinh từ 40 kịch bản (`scripts/gen_synthetic.py`). Dữ liệu này khác xa cuộc gọi thật. Giọng TTS cũng khác giọng người.
 - **Chia train/val theo kịch bản** (`template_id`) để không rò rỉ.
 - **Tập kiểm thử khác nguồn**: `data/test_separate/test_text.csv`. Tập này vẫn do nhóm soạn và chỉ có 40 mẫu, cần bổ sung ghi âm nhập vai.
 - **Kết quả hiện tại**: chỉ dùng bộ luật trên tập kiểm thử riêng thì **precision 75%, recall 15%, báo nhầm 5%** (`data/eval_report.md`). Bộ luật rất cứng nhắc, vì vậy mới cần mô hình học máy.
 - **Đừng thêm từ khóa bằng cách nhìn vào tập test.** Làm vậy là rò rỉ dữ liệu.
 - **F1 ≥ 97% là "quá đẹp"**: các script đều tự cảnh báo khi gặp kết quả như vậy.
 
-Hướng dẫn viết báo cáo: [docs/BAO_CAO.md](docs/BAO_CAO.md). Kịch bản demo: [docs/DEMO.md](docs/DEMO.md).
+Hướng dẫn viết báo cáo: [references/bao-cao.md](references/bao-cao.md). Kịch bản demo: [references/demo.md](references/demo.md).

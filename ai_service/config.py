@@ -2,7 +2,7 @@
 config.py – Cấu hình tầng AI Python.
 
 Đọc từ biến môi trường và file ai_service/.env (tự viết bộ đọc .env để
-không phụ thuộc thư viện ngoài). Tạo .env bằng: py tools\\setup_secrets.py
+không phụ thuộc thư viện ngoài). Tạo .env bằng: py scripts\\setup_secrets.py
 
 Tầng API ngoài (external API) MẶC ĐỊNH TẮT. Muốn bật phải đặt CẢ HAI:
   EXTERNAL_API_ENABLED=true

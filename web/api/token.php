@@ -19,7 +19,7 @@ require_csrf();
 
 $secret = (string) cfg('ai.shared_secret');
 if (!secret_is_strong($secret)) {
-    json_error('Chưa cấu hình AI_SHARED_SECRET (>= 32 ký tự). Chạy: py tools\\setup_secrets.py', 500);
+    json_error('Chưa cấu hình AI_SHARED_SECRET (>= 32 ký tự). Chạy: py scripts\\setup_secrets.py', 500);
 }
 
 $body = read_json_body(4096);

@@ -13,7 +13,7 @@ echo [1/2] Unit test loi: token, che thong tin ca nhan, bo luat, fusion...
 %PY% -m unittest discover -s ai_service/tests
 echo.
 echo [2/2] Danh gia precision / recall / bao nham tren data\test_separate...
-%PY% tools\evaluate.py
+%PY% scripts\evaluate.py
 echo.
 echo Ket qua chi tiet: data\eval_report.md
 pause

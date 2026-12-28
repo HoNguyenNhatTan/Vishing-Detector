@@ -1,0 +1,32 @@
+# --- Bí mật (KHÔNG BAO GIỜ commit) ---
+web/includes/config.local.php
+ai_service/.env
+*.pem
+*.key
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+ai_service/.venv/
+.ipynb_checkpoints/
+
+# --- Mô hình và dữ liệu nặng/nhạy cảm ---
+ai_service/models/*
+!ai_service/models/README.md
+data/raw/*
+!data/raw/README.md
+data/synthetic/audio/
+data/test_separate/audio/
+notebooks/_phobert_runs/
+
+# --- Build C++ ---
+cpp_audio/build*/
+ai_service/*.pyd
+ai_service/*.so
+
+# --- Khác ---
+.vscode/
+.idea/
+*.log
+Thumbs.db

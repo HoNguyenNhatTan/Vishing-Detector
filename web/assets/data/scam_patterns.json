@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_ghi_chu": "Nguồn DUY NHẤT của bộ luật từ khóa. rules.js (trình duyệt), ai_service/rules_engine.py và tools/gen_seed.py đều đọc file này. Sửa ở đây rồi chạy lại tools/gen_seed.py để đồng bộ bảng scam_patterns.",
+  "_ghi_chu": "Nguồn DUY NHẤT của bộ luật từ khóa. rules.js (trình duyệt), ai_service/rules_engine.py và scripts/gen_seed.py đều đọc file này. Sửa ở đây rồi chạy lại scripts/gen_seed.py để đồng bộ bảng scam_patterns.",
   "thresholds": { "medium": 40, "high": 70 },
   "same_category_factor": 0.5,
   "min_categories_for_high": 2,

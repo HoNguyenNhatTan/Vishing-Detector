@@ -1,6 +1,6 @@
 # data/synthetic – Dữ liệu tổng hợp
 
-Sinh bằng `py tools\gen_synthetic.py`.
+Sinh bằng `py scripts\gen_synthetic.py`.
 
 ## Các file
 
@@ -11,6 +11,6 @@ Sinh bằng `py tools\gen_synthetic.py`.
 
 ## ⚠ Giới hạn: phải ghi rõ trong báo cáo
 
-- **Câu sinh từ kịch bản** thì lặp cấu trúc. Chia train/val ngẫu nhiên theo câu sẽ rò rỉ kịch bản và cho điểm 99% "giả". Phải chia theo `template_id`; `tools/train_baseline.py` đã làm như vậy.
+- **Câu sinh từ kịch bản** thì lặp cấu trúc. Chia train/val ngẫu nhiên theo câu sẽ rò rỉ kịch bản và cho điểm 99% "giả". Phải chia theo `template_id`; `scripts/train_baseline.py` đã làm như vậy.
 - **Giọng TTS** đều đều, phát âm chuẩn, không cảm xúc, không nói chen. Âm thanh thật qua tổng đài khác hẳn.
 - **Kết quả trên dữ liệu tổng hợp chỉ là kiểm tra luồng chạy**, không phải độ chính xác thật. Số liệu chính đặt trong báo cáo phải lấy từ `data/test_separate`.

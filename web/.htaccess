@@ -1,0 +1,20 @@
+# .htaccess – cấu hình Apache (XAMPP) cho thư mục web/
+# Không liệt kê nội dung thư mục
+Options -Indexes
+
+# Trang mặc định
+DirectoryIndex index.php
+
+# Chặn truy cập file ẩn (.env, .git…) và file sao lưu/cấu hình
+<FilesMatch "(^\.|\.(bak|sql|ini|log|sh|ps1|md)$|config\.local\.php$)">
+    Require all denied
+</FilesMatch>
+
+# Header bảo mật cho cả file tĩnh (PHP tự gửi thêm CSP)
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "same-origin"
+</IfModule>
+
+# Đặt đúng kiểu MIME cho file JSON bộ luật
+AddType application/json .json

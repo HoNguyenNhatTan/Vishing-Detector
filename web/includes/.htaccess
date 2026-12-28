@@ -1,0 +1,2 @@
+# Thư mục includes/ chỉ được PHP require, không ai được truy cập trực tiếp qua web
+Require all denied

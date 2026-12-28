@@ -4,7 +4,7 @@ text_classifier.py – Phân loại kịch bản lừa đảo từ lời thoại
 Thứ tự ưu tiên (tự chọn khi khởi động, nạp MỘT LẦN):
   1. PhoBERT đã fine-tune (models/phobert-vishing, train bằng notebook)
   2. Baseline TF-IDF + Logistic Regression (models/baseline_tfidf.joblib,
-     train bằng tools/train_baseline.py – chạy được trên CPU trong vài giây)
+     train bằng scripts/train_baseline.py – chạy được trên CPU trong vài giây)
   3. Chỉ luật từ khóa (khi chưa có mô hình nào)
 
 Điểm văn bản = trộn xác suất mô hình với điểm luật (luật đóng vai trò "prior"
@@ -58,7 +58,7 @@ class TextClassifier:
         else:
             self.backend = "rules"
             log.warning("Chưa có mô hình văn bản -> chỉ dùng luật từ khóa. "
-                        "Chạy tools/train_baseline.py hoặc notebook để có mô hình.")
+                        "Chạy scripts/train_baseline.py hoặc notebook để có mô hình.")
 
     def _try_load_phobert(self) -> bool:
         model_dir: Path = self.settings.text_model_dir

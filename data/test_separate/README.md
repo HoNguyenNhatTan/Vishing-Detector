@@ -16,7 +16,7 @@
 
 - Tập này vẫn do người viết code soạn, chỉ khác **cách diễn đạt** và **kịch bản** so với dữ liệu tổng hợp, nên **chưa độc lập hoàn toàn**.
 - Các câu viết ra thường "sạch" hơn lời nói thật: không ngắt quãng, không lỗi nhận dạng giọng nói.
-- 40 mẫu là quá ít. Khoảng tin cậy 95% của precision/recall rộng cỡ ±15%, `tools/evaluate.py` có in ra.
+- 40 mẫu là quá ít. Khoảng tin cậy 95% của precision/recall rộng cỡ ±15%, `scripts/evaluate.py` có in ra.
 
 ## Nên bổ sung (theo thứ tự giá trị)
 

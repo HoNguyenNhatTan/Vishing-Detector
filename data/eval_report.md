@@ -2,7 +2,7 @@
 
 _Chạy lúc 01/12/2026 21:32_
 
-> Chưa có mô hình văn bản (chạy `tools/train_baseline.py`) – chỉ đánh giá bộ luật.
+> Chưa có mô hình văn bản (chạy `scripts/train_baseline.py`) – chỉ đánh giá bộ luật.
 
 ## Văn bản – 40 mẫu (20 lừa đảo / 20 bình thường)
 
